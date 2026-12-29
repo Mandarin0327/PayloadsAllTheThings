@@ -384,7 +384,7 @@ ssrf.php?url=netdoc:///etc/passwd
 
 ### Gopher
 
-The `gopher://` protocol is a lightweight, text-based protocol that predates the modern World Wide Web. It was designed for distributing, searching, and retrieving documents over the Internet.
+`gopher://` 프로토콜은 오늘날의 World Wide Web보다 앞서 등장한 가벼운 텍스트 기반 프로토콜입니다. 인터넷에서 문서를 배포하고 검색하고 가져올 수 있도록 설계되었습니다.
 
 ```ps1
 gopher://[host]:[port]/[type][selector]

@@ -27,9 +27,9 @@
 
 ### Limit-overrun
 
-Limit-overrun refers to a scenario where multiple threads or processes compete to update or access a shared resource, resulting in the resource exceeding its intended limits.
+Limit-overrun은 여러 스레드나 프로세스가 공유 자원에 동시에 접근하거나 이를 갱신하려고 경쟁하는 과정에서 자원 사용량이 정해진 한도를 초과하는 상황을 의미합니다.
 
-**Examples**: Overdrawing limit, multiple voting, multiple spending of a giftcard.
+**Examples**: 한도 초과 인출, 중복 투표, 같은 기프트 카드의 중복 사용 등이 있습니다.
 
 - [Race Condition allows to redeem multiple times gift cards which leads to free "money" - @muon4](https://hackerone.com/reports/759247)
 - [Race conditions can be used to bypass invitation limit - @franjkovic](https://hackerone.com/reports/115007)

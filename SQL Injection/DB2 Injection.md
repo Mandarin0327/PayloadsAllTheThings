@@ -26,12 +26,12 @@
 
 | Name      | Description                                                                                       |
 | --------- | ------------------------------------------------------------------------------------------------- |
-| SYSIBM    | Core system catalog tables storing metadata for database objects.                                 |
-| SYSCAT    | User-friendly views for accessing metadata in the SYSIBM tables.                                  |
-| SYSSTAT   | Statistics tables used by the DB2 optimizer for query optimization.                               |
-| SYSPUBLIC | Metadata about objects available to all users (granted to PUBLIC).                                |
-| SYSIBMADM | Administrative views for monitoring and managing the database system.                             |
-| SYSTOOLs  | Tools, utilities, and auxiliary objects provided for database administration and troubleshooting. |
+| SYSIBM    | 데이터베이스 객체의 메타데이터를 저장하는 핵심 시스템 카탈로그 테이블입니다.                      |
+| SYSCAT    | SYSIBM 테이블의 메타데이터를 편리하게 조회할 수 있는 뷰입니다.                                    |
+| SYSSTAT   | DB2 옵티마이저가 쿼리를 최적화할 때 사용하는 통계 테이블입니다.                                   |
+| SYSPUBLIC | 모든 사용자에게 권한이 부여된 객체(PUBLIC)의 메타데이터입니다.                                    |
+| SYSIBMADM | 데이터베이스 시스템을 모니터링하고 관리하는 관리자용 뷰입니다.                                    |
+| SYSTOOLs  | 데이터베이스 관리와 문제 해결에 필요한 도구, 유틸리티, 보조 객체입니다.                           |
 
 ## DB2 Enumeration
 

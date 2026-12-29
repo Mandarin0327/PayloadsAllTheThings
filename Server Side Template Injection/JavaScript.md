@@ -121,10 +121,10 @@ const options = {
 _.template(string, options);
 ```
 
-- **string:** The template string.
-- **options.interpolate:** It is a regular expression that specifies the HTML *interpolate* delimiter.
-- **options.evaluate:** It is a regular expression that specifies the HTML *evaluate* delimiter.
-- **options.escape:** It is a regular expression that specifies the HTML *escape* delimiter.
+- **string:** 템플릿 문자열입니다.
+- **options.interpolate:** HTML의 *interpolate* 구분자를 지정하는 정규 표현식입니다.
+- **options.evaluate:** HTML의 *evaluate* 구분자를 지정하는 정규 표현식입니다.
+- **options.escape:** HTML의 *escape* 구분자를 지정하는 정규 표현식입니다.
 
 For the purpose of RCE, the delimiter of templates is determined by the **options.evaluate** parameter.
 

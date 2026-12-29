@@ -72,8 +72,8 @@ XML에는 다음과 같은 유형의 entity가 있습니다.
 
 | Type             | Prefix   | Where usable                |
 | ---------------- | -------- | --------------------------- |
-| General entity   | `&name;` | Inside XML document content |
-| Parameter entity | `%name;` | Only inside the DTD         |
+| General entity   | `&name;` | XML 문서 본문에서 사용      |
+| Parameter entity | `%name;` | DTD 안에서만 사용           |
 
 ## Exploiting XXE to Retrieve Files
 

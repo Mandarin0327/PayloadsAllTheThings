@@ -20,7 +20,7 @@
 
 ## Django (Python)
 
-The following code is a basic example of an ORM querying the database.
+다음 코드는 ORM이 데이터베이스를 조회하는 방식을 보여 주는 간단한 예시입니다.
 
 ```py
 users = User.objects.filter(**request.data)

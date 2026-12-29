@@ -47,7 +47,7 @@ UL9Pz5HbaMdZCV9cS9OcpccjrlkcmLovL2A2aiKiAOY # signature
 
 ### Header
 
-Registered header parameter names defined in [JSON Web Signature (JWS) RFC](https://www.rfc-editor.org/rfc/rfc7515).
+등록된 헤더 매개변수의 이름은 [JSON Web Signature (JWS) RFC](https://www.rfc-editor.org/rfc/rfc7515)에 정의되어 있습니다.
 가장 기본적인 JWT 헤더는 다음과 같은 JSON 형식입니다.
 
 ```json
@@ -61,17 +61,17 @@ RFC에는 이 밖의 매개변수도 등록되어 있습니다.
 
 | Parameter | Definition                           | Description                                                                                     |
 | --------- | ------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| alg       | Algorithm                            | Identifies the cryptographic algorithm used to secure the JWS                                   |
-| jku       | JWK Set URL                          | Refers to a resource for a set of JSON-encoded public keys                                      |
-| jwk       | JSON Web Key                         | The public key used to digitally sign the JWS                                                   |
-| kid       | Key ID                               | The key used to secure the JWS                                                                  |
-| x5u       | X.509 URL                            | URL for the X.509 public key certificate or certificate chain                                   |
-| x5c       | X.509 Certificate Chain              | X.509 public key certificate or certificate chain in PEM-encoded used to digitally sign the JWS |
-| x5t       | X.509 Certificate SHA-1 Thumbprint)  | Base64 url-encoded SHA-1 thumbprint (digest) of the DER encoding of the X.509 certificate       |
-| x5t#S256  | X.509 Certificate SHA-256 Thumbprint | Base64 url-encoded SHA-256 thumbprint (digest) of the DER encoding of the X.509 certificate     |
-| typ       | Type                                 | Media Type. Usually `JWT`                                                                       |
-| cty       | Content Type                         | This header parameter is not recommended to use                                                 |
-| crit      | Critical                             | Extensions and/or JWA are being used                                                            |
+| alg       | Algorithm                            | JWS를 보호하는 데 사용한 암호 알고리즘을 나타냅니다.                                            |
+| jku       | JWK Set URL                          | JSON으로 인코딩된 공개 키 집합을 제공하는 리소스를 가리킵니다.                                  |
+| jwk       | JSON Web Key                         | JWS의 디지털 서명에 대응하는 공개 키입니다.                                                     |
+| kid       | Key ID                               | JWS를 보호하는 데 사용한 키를 나타냅니다.                                                       |
+| x5u       | X.509 URL                            | X.509 공개 키 인증서 또는 인증서 체인의 URL입니다.                                              |
+| x5c       | X.509 Certificate Chain              | JWS 서명에 해당하는 PEM 형식의 X.509 공개 키 인증서 또는 인증서 체인입니다.                     |
+| x5t       | X.509 Certificate SHA-1 Thumbprint)  | DER 형식의 X.509 인증서에서 구한 SHA-1 지문을 Base64url로 인코딩한 값입니다.                    |
+| x5t#S256  | X.509 Certificate SHA-256 Thumbprint | DER 형식의 X.509 인증서에서 구한 SHA-256 지문을 Base64url로 인코딩한 값입니다.                  |
+| typ       | Type                                 | 미디어 유형입니다. 보통 `JWT`를 사용합니다.                                                     |
+| cty       | Content Type                         | 이 헤더 매개변수의 사용은 권장하지 않습니다.                                                    |
+| crit      | Critical                             | 확장 기능이나 JWA 중 하나 또는 둘 다 사용 중임을 나타냅니다.                                    |
 
 Default algorithm is "HS256" (HMAC SHA256 symmetric encryption).
 "RS256" is used for asymmetric purposes (RSA asymmetric encryption and private key signature).

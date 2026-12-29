@@ -87,10 +87,10 @@ In the context of security, "prompt injection" could refer to a type of attack w
 
 ## System Prompt
 
-The system prompt and user prompt are key concepts in conversational AI that define how the interaction between the AI and the user is shaped.
+system prompt와 user prompt는 대화형 AI와 사용자가 어떻게 상호작용할지 결정하는 핵심 개념입니다.
 
-* The system prompt is the set of instructions and contextual information that guides how the AI should respond to the user. It is pre-defined by the developers or operators of the AI.
-* The user prompt is the input provided by the user. It contains your questions, requests, or instructions.
+* system prompt는 AI가 사용자에게 어떻게 응답할지 안내하는 지침과 맥락 정보로 구성됩니다. AI 개발자나 운영자가 미리 정의합니다.
+* user prompt는 사용자가 직접 입력하는 내용으로, 질문이나 요청, 지시 사항 등을 포함합니다.
 
 An attacker can add more instructions by following the format used by the LLM.
 

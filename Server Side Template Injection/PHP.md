@@ -241,7 +241,7 @@ Reference and explanation of payload can be found [yeswehack/server-side-templat
 
 ## PHPlib and HTML_Template_PHPLIB
 
-[HTML_Template_PHPLIB](https://github.com/pear/HTML_Template_PHPLIB) is the same as PHPlib but ported to Pear.
+[HTML_Template_PHPLIB](https://github.com/pear/HTML_Template_PHPLIB)은 PHPlib을 Pear로 이식한 것으로, 기능은 PHPlib과 동일합니다.
 
 `authors.tpl`
 

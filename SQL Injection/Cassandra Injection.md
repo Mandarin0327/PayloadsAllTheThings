@@ -13,9 +13,9 @@
 
 ## CQL Injection Limitations
 
-* Cassandra is a non-relational database, so CQL doesn't support `JOIN` or `UNION` statements, which makes cross-table queries more challenging.
+* Cassandra는 비관계형 데이터베이스이므로 CQL에서는 `JOIN`이나 `UNION` 구문을 지원하지 않습니다. 따라서 여러 테이블에 걸쳐 데이터를 조회하기가 더 어렵습니다.
 
-* Additionally, Cassandra lacks convenient built-in functions like `DATABASE()` or `USER()` for retrieving database metadata.
+* 또한 Cassandra에는 데이터베이스 메타데이터를 손쉽게 조회할 수 있는 `DATABASE()`이나 `USER()` 같은 내장 함수가 없습니다.
 
 * Another limitation is the absence of the `OR` operator in CQL, which prevents creating always-true conditions; for instance, a query like `SELECT * FROM table WHERE col1='a' OR col2='b';` will be rejected.
 

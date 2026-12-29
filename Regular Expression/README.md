@@ -12,7 +12,7 @@
 
 ## Tools
 
-* [tjenkinson/redos-detector](https://github.com/tjenkinson/redos-detector) - A CLI and library which tests with certainty if a regex pattern is safe from ReDoS attacks. Supported in the browser, Node and Deno.
+* [tjenkinson/redos-detector](https://github.com/tjenkinson/redos-detector) - 정규 표현식 패턴이 ReDoS 공격에 안전한지 판별하는 CLI이자 라이브러리입니다. 브라우저, Node, Deno에서 사용할 수 있습니다.
 * [doyensec/regexploit](https://github.com/doyensec/regexploit) - Find regular expressions which are vulnerable to ReDoS (Regular Expression Denial of Service)
 * [devina.io/redos-checker](https://devina.io/redos-checker) - Examine regular expressions for potential Denial of Service vulnerabilities
 
