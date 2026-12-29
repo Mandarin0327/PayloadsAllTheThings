@@ -28,17 +28,17 @@
 
 When a web server hosts multiple websites on the same IP address, it uses **Virtual Hosting** to decide which site to serve when a request comes in.
 
-In HTTP/1.1 and above, every request must contain a `Host` header:
+HTTP/1.1 이상에서는 모든 요청에 `Host` 헤더가 포함되어야 합니다.
 
 ```http
 GET / HTTP/1.1
 Host: example.com
 ```
 
-This header tells the server which domain the client is trying to reach.
+이 헤더는 클라이언트가 어떤 도메인에 접속하려는지 서버에 알려 줍니다.
 
-* If the server only has one site: The `Host` header is often ignored or set to a default.
-* If the server has multiple virtual hosts: The web server uses the `Host` header to route the request internally to the right content.
+* 서버에서 사이트를 하나만 호스팅하면 `Host` 헤더를 무시하거나 기본값을 사용하는 경우가 많습니다.
+* 서버에 여러 virtual host가 있으면 웹 서버는 `Host` 헤더에 따라 요청을 내부의 적절한 콘텐츠로 전달합니다.
 
 Suppose the server is configured like:
 

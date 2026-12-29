@@ -124,7 +124,7 @@ ih0vr{{364|add:733}}d121r # Burp Payload -> ih0vr1097d121r
 {{config.items()}}
 ```
 
-Jinja2 is used by Python Web Frameworks such as Django or Flask.
+Django나 Flask 같은 Python 웹 프레임워크에서 Jinja2를 사용합니다.
 The above injections have been tested on a Flask application.
 
 ### Jinja2 - Template Format

@@ -57,12 +57,12 @@ GUID (Globally Unique Identifier) 또는 UUID (Universally Unique Identifier)는
 
 | Version | Notes                                                         |
 | ------- | ------------------------------------------------------------- |
-| 0       | Only `00000000-0000-0000-0000-000000000000`                   |
-| 1       | based on time, or clock sequence                              |
-| 2       | reserved in the RFC 4122, but omitted in many implementations |
-| 3       | based on a MD5 hash                                           |
-| 4       | randomly generated                                            |
-| 5       | based on a SHA1 hash                                          |
+| 0       | `00000000-0000-0000-0000-000000000000`만 해당합니다.          |
+| 1       | 시각 또는 클록 시퀀스를 기반으로 합니다.                      |
+| 2       | RFC 4122에서 예약했지만 많은 구현에서 생략합니다.             |
+| 3       | MD5 해시를 기반으로 합니다.                                   |
+| 4       | 무작위로 생성합니다.                                          |
+| 5       | SHA1 해시를 기반으로 합니다.                                  |
 
 ### Tools
 
@@ -135,7 +135,7 @@ Token example
 
 Token derived using `uniqid` are based on timestamp and they can be reversed.
 
-* [Riamse/python-uniqid](https://github.com/Riamse/python-uniqid/blob/master/uniqid.py) is based on a timestamp
+* [Riamse/python-uniqid](https://github.com/Riamse/python-uniqid/blob/master/uniqid.py)는 타임스탬프를 기반으로 동작합니다.
 * [php/uniqid](https://github.com/php/php-src/blob/master/ext/standard/uniqid.c)
 
 Token examples

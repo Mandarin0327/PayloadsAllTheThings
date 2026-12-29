@@ -19,7 +19,7 @@
 ## Tools
 
 - [gmsgadget.com](https://gmsgadget.com/) - GMSGadget (Give Me a Script Gadget) is a collection of JavaScript gadgets that can be used to bypass XSS mitigations such as Content Security Policy (CSP) and HTML sanitizers like DOMPurify.
-- [csp-evaluator.withgoogle.com](https://csp-evaluator.withgoogle.com) - CSP Evaluator allows developers and security experts to check if a Content Security Policy (CSP) serves as a strong mitigation against cross-site scripting attacks.
+- [csp-evaluator.withgoogle.com](https://csp-evaluator.withgoogle.com) - CSP Evaluator는 개발자와 보안 전문가가 Content Security Policy (CSP) 설정이 cross-site scripting 공격을 효과적으로 방어하는지 확인할 수 있는 도구입니다.
 
 ## Bypass CSP using JSONP
 

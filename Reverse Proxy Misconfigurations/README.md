@@ -20,8 +20,8 @@
 
 ## Tools
 
-* [yandex/gixy](https://github.com/yandex/gixy) - Nginx configuration static analyzer.
-* [MegaManSec/Gixy-Next](https://github.com/MegaManSec/Gixy-Next) - Actively maintained Python3 fork of gixy.
+* [yandex/gixy](https://github.com/yandex/gixy) - Nginx 설정을 정적으로 분석하는 도구입니다.
+* [MegaManSec/Gixy-Next](https://github.com/MegaManSec/Gixy-Next) - gixy를 Python 3용으로 만든 포크로, 현재도 활발히 유지보수되고 있습니다.
 * [shiblisec/Kyubi](https://github.com/shiblisec/Kyubi) - A tool to discover Nginx alias traversal misconfiguration.
 * [laluka/bypass-url-parser](https://github.com/laluka/bypass-url-parser) - Tool that tests MANY url bypasses to reach a 40X protected page.
 
@@ -67,7 +67,7 @@ proxy_set_header X-Forwarded-For $remote_addr;
 
 #### Off By Slash
 
-Nginx matches incoming request URIs against the location blocks defined in your configuration.
+Nginx는 수신한 요청의 URI를 설정에 정의된 location 블록과 대조합니다.
 
 * `location /app/` matches requests to `/app/`, `/app/foo`, `/app/bar/123`, etc.
 * `location /app` (no trailing slash) matches `/app*` (i.e., `/application`, `/appfile`, etc.),

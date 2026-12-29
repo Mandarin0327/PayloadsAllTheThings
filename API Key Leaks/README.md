@@ -13,15 +13,15 @@
 
 ## Tools
 
-- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - General purpose vulnerability and misconfiguration scanner which also searches for API keys/secrets.
-- [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) - Find leaked secrets everywhere.
-- [blacklanternsecurity/badsecrets](https://github.com/blacklanternsecurity/badsecrets) - A library for detecting known or weak secrets on across many platforms.
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - 취약점과 설정 오류를 점검하는 범용 스캐너입니다. API keys/secrets의 노출 여부도 확인합니다.
+- [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) - 다양한 위치에서 유출된 secrets를 찾아냅니다.
+- [blacklanternsecurity/badsecrets](https://github.com/blacklanternsecurity/badsecrets) - 여러 플랫폼에서 이미 알려졌거나 보안 강도가 낮은 secrets를 탐지하는 라이브러리입니다.
 - [d0ge/sign-saboteur](https://github.com/d0ge/sign-saboteur) - SignSaboteur is a Burp Suite extension for editing, signing, verifying various signed web tokens.
-- [irsdl/crapsecrets](https://github.com/irsdl/crapsecrets) - A library for detecting known secrets across many web frameworks.
-- [mazen160/secrets-patterns-db](https://github.com/mazen160/secrets-patterns-db) - Secrets Patterns DB: The largest open-source Database for detecting secrets, API keys, passwords, tokens, and more.
+- [irsdl/crapsecrets](https://github.com/irsdl/crapsecrets) - 여러 웹 프레임워크에서 이미 알려진 secrets를 탐지하는 라이브러리입니다.
+- [mazen160/secrets-patterns-db](https://github.com/mazen160/secrets-patterns-db) - Secrets Patterns DB는 secrets, API keys, 비밀번호, tokens 등을 탐지하기 위한 패턴을 모은 최대 규모의 오픈 소스 데이터베이스입니다.
 - [momenbasel/KeyFinder](https://github.com/momenbasel/KeyFinder) - is a tool that let you find keys while surfing the web.
 - [streaak/keyhacks](https://github.com/streaak/keyhacks) - is a repository which shows quick ways in which API keys leaked by a bug bounty program can be checked to see if they're valid.
-- [trufflesecurity/truffleHog](https://github.com/trufflesecurity/truffleHog) - Find credentials all over the place.
+- [trufflesecurity/truffleHog](https://github.com/trufflesecurity/truffleHog) - 여러 위치에 노출된 credentials를 찾아냅니다.
 - [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) - Use these templates to test an API token against many API service endpoints.
 
     ```powershell

@@ -30,18 +30,18 @@
 ## Tools
 
 - [swisskyrepo/GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) - Scripting engine to interact with a graphql endpoint for pentesting purposes
-- [doyensec/graph-ql](https://github.com/doyensec/graph-ql/) - GraphQL Security Research Material
+- [doyensec/graph-ql](https://github.com/doyensec/graph-ql/) - GraphQL 보안 연구 자료입니다.
 - [doyensec/inql](https://github.com/doyensec/inql) - A Burp Extension for GraphQL Security Testing
 - [doyensec/GQLSpection](https://github.com/doyensec/GQLSpection) - GQLSpection - parses GraphQL introspection schema and generates possible queries
 - [dee-see/graphql-path-enum](https://gitlab.com/dee-see/graphql-path-enum) - Lists the different ways of reaching a given type in a GraphQL schema
-- [andev-software/graphql-ide](https://github.com/andev-software/graphql-ide) - An extensive IDE for exploring GraphQL API's
+- [andev-software/graphql-ide](https://github.com/andev-software/graphql-ide) - 다양한 기능을 갖춘 GraphQL API 탐색용 IDE입니다.
 - [mchoji/clairvoyancex](https://github.com/mchoji/clairvoyancex) - Obtain GraphQL API schema despite disabled introspection
 - [nicholasaleks/CrackQL](https://github.com/nicholasaleks/CrackQL) - A GraphQL password brute-force and fuzzing utility
 - [nicholasaleks/graphql-threat-matrix](https://github.com/nicholasaleks/graphql-threat-matrix) - GraphQL threat framework used by security professionals to research security gaps in GraphQL implementations
 - [dolevf/graphql-cop](https://github.com/dolevf/graphql-cop) - Security Auditor Utility for GraphQL APIs
 - [dolevf/graphw00f](https://github.com/dolevf/graphw00f) - GraphQL Server Engine Fingerprinting utility
-- [IvanGoncharov/graphql-voyager](https://github.com/IvanGoncharov/graphql-voyager) - Represent any GraphQL API as an interactive graph
-- [Insomnia](https://insomnia.rest/) - Cross-platform HTTP and GraphQL Client
+- [IvanGoncharov/graphql-voyager](https://github.com/IvanGoncharov/graphql-voyager) - GraphQL API의 구조를 대화형 그래프로 보여 줍니다.
+- [Insomnia](https://insomnia.rest/) - 여러 운영체제에서 사용할 수 있는 HTTP 및 GraphQL 클라이언트입니다.
 
 ## Enumeration
 

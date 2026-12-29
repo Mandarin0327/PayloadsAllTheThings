@@ -72,7 +72,7 @@ myDog["__proto__"];
 ### Prototype Pollution via JSON Input
 
 You can access the prototype of any object via the magic property `__proto__`.
-The `JSON.parse()` function in JavaScript is used to parse a JSON string and convert it into a JavaScript object. Typically it is a sink function where prototype pollution can happen.
+JavaScript의 `JSON.parse()` 함수는 JSON 문자열을 파싱해 JavaScript 객체로 변환합니다. prototype pollution이 발생할 수 있는 대표적인 sink 함수입니다.
 
 ```js
 {

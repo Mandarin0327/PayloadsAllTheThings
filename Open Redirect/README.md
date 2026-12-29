@@ -20,7 +20,7 @@ An open redirect vulnerability occurs when a web application or server uses unva
 
 Attackers can leverage this vulnerability in phishing campaigns, session theft, or forcing a user to perform an action without their consent.
 
-**Example**: A web application has a feature that allows users to click on a link and be automatically redirected to a saved preferred homepage. This might be implemented like so:
+**Example**: 사용자가 링크를 클릭하면 미리 저장해 둔 선호 홈페이지로 자동 이동하는 기능이 있는 웹 애플리케이션을 가정해 보겠습니다. 이 기능은 다음과 같이 구현할 수 있습니다.
 
 ```ps1
 https://example.com/redirect?url=https://userpreferredsite.com
@@ -30,16 +30,16 @@ An attacker could exploit an open redirect here by replacing the `userpreferreds
 
 ## HTTP Redirection Status Code
 
-HTTP Redirection status codes, those starting with 3, indicate that the client must take additional action to complete the request. Here are some of the most common ones:
+3으로 시작하는 HTTP Redirection 상태 코드는 요청을 완료하려면 클라이언트가 추가 작업을 해야 한다는 뜻입니다. 자주 쓰이는 상태 코드는 다음과 같습니다.
 
-* [300 Multiple Choices](https://httpstatuses.com/300) - This indicates that the request has more than one possible response. The client should choose one of them.
-* [301 Moved Permanently](https://httpstatuses.com/301) - This means that the resource requested has been permanently moved to the URL given by the Location headers. All future requests should use the new URI.
-* [302 Found](https://httpstatuses.com/302) - This response code means that the resource requested has been temporarily moved to the URL given by the Location headers. Unlike 301, it does not mean that the resource has been permanently moved, just that it is temporarily located somewhere else.
-* [303 See Other](https://httpstatuses.com/303) - The server sends this response to direct the client to get the requested resource at another URI with a GET request.
-* [304 Not Modified](https://httpstatuses.com/304) - This is used for caching purposes. It tells the client that the response has not been modified, so the client can continue to use the same cached version of the response.
-* [305 Use Proxy](https://httpstatuses.com/305) -  The requested resource must be accessed through a proxy provided in the Location header.
-* [307 Temporary Redirect](https://httpstatuses.com/307) - This means that the resource requested has been temporarily moved to the URL given by the Location headers, and future requests should still use the original URI.
-* [308 Permanent Redirect](https://httpstatuses.com/308) - This means the resource has been permanently moved to the URL given by the Location headers, and future requests should use the new URI. It is similar to 301 but does not allow the HTTP method to change.
+* [300 Multiple Choices](https://httpstatuses.com/300) - 요청에 대한 응답이 여러 개일 수 있으므로 클라이언트가 그중 하나를 선택해야 합니다.
+* [301 Moved Permanently](https://httpstatuses.com/301) - 요청한 리소스가 Location 헤더에 지정된 URL로 영구적으로 이동했습니다. 이후의 모든 요청에는 새 URI를 사용해야 합니다.
+* [302 Found](https://httpstatuses.com/302) - 요청한 리소스가 Location 헤더에 지정된 URL로 일시적으로 이동했습니다. 301과 달리 리소스의 위치가 임시로 바뀌었음을 나타냅니다.
+* [303 See Other](https://httpstatuses.com/303) - 서버는 클라이언트가 다른 URI에 GET 요청을 보내 리소스를 가져오도록 안내할 때 이 응답을 보냅니다.
+* [304 Not Modified](https://httpstatuses.com/304) - 캐시를 사용할 때 쓰이는 응답입니다. 응답 내용에 변경이 없으므로 클라이언트는 캐시에 저장된 응답을 계속 사용할 수 있습니다.
+* [305 Use Proxy](https://httpstatuses.com/305) -  요청한 리소스에 접근하려면 Location 헤더에 지정된 프록시를 거쳐야 합니다.
+* [307 Temporary Redirect](https://httpstatuses.com/307) - 요청한 리소스가 Location 헤더에 지정된 URL로 일시적으로 이동했습니다. 이후 요청에는 계속 원래 URI를 사용해야 합니다.
+* [308 Permanent Redirect](https://httpstatuses.com/308) - 리소스가 Location 헤더에 지정된 URL로 영구적으로 이동했습니다. 이후 요청에는 새 URI를 사용해야 합니다. 301과 비슷하지만 HTTP 메서드를 변경할 수 없습니다.
 
 ## Redirect Methods
 

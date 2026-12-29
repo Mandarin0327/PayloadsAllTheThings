@@ -15,10 +15,10 @@
 
 ## Loose Comparison
 
-> PHP type juggling vulnerabilities arise when loose comparison (== or !=) is employed instead of strict comparison (=== or !==) in an area where the attacker can control one of the variables being compared. This vulnerability can result in the application returning an unintended answer to the true or false statement, and can lead to severe authorization and/or authentication bugs.
+> PHP type juggling 취약점은 공격자가 비교 대상 변수 중 하나를 제어할 수 있는 상황에서 strict comparison (=== 또는 !==) 대신 loose comparison (== 또는 !=)을 사용할 때 발생합니다. 이로 인해 애플리케이션이 조건식의 참과 거짓을 의도와 다르게 판단해 권한 부여나 인증 과정에서 심각한 오류가 발생할 수 있습니다.
 
-* **Loose** comparison: using `== or !=` : both variables have "the same value".
-* **Strict** comparison: using `=== or !==` : both variables have "the same type and the same value".
+* **Loose** comparison: `== or !=` 연산자로 두 변수의 값이 같은지 비교합니다.
+* **Strict** comparison: `=== or !==` 연산자로 두 변수의 타입과 값이 모두 같은지 비교합니다.
 
 ### True Statements
 

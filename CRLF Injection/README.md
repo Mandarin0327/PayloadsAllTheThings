@@ -113,7 +113,7 @@ Inject a `Location` header to force a redirect for the user.
 
 ## Filter Bypass
 
-[RFC 7230](https://datatracker.ietf.org/doc/html/rfc7230#section-3.2.4) states that most HTTP header field values use only a subset of the US-ASCII charset.
+[RFC 7230](https://datatracker.ietf.org/doc/html/rfc7230#section-3.2.4)에 따르면 대부분의 HTTP 헤더 필드값에는 US-ASCII 문자 집합의 일부만 사용됩니다.
 
 > 새로 정의하는 헤더 필드의 값은 US-ASCII 옥텟으로 제한하는 것이 좋습니다(SHOULD).
 

@@ -468,16 +468,16 @@ DIOS (Dump In One Shot) SQL Injection is an advanced technique that allows an at
 
 `INFORMATION_SCHEMA.PROCESSLIST` is a special table available in MySQL and MariaDB that provides information about active processes and threads within the database server. This table can list all operations that DB is performing at the moment.
 
-The `PROCESSLIST` table contains several important columns, each providing details about the current processes. Common columns include:
+`PROCESSLIST` 테이블에는 현재 실행 중인 프로세스의 세부 정보를 보여 주는 여러 열이 있습니다. 주요 열은 다음과 같습니다.
 
-* **ID** : The process identifier.
-* **USER** : The MySQL user who is running the process.
-* **HOST** : The host from which the process was initiated.
-* **DB** : The database the process is currently accessing, if any.
-* **COMMAND** : The type of command the process is executing (e.g., Query, Sleep).
-* **TIME** : The time in seconds that the process has been running.
-* **STATE** : The current state of the process.
-* **INFO** : The text of the statement being executed, or NULL if no statement is being executed.
+* **ID** : 프로세스의 식별자입니다.
+* **USER** : 프로세스를 실행 중인 MySQL 사용자입니다.
+* **HOST** : 프로세스를 시작한 호스트입니다.
+* **DB** : 프로세스가 현재 접근 중인 데이터베이스가 있으면 그 이름을 표시합니다.
+* **COMMAND** : 프로세스가 실행 중인 명령의 유형입니다. Query, Sleep 등이 있습니다.
+* **TIME** : 프로세스가 실행된 시간을 초 단위로 표시합니다.
+* **STATE** : 프로세스의 현재 상태입니다.
+* **INFO** : 실행 중인 구문의 텍스트입니다. 실행 중인 구문이 없으면 NULL입니다.
 
 ```sql
 SELECT * FROM INFORMATION_SCHEMA.PROCESSLIST;
