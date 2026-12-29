@@ -46,7 +46,7 @@ myDog["__proto__"];
 
 ### Examples
 
-* Imagine that an application uses an object to maintain configuration settings, like this:
+* 애플리케이션이 다음과 같이 객체를 사용해 설정값을 관리한다고 가정해 보겠습니다.
 
     ```js
     let config = {

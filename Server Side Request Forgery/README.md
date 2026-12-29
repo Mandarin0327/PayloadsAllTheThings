@@ -343,7 +343,7 @@ ssrf.php?url=http://127.0.0.1:443
 
 ### Dict
 
-The DICT URL scheme is used to refer to definitions or word lists available using the DICT protocol:
+DICT URL 스킴은 DICT 프로토콜로 제공되는 단어의 정의나 단어 목록을 참조하는 데 사용합니다.
 
 ```powershell
 dict://<user>;<auth>@<host>:<port>/d:<word>:<database>:<n>

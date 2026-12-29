@@ -61,7 +61,7 @@ input[name="csrf-token"][value^="a"] + input {
 }
 ```
 
-* **Has Selector**: The `:has()` pseudo-class allows styling a parent element based on its children.
+* **Has Selector**: `:has()` 가상 클래스를 사용하면 자식 요소에 따라 부모 요소의 스타일을 지정할 수 있습니다.
 
 ```css
 div:has(input[value="1337"]) {
@@ -107,7 +107,7 @@ Example: Stealing a `data-uid` attribute if it matches a value between 1 and 10.
 
 > CSS의 @font-face at-rule은 텍스트를 표시할 사용자 정의 글꼴을 지정합니다. 글꼴은 원격 서버에서 불러오거나 사용자의 컴퓨터에 설치된 글꼴을 사용할 수 있습니다. - Mozilla
 
-The `unicode-range` property allows specific fonts to be used for specific characters. We can abuse this to detect if a specific character is present on the page.
+`unicode-range` 속성을 사용하면 특정 문자에 적용할 글꼴을 지정할 수 있습니다. We can abuse this to detect if a specific character is present on the page.
 
 If the character "A" is present, the browser attempts to load the font from `/?A`. If "C" is not present, that request is never made.
 

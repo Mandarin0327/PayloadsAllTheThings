@@ -187,7 +187,7 @@ function reqListener() {
 
 ### Expanding the Origin
 
-Occasionally, certain expansions of the original origin are not filtered on the server side. This might be caused by using a badly implemented regular expressions to validate the origin header.
+서버가 원래의 origin에서 파생된 일부 값을 걸러 내지 못하는 경우가 있습니다. Origin 헤더를 검증하는 정규 표현식에 오류가 있으면 이런 문제가 발생할 수 있습니다.
 
 #### Vulnerable Implementation (Example 1)
 

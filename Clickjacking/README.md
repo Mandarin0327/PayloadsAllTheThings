@@ -40,7 +40,7 @@ the attacker can trick the user into interacting with the hidden content, believ
     * Overlaying Transparent Element: The attacker creates a transparent HTML element (usually a `<div>`) that covers the entire visible area of a legitimate website. This element is made transparent using CSS properties like `opacity: 0;`.
     * Positioning and Layering: By setting the CSS properties such as `position: absolute; top: 0; left: 0;`, the transparent element is positioned to cover the entire viewport. Since it's transparent, the user doesn't see it.
     * Misleading User Interaction: The attacker places deceptive elements within the transparent container, such as fake buttons, links, or forms. These elements perform actions when clicked, but the user is unaware of their presence due to the overlaying transparent UI element.
-    * User Interaction: When the user interacts with the visible interface, they are unknowingly interacting with the hidden elements due to the transparent overlay. This interaction can lead to unintended actions or unauthorized operations.
+    * User Interaction: 사용자가 화면에 보이는 인터페이스를 조작해도 투명한 레이어 때문에 실제로는 자신도 모르게 숨겨진 요소와 상호작용하게 됩니다. 그 결과 의도하지 않았거나 승인하지 않은 작업이 실행될 수 있습니다.
 
 ```html
 <div style="opacity: 0; position: absolute; top: 0; left: 0; height: 100%; width: 100%;">
@@ -84,7 +84,7 @@ Button/Form Hijacking은 사용자가 보이지 않거나 숨겨진 버튼 또�
     </form>
     ```
 
-    * Deceptive Interaction: When the user clicks the visible button, they are unknowingly interacting with the hidden form due to the invisible overlay. The form is submitted, potentially causing unauthorized actions or data leakage.
+    * Deceptive Interaction: 사용자가 화면에 보이는 버튼을 클릭하면 눈에 보이지 않는 레이어 때문에 자신도 모르게 숨겨진 양식을 조작하게 됩니다. 이 양식이 제출되면 승인하지 않은 작업이 실행되거나 데이터가 유출될 수 있습니다.
 
     ```html
     <button onclick="submitForm()">Click me</button>

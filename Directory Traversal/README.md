@@ -167,7 +167,7 @@ Also the machine might also authenticate on this remote share, thus sending an N
 
 ### ASP NET Cookieless
 
-When cookieless session state is enabled. Instead of relying on a cookie to identify the session, ASP.NET modifies the URL by embedding the Session ID directly into it.
+ASP.NET에서 cookieless session state를 활성화하면 cookie 대신 URL에 Session ID를 직접 포함해 session을 식별합니다.
 
 For example, a typical URL might be transformed from: `http://example.com/page.aspx` to something like: `http://example.com/(S(lit3py55t21z5v55vlm25s55))/page.aspx`. The value within `(S(...))` is the Session ID.
 

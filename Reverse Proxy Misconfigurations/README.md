@@ -49,7 +49,7 @@ If there are multiple proxies (a request passes through several), each proxy add
 X-Forwarded-For: 2.21.213.225, 104.16.148.244, 184.25.37.3
 ```
 
-Nginx can override the header with the client's real IP address.
+Nginx는 클라이언트의 실제 IP 주소로 헤더 값을 덮어쓸 수 있습니다.
 
 ```ps1
 proxy_set_header X-Forwarded-For $remote_addr;
@@ -69,8 +69,8 @@ proxy_set_header X-Forwarded-For $remote_addr;
 
 Nginx는 수신한 요청의 URI를 설정에 정의된 location 블록과 대조합니다.
 
-* `location /app/` matches requests to `/app/`, `/app/foo`, `/app/bar/123`, etc.
-* `location /app` (no trailing slash) matches `/app*` (i.e., `/application`, `/appfile`, etc.),
+* `location /app/`은 `/app/`, `/app/foo`, `/app/bar/123` 등의 경로에 대한 요청과 일치합니다.
+* 끝에 슬래시가 없는 `location /app`은 `/app*` 패턴과 일치합니다. `/application`, `/appfile` 등이 여기에 해당합니다.
 
 즉, Nginx에서는 location 블록에 슬래시가 있는지에 따라 일치 여부를 판단하는 방식이 달라집니다.
 

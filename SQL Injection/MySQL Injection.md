@@ -332,8 +332,8 @@ In MySQL, the `LIKE` operator can be used to perform pattern matching in queries
 
 Wildcard Characters in LIKE:
 
-* **Percentage Sign** (`%`): This wildcard represents zero, one, or multiple characters. It can be used to match any sequence of characters.
-* **Underscore** (`_`): This wildcard represents a single character. It's used for more precise matching when you know the structure of the data but not the specific character at a particular position.
+* **Percentage Sign** (`%`): 이 와일드카드는 빈 문자열을 포함해 길이에 관계없이 모든 문자열과 일치합니다.
+* **Underscore** (`_`): 이 와일드카드는 문자 하나와 일치합니다. 데이터의 구조는 알지만 특정 위치에 어떤 문자가 오는지 모를 때 조건을 더 정밀하게 지정할 수 있습니다.
 
 ```sql
 SELECT cust_code FROM customer WHERE cust_name LIKE 'k__l';
@@ -601,7 +601,7 @@ SELECT LOAD_FILE(CONCAT(0x5c5c5c5c,VERSION(),0x2e6861636b65722e736974655c5c612e7
 
 ### UNC Path - NTLM Hash Stealing
 
-The term "UNC path" refers to the Universal Naming Convention path used to specify the location of resources such as shared files or devices on a network. It is commonly used in Windows environments to access files over a network using a format like `\\server\share\file`.
+"UNC path"는 네트워크에서 공유 파일이나 장치 같은 리소스의 위치를 나타내는 Universal Naming Convention 경로를 뜻합니다. Windows 환경에서 네트워크를 통해 파일에 접근할 때 흔히 `\\server\share\file`과 같은 형식을 사용합니다.
 
 ```sql
 SELECT LOAD_FILE('\\\\error\\abc');
@@ -690,9 +690,9 @@ The format is: `base 'e' exponent`.
 
 For example:
 
-* `1e3` represents `1 x 10^3` which is `1000`.
-* `1.5e3` represents `1.5 x 10^3` which is `1500`.
-* `2e-3` represents `2 x 10^-3` which is `0.002`.
+* `1e3`은 `1 x 10^3`을 의미합니다. 계산하면 `1000`입니다.
+* `1.5e3`은 `1.5 x 10^3`을 의미합니다. 계산하면 `1500`입니다.
+* `2e-3`은 `2 x 10^-3`을 의미합니다. 계산하면 `0.002`입니다.
 
 The following queries are equivalent:
 

