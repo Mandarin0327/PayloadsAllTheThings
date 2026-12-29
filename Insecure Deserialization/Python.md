@@ -1,6 +1,6 @@
 # Python Deserialization
 
-> Python deserialization is the process of reconstructing Python objects from serialized data, commonly done using formats like JSON, pickle, or YAML. The pickle module is a frequently used tool for this in Python, as it can serialize and deserialize complex Python objects, including custom classes.
+> Python deserialization은 직렬화한 데이터를 Python 객체로 복원하는 과정으로, 보통 JSON, pickle, YAML 등의 형식을 사용합니다. Python의 pickle 모듈은 사용자 정의 클래스의 인스턴스를 비롯한 복잡한 Python 객체의 serialization과 deserialization을 모두 지원해 널리 쓰입니다.
 
 ## Summary
 
@@ -26,7 +26,7 @@ In Python source code, look for these sinks:
 ### Pickle
 
 The following code is a simple example of using `cPickle` in order to generate an auth_token which is a serialized User object.
-:warning: `import cPickle` will only work on Python 2
+:warning: `import cPickle`는 Python 2에서만 동작합니다.
 
 ```python
 import cPickle
@@ -51,7 +51,7 @@ token = cPickle.loads(b64decode(new_token))
 print "Welcome {}".format(token.username)
 ```
 
-Python 2.7 documentation clearly states Pickle should never be used with untrusted sources. Let's create a malicious data that will execute arbitrary code on the server.
+Python 2.7 문서는 신뢰할 수 없는 출처의 데이터에 Pickle을 절대 사용하지 말라고 명시합니다. Let's create a malicious data that will execute arbitrary code on the server.
 
 > The pickle module is not secure against erroneous or maliciously constructed data. Never unpickle data received from an untrusted or unauthenticated source.
 

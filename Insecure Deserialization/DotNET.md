@@ -1,6 +1,6 @@
 # .NET Deserialization
 
-> .NET serialization is the process of converting an object’s state into a format that can be easily stored or transmitted, such as XML, JSON, or binary. This serialized data can then be saved to a file, sent over a network, or stored in a database. Later, it can be deserialized to reconstruct the original object with its data intact. Serialization is widely used in .NET for tasks like caching, data transfer between applications, and session state management.
+> .NET serialization은 객체의 상태를 XML, JSON, 바이너리 등 저장하거나 전송하기 쉬운 형식으로 변환하는 과정입니다. 이 데이터는 파일이나 데이터베이스에 저장하거나 네트워크로 전송할 수 있습니다. 나중에 deserialization을 거치면 데이터를 그대로 유지한 채 원래 객체를 복원할 수 있습니다. .NET에서는 캐싱, 애플리케이션 간 데이터 전송, Session 상태 관리 등에 serialization을 널리 사용합니다.
 
 ## Summary
 
@@ -123,7 +123,7 @@ Example: `AAEAAAD/////AQAAAAAAAAAMAgAAAF9TeXN0ZW0u[...]0KPC9PYmpzPgs=`
 
 ### BinaryFormatter
 
-> The BinaryFormatter type is dangerous and is not recommended for data processing. Applications should stop using BinaryFormatter as soon as possible, even if they believe the data they're processing to be trustworthy. BinaryFormatter is insecure and can’t be made secure.
+> BinaryFormatter 형식은 위험하므로 데이터 처리에 사용하지 않는 것이 좋습니다. 처리할 데이터를 신뢰할 수 있다고 판단하더라도 애플리케이션에서 BinaryFormatter 사용을 최대한 빨리 중단해야 합니다. BinaryFormatter는 본질적으로 안전하지 않으며 안전하게 만들 수도 없습니다.
 
 * In C# source code, look for `System.Runtime.Serialization.Binary.BinaryFormatter`.
 * Exploitation requires `[Serializable]` or `ISerializable` interface.

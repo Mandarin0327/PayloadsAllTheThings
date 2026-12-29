@@ -1,6 +1,6 @@
 # Java Deserialization
 
-> Java serialization is the process of converting a Java object’s state into a byte stream, which can be stored or transmitted and later reconstructed (deserialized) back into the original object. Serialization in Java is primarily done using the `Serializable` interface, which marks a class as serializable, allowing it to be saved to files, sent over a network, or transferred between JVMs.
+> Java serialization은 Java 객체의 상태를 바이트 스트림으로 변환하는 과정입니다. 이 스트림을 저장하거나 전송한 뒤 나중에 deserialization을 거쳐 원래 객체로 복원할 수 있습니다. Java에서는 주로 `Serializable` 인터페이스로 해당 클래스의 객체가 serialization을 지원함을 표시합니다. 이렇게 하면 객체를 파일에 저장하거나 네트워크로 전송하거나 JVM 간에 전달할 수 있습니다.
 
 ## Summary
 
@@ -266,7 +266,7 @@ The storage method can also be inferred from the viewstate representation in the
 
 ### Encryption
 
-By default MyFaces uses DES as encryption algorithm and HMAC-SHA1 to authenticate the ViewState. It is possible and recommended to configure more recent algorithms like AES and HMAC-SHA256.
+MyFaces는 기본적으로 ViewState를 암호화하는 데 DES를, 인증하는 데 HMAC-SHA1을 사용합니다. AES와 HMAC-SHA256 등 더 최근에 도입된 알고리즘을 사용하도록 설정을 변경할 수 있으며, 변경을 권장합니다.
 
 | Encryption Algorithm | HMAC      |
 | -------------------- | --------- |

@@ -1,6 +1,6 @@
 # Ruby Deserialization
 
-> Ruby deserialization is the process of converting serialized data back into Ruby objects, often using formats like YAML, Marshal, or JSON. Ruby's Marshal module, for instance, is commonly used for this, as it can serialize and deserialize complex Ruby objects.
+> Ruby deserialization은 직렬화한 데이터를 다시 Ruby 객체로 변환하는 과정으로, 보통 YAML, Marshal, JSON 등의 형식을 사용합니다. 예를 들어 Ruby의 Marshal 모듈은 복잡한 Ruby 객체의 serialization과 deserialization을 모두 지원해 널리 쓰입니다.
 
 ## Summary
 

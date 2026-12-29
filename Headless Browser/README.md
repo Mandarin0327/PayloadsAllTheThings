@@ -1,7 +1,7 @@
 # Headless Browser
 
-> A headless browser is a web browser without a graphical user interface. It works just like a regular browser, such as Chrome or Firefox, by interpreting HTML, CSS, and JavaScript, but it does so in the background, without displaying any visuals.
-> Headless browsers are primarily used for automated tasks, such as web scraping, testing, and running scripts. They are particularly useful in situations where a full-fledged browser is not needed, or where resources (like memory or CPU) are limited.
+> headless browser는 그래픽 사용자 인터페이스가 없는 웹 브라우저입니다. Chrome이나 Firefox 같은 일반 브라우저와 마찬가지로 HTML, CSS, JavaScript를 해석하지만 화면을 표시하지 않고 백그라운드에서 동작합니다.
+> headless browser는 주로 웹 스크래핑, 테스트, 스크립트 실행 등의 자동화 작업에 사용합니다. 모든 기능을 갖춘 브라우저가 필요하지 않거나 메모리, CPU 등의 자원이 제한된 환경에서 특히 유용합니다.
 
 ## Summary
 

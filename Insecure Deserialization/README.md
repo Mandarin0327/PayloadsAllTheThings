@@ -1,6 +1,6 @@
 # Insecure Deserialization
 
-> Serialization is the process of turning some object into a data format that can be restored later. People often serialize objects in order to save them to storage, or to send as part of communications. Deserialization is the reverse of that process -- taking data structured from some format, and rebuilding it into an object - OWASP
+> Serialization은 객체를 나중에 복원할 수 있는 데이터 형식으로 변환하는 과정입니다. 보통 객체를 저장 장치에 보관하거나 통신 과정에서 전송하기 위해 사용합니다. Deserialization은 그 역과정으로, 특정 형식으로 구조화된 데이터를 다시 객체로 복원합니다. - OWASP
 
 ## Summary
 
@@ -11,7 +11,7 @@
 
 ## Deserialization Identifier
 
-Check the following sub-sections, located in other chapters :
+다른 장에 있는 다음 하위 섹션도 참고하세요.
 
 * [Java deserialization : ysoserial, ...](Java.md)
 * [PHP (Object injection) : phpggc, ...](PHP.md)
@@ -30,7 +30,7 @@ Check the following sub-sections, located in other chapters :
 
 ## POP Gadgets
 
-> A POP (Property Oriented Programming) gadget is a piece of code implemented by an application's class, that can be called during the deserialization process.
+> POP (Property Oriented Programming) gadget은 애플리케이션의 클래스에 구현된 코드 중 deserialization 과정에서 호출될 수 있는 부분을 말합니다.
 
 POP gadgets characteristics:
 

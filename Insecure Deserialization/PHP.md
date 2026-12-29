@@ -1,6 +1,6 @@
 # PHP Deserialization
 
-> PHP Object Injection is an application level vulnerability that could allow an attacker to perform different kinds of malicious attacks, such as Code Injection, SQL Injection, Path Traversal and Application Denial of Service, depending on the context. The vulnerability occurs when user-supplied input is not properly sanitized before being passed to the unserialize() PHP function. Since PHP allows object serialization, attackers could pass ad-hoc serialized strings to a vulnerable unserialize() call, resulting in an arbitrary PHP object(s) injection into the application scope.
+> PHP Object Injection은 상황에 따라 Code Injection, SQL Injection, Path Traversal, Application Denial of Service 등 다양한 공격으로 이어질 수 있는 애플리케이션 수준의 취약점입니다. 사용자가 제공한 입력을 제대로 정제하지 않고 PHP의 unserialize() 함수에 전달할 때 발생합니다. PHP는 객체의 serialization을 지원하므로 취약한 unserialize() 호출이 공격자가 만든 직렬화 문자열을 처리하면 애플리케이션 범위에 임의의 PHP 객체가 삽입될 수 있습니다.
 
 ## Summary
 

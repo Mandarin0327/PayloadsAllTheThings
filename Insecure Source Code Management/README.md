@@ -1,6 +1,6 @@
 # Insecure Source Code Management
 
-> Insecure Source Code Management (SCM) can lead to several critical vulnerabilities in web applications and services. Developers often rely on SCM systems like Git and Subversion (SVN) to manage their source code versions. However, poor security practices, such as leaving .git and .svn folders in production environments exposed to the internet, can pose significant risks.
+> Insecure Source Code Management (SCM)는 웹 애플리케이션과 서비스에 여러 심각한 취약점을 초래할 수 있습니다. 개발자는 보통 Git이나 Subversion (SVN) 같은 SCM 시스템으로 소스 코드의 버전을 관리합니다. 운영 환경에서 .git 및 .svn 폴더를 인터넷에 노출하는 등 보안 관리가 미흡하면 큰 위험이 따릅니다.
 
 ## Summary
 

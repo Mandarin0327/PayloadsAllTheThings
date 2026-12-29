@@ -1,6 +1,6 @@
 # Subversion
 
-> Subversion  (often abbreviated as SVN) is a centralized version control system (VCS) that has been widely used in the software development industry. Originally developed by CollabNet Inc. in 2000, Subversion was designed to be an improved version of CVS (Concurrent Versions System) and has since gained significant traction for its robustness and reliability.
+> Subversion(약칭 SVN)은 소프트웨어 개발 업계에서 널리 쓰이는 중앙 집중식 버전 관리 시스템(VCS)입니다. 2000년에 CollabNet Inc.가 CVS (Concurrent Versions System)를 개선하기 위해 개발했으며, 이후 견고성과 신뢰성을 인정받아 널리 보급되었습니다.
 
 ## Summary
 

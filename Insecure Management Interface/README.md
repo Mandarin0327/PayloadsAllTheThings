@@ -1,7 +1,7 @@
 # Insecure Management Interface
 
-> Insecure Management Interface refers to vulnerabilities in administrative interfaces used for managing servers, applications, databases, or network devices. These interfaces often control sensitive settings and can have powerful access to system configurations, making them prime targets for attackers.
-> Insecure Management Interfaces may lack proper security measures, such as strong authentication, encryption, or IP restrictions, allowing unauthorized users to potentially gain control over critical systems. Common issues include using default credentials, unencrypted communications, or exposing the interface to the public internet.
+> Insecure Management Interface는 서버, 애플리케이션, 데이터베이스, 네트워크 장비 등을 관리하는 인터페이스의 취약점을 의미합니다. 이러한 인터페이스는 민감한 설정을 관리하며 시스템 구성을 변경할 수 있는 강력한 권한을 갖는 경우가 많아 주요 공격 대상이 됩니다.
+> Insecure Management Interface에서는 강력한 인증, 암호화, IP 제한 등의 보안 조치가 미흡해 권한이 없는 사용자가 중요 시스템의 제어권을 얻을 수 있습니다. 기본 인증 정보 사용, 암호화되지 않은 통신, 관리 인터페이스의 인터넷 노출 등이 흔한 문제입니다.
 
 ## Summary
 

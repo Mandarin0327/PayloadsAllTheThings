@@ -1,6 +1,6 @@
 # Java RMI
 
-> Java RMI (Remote Method Invocation) is a Java API that allows an object running in one JVM (Java Virtual Machine) to invoke methods on an object running in another JVM, even if they're on different physical machines. RMI provides a mechanism for Java-based distributed computing.
+> Java RMI (Remote Method Invocation)는 한 JVM (Java Virtual Machine)에서 실행 중인 객체가 다른 JVM에서 실행 중인 객체의 메서드를 호출할 수 있게 하는 Java API입니다. 두 JVM이 물리적으로 다른 컴퓨터에서 실행 중이어도 호출할 수 있습니다. RMI는 이를 통해 Java 기반의 분산 컴퓨팅을 지원합니다.
 
 ## Summary
 
