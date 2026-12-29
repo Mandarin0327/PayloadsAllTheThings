@@ -25,7 +25,7 @@
 
 ![CSRF_cheatsheet](https://raw.githubusercontent.com/swisskyrepo/PayloadsAllTheThings/master/Cross-Site%20Request%20Forgery/Images/CSRF-CheatSheet.png)
 
-When you are logged in to a certain site, you typically have a session. The identifier of that session is stored in a cookie in your browser, and is sent with every request to that site. Even if some other site triggers a request, the cookie is sent along with the request and the request is handled as if the logged in user performed it.
+일반적으로 웹사이트에 로그인하면 session이 생성됩니다. 브라우저는 session 식별자를 cookie에 저장하고 해당 사이트로 요청을 보낼 때마다 함께 전송합니다. 다른 사이트에서 요청이 시작된 경우에도 이 cookie가 함께 전송되면 서버는 로그인한 사용자가 직접 보낸 요청으로 처리합니다.
 
 ### HTML GET - Requiring User Interaction
 

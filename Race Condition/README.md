@@ -37,7 +37,7 @@ Limit-overrun은 여러 스레드나 프로세스가 공유 자원에 동시에 
 
 ### Rate-limit Bypass
 
-Rate-limit bypass occurs when an attacker exploits the lack of proper synchronization in rate-limiting mechanisms to exceed intended request limits. Rate-limiting is designed to control the frequency of actions (e.g., API requests, login attempts), but race conditions can allow attackers to bypass these restrictions.
+Rate-limit bypass는 rate limiting을 담당하는 기능의 동기화가 미흡해 정해진 요청 한도를 초과할 수 있을 때 발생합니다. Rate limiting은 API 요청이나 로그인 시도 같은 작업의 빈도를 제한하기 위해 설계되었지만, race conditions가 발생하면 이 제한이 제대로 적용되지 않을 수 있습니다.
 
 **Examples**: Bypassing anti-bruteforce mechanism and 2FA.
 

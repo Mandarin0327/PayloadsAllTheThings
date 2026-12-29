@@ -10,7 +10,7 @@
 
 ## Methodology
 
-CSV Injection, also known as Formula Injection, is a security vulnerability that occurs when untrusted input is included in a CSV file. Any formula can be started with:
+CSV Injection은 Formula Injection이라고도 하며, 신뢰할 수 없는 입력이 CSV 파일에 포함될 때 발생하는 보안 취약점입니다. 수식은 다음 문자로 시작할 수 있습니다.
 
 ```text
 =

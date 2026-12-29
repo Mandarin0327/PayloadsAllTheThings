@@ -251,7 +251,7 @@ ERROR: invalid input syntax for type numeric: "PostgreSQL 9.5.25 on x86_64-pc-li
 
 ## Blind Injection
 
-Blind SQL Injection is a type of SQL Injection attack that asks the database true or false questions and determines the answer based on the application's response.
+Blind SQL Injection은 데이터베이스에서 조건이 참인지 거짓인지를 애플리케이션의 응답을 통해 간접적으로 알 수 있는 SQL Injection 공격의 한 유형입니다.
 
 ### Boolean Based Injection
 

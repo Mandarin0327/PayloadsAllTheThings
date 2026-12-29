@@ -45,9 +45,9 @@
 
 ## Methodology
 
-Command injection, also known as shell injection, is a type of attack in which the attacker can execute arbitrary commands on the host operating system via a vulnerable application. This vulnerability can exist when an application passes unsafe user-supplied data (forms, cookies, HTTP headers, etc.) to a system shell. In this context, the system shell is a command-line interface that processes commands to be executed, typically on a Unix or Linux system.
+Command injection은 shell injection이라고도 하며, 취약한 애플리케이션을 통해 공격자가 호스트 운영체제에서 임의의 명령을 실행할 수 있는 공격 유형입니다. 애플리케이션이 양식, cookie, HTTP 헤더 등을 통해 받은 사용자 데이터를 안전하게 처리하지 않고 시스템 shell에 전달하면 이런 취약점이 생길 수 있습니다. 여기서 시스템 shell은 주로 Unix나 Linux에서 실행할 명령을 처리하는 명령줄 인터페이스입니다.
 
-The danger of command injection is that it can allow an attacker to execute any command on the system, potentially leading to full system compromise.
+Command injection이 발생하면 공격자가 시스템에서 임의의 명령을 실행할 수 있으므로 시스템 전체가 침해될 위험이 있습니다.
 
 **Example of Command Injection with PHP**:
 Suppose you have a PHP script that takes a user input to ping a specified IP address or domain:

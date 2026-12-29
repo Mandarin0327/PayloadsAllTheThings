@@ -21,7 +21,7 @@
 
 ## Methodology
 
-SSI Injection occurs when an attacker can input Server Side Include directives into a web application. SSIs are directives that can include files, execute commands, or print environment variables/attributes. If user input is not properly sanitized within an SSI context, this input can be used to manipulate server-side behavior and access sensitive information or execute commands.
+SSI Injection은 공격자가 웹 애플리케이션에 Server Side Include 지시어를 입력할 수 있을 때 발생합니다. SSI 지시어는 파일을 포함하거나 명령을 실행하고 환경 변수 또는 속성을 출력할 수 있습니다. SSI를 처리하는 위치에서 사용자 입력을 제대로 정제하지 않으면 서버 동작이 조작되거나 민감한 정보가 노출되거나 명령이 실행될 수 있습니다.
 
 SSI format: `<!--#directive param="value" -->`
 

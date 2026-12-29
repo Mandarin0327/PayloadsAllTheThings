@@ -10,7 +10,7 @@
 
 ## Methodology
 
-Insecure Management Interface vulnerabilities arise when administrative interfaces of systems or applications are improperly secured, allowing unauthorized or malicious users to gain access, modify configurations, or exploit sensitive operations. These interfaces are often critical for maintaining, monitoring, and controlling systems and must be secured rigorously.
+Insecure Management Interface 취약점은 시스템이나 애플리케이션의 관리 인터페이스를 충분히 보호하지 않을 때 발생합니다. 권한이 없거나 악의적인 의도를 가진 사용자가 관리 인터페이스에 접근해 설정을 변경하거나 민감한 기능을 악용할 수 있습니다. 이러한 인터페이스는 시스템의 유지보수와 모니터링, 제어에 중요한 역할을 하므로 철저히 보호해야 합니다.
 
 * Lack of Authentication or Weak Authentication:
     * Interfaces accessible without requiring credentials.
@@ -31,9 +31,9 @@ Insecure Management Interface vulnerabilities arise when administrative interfac
 
 **Examples**:
 
-* **Network Devices**: Routers, switches, or firewalls with default credentials or unpatched vulnerabilities.
-* **Web Applications**: Admin panels without authentication or exposed via predictable URLs (e.g., /admin).
-* **Cloud Services**: API endpoints without proper authentication or overly permissive roles.
+* **Network Devices**: 기본 인증 정보를 그대로 사용하거나 취약점 패치를 적용하지 않은 라우터, 스위치, 방화벽 등이 해당합니다.
+* **Web Applications**: 인증 절차가 없거나 예측하기 쉬운 URL(예를 들어 /admin)로 노출된 관리자 페이지가 해당합니다.
+* **Cloud Services**: 인증 절차가 미흡한 API endpoint나 과도한 권한이 부여된 역할이 해당합니다.
 
 ## References
 

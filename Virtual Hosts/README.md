@@ -26,7 +26,7 @@
 
 ## Methodology
 
-When a web server hosts multiple websites on the same IP address, it uses **Virtual Hosting** to decide which site to serve when a request comes in.
+웹 서버가 하나의 IP 주소에서 여러 웹사이트를 호스팅할 때는 **Virtual Hosting**을 통해 요청이 들어올 때마다 어떤 사이트를 제공할지 결정합니다.
 
 HTTP/1.1 이상에서는 모든 요청에 `Host` 헤더가 포함되어야 합니다.
 

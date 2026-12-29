@@ -63,7 +63,7 @@ We can use the `..` characters to access the parent directory, the following str
 
 ### Double URL Encoding
 
-Double URL encoding is the process of applying URL encoding twice to a string. In URL encoding, special characters are replaced with a % followed by their hexadecimal ASCII value. Double encoding repeats this process on the already encoded string.
+Double URL encoding은 문자열에 URL encoding을 두 번 적용하는 과정입니다. URL encoding에서는 특수 문자를 % 기호와 해당 문자의 ASCII 값을 16진수로 표기한 문자열로 바꿉니다. Double encoding은 한 번 인코딩한 문자열에 이 과정을 다시 적용합니다.
 
 | Character | Encoded |
 | --------- | ------- |
@@ -155,7 +155,7 @@ These exploits affect mechanism linked to specific technologies.
 
 ### UNC Share
 
-A UNC (Universal Naming Convention) share is a standard format used to specify the location of resources, such as shared files, directories, or devices, on a network in a platform-independent manner. It is commonly used in Windows environments but is also supported by other operating systems.
+UNC (Universal Naming Convention)는 네트워크에서 공유 파일, 디렉터리, 장치 등 리소스의 위치를 플랫폼과 무관하게 지정하는 표준 표기법입니다. Windows 환경에서 주로 사용하며 다른 운영체제에서도 지원합니다.
 
 An attacker can inject a **Windows** UNC share (`\\UNC\share\name`) into a software system to potentially redirect access to an unintended location or arbitrary file.
 

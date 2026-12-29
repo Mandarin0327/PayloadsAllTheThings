@@ -110,7 +110,7 @@ See: [CVE-2020-7245](https://nvd.nist.gov/vuln/detail/CVE-2020-7245)
 
 ### Account Takeover Due To Unicode Normalization Issue
 
-When processing user input involving unicode for case mapping or normalisation, unexpected behavior can occur.  
+사용자 입력에 포함된 Unicode 문자의 대소문자를 변환하거나 문자열을 정규화할 때 예상치 못한 동작이 발생할 수 있습니다.  
 
 * Victim account: `demo@gmail.com`
 * Attacker account: `demⓞ@gmail.com`

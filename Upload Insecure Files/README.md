@@ -387,7 +387,7 @@ convert shellexec.jpeg whatever.gif
 
 #### CVE-2022-44268
 
-CVE-2022-44268 is an information disclosure vulnerability identified in ImageMagick. An attacker can exploit this by crafting a malicious image file that, when processed by ImageMagick, can disclose information from the local filesystem of the server running the vulnerable version of the software.
+CVE-2022-44268은 ImageMagick에서 발견된 정보 노출 취약점입니다. 취약한 버전의 ImageMagick이 악의적으로 조작된 이미지 파일을 처리할 때 해당 서버의 로컬 파일 시스템에 있는 정보가 노출될 수 있습니다.
 
 * Generate the payload
 

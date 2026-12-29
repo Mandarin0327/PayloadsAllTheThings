@@ -16,9 +16,9 @@
 
 ## Methodology
 
-An open redirect vulnerability occurs when a web application or server uses unvalidated, user-supplied input to redirect users to other sites. This can allow an attacker to craft a link to the vulnerable site which redirects to a malicious site of their choosing.
+open redirect는 웹 애플리케이션이나 서버가 사용자 입력을 검증하지 않고 해당 입력에 따라 사용자를 다른 사이트로 이동시킬 때 발생하는 취약점입니다. 이 경우 취약한 사이트로 연결되는 것처럼 보이는 링크를 클릭해도 공격자가 지정한 악성 사이트로 이동할 수 있습니다.
 
-Attackers can leverage this vulnerability in phishing campaigns, session theft, or forcing a user to perform an action without their consent.
+이 취약점은 phishing이나 session theft에 악용될 수 있으며, 사용자가 동의하지 않은 작업을 수행하게 만들 수도 있습니다.
 
 **Example**: 사용자가 링크를 클릭하면 미리 저장해 둔 선호 홈페이지로 자동 이동하는 기능이 있는 웹 애플리케이션을 가정해 보겠습니다. 이 기능은 다음과 같이 구현할 수 있습니다.
 
