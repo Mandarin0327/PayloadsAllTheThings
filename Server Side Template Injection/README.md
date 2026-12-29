@@ -1,6 +1,6 @@
 # Server Side Template Injection
 
-> Template injection allows an attacker to include template code into an existing (or not) template. A template engine makes designing HTML pages easier by using static template files which at runtime replaces variables/placeholders with actual values in the HTML pages.
+> Template injection은 공격자가 기존 템플릿이나 새 템플릿에 템플릿 코드를 삽입할 수 있는 취약점입니다. 템플릿 엔진은 실행 시점에 정적 템플릿 파일의 변수나 자리표시자를 실제 값으로 바꿔 주므로 HTML 페이지를 더 쉽게 설계할 수 있습니다.
 
 ## Summary
 

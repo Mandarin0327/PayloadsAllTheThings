@@ -1,6 +1,6 @@
 # Common WAF Bypass
 
-> WAFs are designed to filter out malicious content by inspecting incoming and outgoing traffic for patterns indicative of attacks. Despite their sophistication, WAFs often struggle to keep up with the diverse methods attackers use to obfuscate and modify their payloads to circumvent detection.
+> WAF는 들어오고 나가는 트래픽에서 공격 징후에 해당하는 패턴을 찾아 악성 콘텐츠를 걸러 내도록 설계되었습니다. WAF가 정교해지더라도 공격자가 탐지를 피하려고 payload를 난독화하고 변형하는 다양한 방식을 모두 따라잡기는 어렵습니다.
 
 ## Summary
 
@@ -60,7 +60,7 @@
 
 ## Chrome Auditor
 
-NOTE: Chrome Auditor is deprecated and removed on latest version of Chrome and Chromium Browser.
+NOTE: Chrome Auditor는 지원이 중단되었으며 최신 버전의 Chrome과 Chromium Browser에서 제거되었습니다.
 
 * 9th August 2018
 

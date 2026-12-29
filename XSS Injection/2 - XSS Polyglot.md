@@ -1,6 +1,6 @@
 # Polyglot XSS
 
-A polyglot XSS is a type of cross-site scripting (XSS) payload designed to work across multiple contexts within a web application, such as HTML, JavaScript, and attributes. It exploits the application’s inability to properly sanitize input in different parsing scenarios.
+polyglot XSS는 웹 애플리케이션의 HTML, JavaScript, 속성 등 여러 문맥에서 동작하도록 설계된 cross-site scripting (XSS) payload의 일종입니다. 애플리케이션이 파싱 문맥에 맞게 입력을 정제하지 못할 때 문제가 됩니다.
 
 * Polyglot XSS - 0xsobky
 

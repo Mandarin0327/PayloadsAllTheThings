@@ -17,7 +17,7 @@ The following payloads are based on Client Side Template Injection.
 
 `ng-app` directive must be present in a root element to allow the client-side injection (cf. [AngularJS: API: ngApp](https://docs.angularjs.org/api/ng/directive/ngApp)).
 
-> AngularJS as of version 1.6 have removed the sandbox altogether
+> AngularJS는 1.6 버전부터 sandbox를 완전히 제거했습니다.
 
 AngularJS 1.6+ by [Mario Heiderich](https://twitter.com/cure53berlin)
 
@@ -296,7 +296,7 @@ Shorter 1.0.1 - 1.1.5 && > 1.6.0 by Lewis Ardern (Synopsys) and Gareth Heyes (Po
 
 ## Automatic Sanitization
 
-> To systematically block XSS bugs, Angular treats all values as untrusted by default. When a value is inserted into the DOM from a template, via property, attribute, style, class binding, or interpolation, Angular sanitizes and escapes untrusted values.
+> Angular는 XSS를 체계적으로 차단하기 위해 기본적으로 모든 값을 신뢰할 수 없는 것으로 취급합니다. 속성, HTML 특성, 스타일, 클래스 바인딩 또는 문자열 보간을 통해 템플릿의 값이 DOM에 삽입될 때 Angular는 신뢰할 수 없는 값을 정제하고 이스케이프합니다.
 
 However, it is possible to mark a value as trusted and prevent the automatic sanitization with these methods:
 

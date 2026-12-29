@@ -1,6 +1,6 @@
 # XML External Entity
 
-> An XML External Entity attack is a type of attack against an application that parses XML input and allows XML entities. XML entities can be used to tell the XML parser to fetch specific content on the server.
+> XML External Entity 공격은 XML 입력을 파싱하고 XML entity 사용을 허용하는 애플리케이션을 대상으로 합니다. XML entity를 통해 XML 파서가 서버의 특정 콘텐츠를 가져오게 할 수 있습니다.
 
 ## Summary
 
@@ -49,10 +49,10 @@
 
 ## Detect The Vulnerability
 
-**Internal Entity**: If an entity is declared within a DTD it is called an internal entity.
+**Internal Entity**: DTD 내부에 선언한 entity를 internal entity라고 합니다.
 Syntax: `<!ENTITY entity_name "entity_value">`
 
-**External Entity**: If an entity is declared outside a DTD it is called an external entity. Identified by `SYSTEM`.
+**External Entity**: DTD 외부에 선언한 entity를 external entity라고 합니다. `SYSTEM` 키워드로 구분합니다.
 Syntax: `<!ENTITY entity_name SYSTEM "entity_value">`
 
 Basic entity test, when the XML parser parses the external entities the result should contain "John" in `firstName` and "Doe" in `lastName`. Entities are defined inside the `DOCTYPE` element.
@@ -68,7 +68,7 @@ Basic entity test, when the XML parser parses the external entities the result s
 
 It might help to set the `Content-Type: application/xml` in the request when sending XML payload to the server.
 
-These are different types of entities in XML:
+XML에는 다음과 같은 유형의 entity가 있습니다.
 
 | Type             | Prefix   | Where usable                |
 | ---------------- | -------- | --------------------------- |

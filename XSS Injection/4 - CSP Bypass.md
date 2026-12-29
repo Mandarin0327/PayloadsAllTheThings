@@ -1,6 +1,6 @@
 # CSP Bypass
 
-> A Content Security Policy (CSP) is a security feature that helps prevent cross-site scripting (XSS), data injection attacks, and other code-injection vulnerabilities in web applications. It works by specifying which sources of content (like scripts, styles, images, etc.) are allowed to load and execute on a webpage.
+> Content Security Policy (CSP)는 웹 애플리케이션의 cross-site scripting (XSS), data injection 공격 및 기타 code injection 취약점을 예방하는 데 도움이 되는 보안 기능입니다. 웹 페이지에서 스크립트, 스타일, 이미지 등 콘텐츠를 불러오고 실행할 수 있는 출처를 지정하는 방식으로 동작합니다.
 
 ## Summary
 

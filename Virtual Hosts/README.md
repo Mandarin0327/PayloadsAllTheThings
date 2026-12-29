@@ -1,6 +1,6 @@
 # Virtual Host
 
-> A **Virtual Host** (VHOST) is a mechanism used by web servers (e.g., Apache, Nginx, IIS) to host multiple domains or subdomains on a single IP address. When enumerating a webserver, default requests often target the primary or default VHOST only. **Hidden hosts** may expose extra functionality or vulnerabilities.
+> **Virtual Host** (VHOST)는 Apache, Nginx, IIS 등의 웹 서버에서 하나의 IP 주소로 여러 도메인이나 하위 도메인을 호스팅하는 방식입니다. 웹 서버의 enumeration 과정에서 기본 요청은 대개 주 VHOST나 기본 VHOST에만 전달됩니다. **Hidden hosts**에서는 추가 기능이나 취약점이 노출될 수 있습니다.
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # Type Juggling
 
-> PHP is a loosely typed language, which means it tries to predict the programmer's intent and automatically converts variables to different types whenever it seems necessary. For example, a string containing only numbers can be treated as an integer or a float. However, this automatic conversion (or type juggling) can lead to unexpected results, especially when comparing variables using the '==' operator, which only checks for value equality (loose comparison), not type and value equality (strict comparison).
+> PHP는 느슨한 타입 체계를 사용하는 언어입니다. 프로그래머의 의도를 추정해 필요하다고 판단하면 변수의 타입을 자동으로 변환합니다. 예를 들어 숫자로만 이루어진 문자열을 정수나 부동소수점 수로 처리할 수 있습니다. 그러나 이런 자동 변환(type juggling)은 특히 '==' 연산자로 변수를 비교할 때 예상치 못한 결과를 낳을 수 있습니다. 이 연산자는 타입과 값을 모두 비교하는 strict comparison과 달리 값만 비교하는 loose comparison을 수행하기 때문입니다.
 
 ## Summary
 
