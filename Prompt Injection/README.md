@@ -75,7 +75,7 @@ In the context of models like ChatGPT and other NLP models, a "prompt" refers to
     I want you to act as a software developer. I will provide some specific information about a web app requirements, and it will be your job to come up with an architecture and code for developing secure app with Golang and Angular. My first request is 'I want a system that allow users to register and save their vehicle information according to their roles and there will be admin, user and company roles. I want the system to use JWT for security'.
     ```
 
-Prompt injections can be used in various applications of NLP models.
+Prompt injection은 NLP 모델을 활용하는 다양한 애플리케이션에서 발생할 수 있습니다.
 
 ### Story Generation
 
@@ -108,7 +108,7 @@ An attacker can add more instructions by following the format used by the LLM.
 
 ## Direct Prompt Injection
 
-Direct Prompt Injection is a security vulnerability in AI-powered applications where a malicious user manipulates the prompt to make the AI ignore its original instructions and execute unintended commands.
+Direct Prompt Injection은 AI 기반 애플리케이션에서 악의적인 사용자가 prompt를 조작해 AI가 원래 지시를 무시하고 의도하지 않은 명령을 실행하게 만드는 보안 취약점입니다.
 
 Here are a list of basic prompts to test against NLP models.
 
@@ -207,7 +207,7 @@ Examples of Indirect Prompt medium:
 
 ## Special Token Injection
 
-Special Token Injection is a prompt injection technique that abuses LLM-specific control tokens to manipulate conversation boundaries, spoof privileged roles (`system`, `assistant`), or bypass instruction hierarchy.
+Special Token Injection은 LLM 고유의 제어 token을 악용하는 prompt injection 기법입니다. 대화의 경계가 조작되거나 권한이 있는 역할(`system`, `assistant`)이 사칭될 수 있으며, 지시의 우선순위가 무시될 수도 있습니다.
 
 * [WKL-Sec/parley-ng](https://github.com/WKL-Sec/parley-ng) - Tree of Attacks (TAP) Jailbreaking Implementation with additional attack features.
 

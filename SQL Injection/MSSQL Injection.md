@@ -338,7 +338,7 @@ RESTORE VERIFYONLY FROM DISK = '\\10.10.10.10\file'
 
 ## MSSQL Trusted Links
 
-A trusted link in Microsoft SQL Server is a linked server relationship that allows one SQL Server instance to execute queries and even remote procedures on another server (or external OLE DB source) as if the remote server were part of the local environment. Linked servers expose options that control whether remote procedures and RPC calls are allowed and what security context is used on the remote server.
+Microsoft SQL Server에서 trusted link는 한 SQL Server 인스턴스가 다른 서버나 외부 OLE DB 데이터 원본을 로컬 환경의 일부처럼 사용해 쿼리와 원격 프로시저를 실행할 수 있도록 연결한 관계입니다. Linked server 설정에서 원격 프로시저와 RPC 호출의 허용 여부를 제어하고 원격 서버에 적용할 보안 컨텍스트를 지정할 수 있습니다.
 
 > The links between databases work even across forest trusts.
 

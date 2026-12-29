@@ -226,7 +226,7 @@ Validation failed: Unhandled Java exception: com.fasterxml.jackson.databind.exc.
 
 **SnakeYAML**:
 
-SnakeYAML is a popular Java-based library used for parsing and emitting YAML (YAML Ain't Markup Language) data. It provides an easy-to-use API for working with YAML, a human-readable data serialization standard commonly used for configuration files and data exchange.
+SnakeYAML은 YAML (YAML Ain't Markup Language) 데이터를 파싱하고 출력하는 데 널리 쓰이는 Java 라이브러리입니다. YAML은 사람이 읽기 쉬워 설정 파일과 데이터 교환에 자주 쓰이는 데이터 직렬화 표준입니다. SnakeYAML은 YAML을 손쉽게 다룰 수 있는 API를 제공합니다.
 
 ```yaml
 !!javax.script.ScriptEngineManager [
@@ -257,7 +257,7 @@ Java에서 ViewState는 JavaServer Faces (JSF) 같은 프레임워크가 웹 애
 
 ### Storage
 
-The `javax.faces.STATE_SAVING_METHOD` is a configuration parameter in JavaServer Faces (JSF). It specifies how the framework should save the state of a component tree (the structure and data of UI components on a page) between HTTP requests.
+`javax.faces.STATE_SAVING_METHOD`는 JavaServer Faces (JSF)의 설정 매개변수입니다. HTTP 요청과 다음 요청 사이에 프레임워크가 컴포넌트 트리의 상태를 어떻게 저장할지 지정합니다. 컴포넌트 트리는 페이지에 있는 UI 컴포넌트의 구조와 데이터를 나타냅니다.
 
 The storage method can also be inferred from the viewstate representation in the HTML body.
 
@@ -272,7 +272,7 @@ MyFaces는 기본적으로 ViewState를 암호화하는 데 DES를, 인증하는
 | -------------------- | --------- |
 | DES ECB (default)    | HMAC-SHA1 |
 
-Supported encryption methods are BlowFish, 3DES, AES and are defined by a context parameter.
+지원하는 암호화 방식은 BlowFish, 3DES, AES이며 context parameter로 지정합니다.
 The value of these parameters and their secrets can be found inside these XML clauses.
 
 ```xml

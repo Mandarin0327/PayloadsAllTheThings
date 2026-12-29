@@ -26,7 +26,7 @@
 
 ## Methodology
 
-In JavaScript, prototypes are what allow objects to inherit features from other objects. If an attacker is able to add or modify properties of `Object.prototype`, they can essentially affect all objects that inherit from that prototype, potentially leading to various kinds of security risks.
+JavaScript에서 객체는 prototype을 통해 다른 객체의 기능을 상속받습니다. 공격자가 `Object.prototype`의 속성을 추가하거나 변경할 수 있으면 해당 prototype을 상속하는 모든 객체가 영향을 받을 수 있어 여러 보안 문제가 발생할 수 있습니다.
 
 ```js
 var myDog = new Dog();
@@ -163,7 +163,7 @@ __proto__.baaebfc = baaebfc
 
 ### Prototype Pollution Gadgets
 
-A "gadget" in the context of vulnerabilities typically refers to a piece of code or functionality that can be exploited or leveraged during an attack. When we talk about a "prototype pollution gadget," we're referring to a specific code path, function, or feature of an application that is susceptible to or can be exploited through a prototype pollution attack.
+보안 취약점에서 "gadget"은 일반적으로 공격에 이용될 수 있는 코드 조각이나 기능을 뜻합니다. "prototype pollution gadget"은 애플리케이션에서 prototype pollution의 영향을 받거나 이를 통해 악용될 수 있는 특정 코드 경로, 함수 또는 기능을 가리킵니다.
 
 Either create your own gadget using part of the source with [yeswehack/pp-finder](https://github.com/yeswehack/pp-finder), or try to use already discovered gadgets [yuske/server-side-prototype-pollution](https://github.com/yuske/server-side-prototype-pollution) / [BlackFan/client-side-prototype-pollution](https://github.com/BlackFan/client-side-prototype-pollution).
 

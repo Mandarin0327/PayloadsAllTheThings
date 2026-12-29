@@ -117,7 +117,7 @@ Other extensions that can be abused to trigger other vulnerabilities.
 
 **File Identification**:
 
-MIME type, a MIME type (Multipurpose Internet Mail Extensions type) is a standardized identifier that tells browsers, servers, and applications what kind of file or data is being handled. It consists of a type and a subtype, separated by a slash. Change `Content-Type : application/x-php` or `Content-Type : application/octet-stream` to `Content-Type : image/gif` to disguise the content as an image.
+MIME type (Multipurpose Internet Mail Extensions type)은 브라우저, 서버, 애플리케이션이 처리하는 파일이나 데이터의 종류를 알려 주는 표준 식별자입니다. 유형과 하위 유형을 슬래시로 구분해 표기합니다. Change `Content-Type : application/x-php` or `Content-Type : application/octet-stream` to `Content-Type : image/gif` to disguise the content as an image.
 
 * Common images content-types:
 
@@ -387,7 +387,7 @@ convert shellexec.jpeg whatever.gif
 
 #### CVE-2022-44268
 
-CVE-2022-44268 is an information disclosure vulnerability identified in ImageMagick. An attacker can exploit this by crafting a malicious image file that, when processed by ImageMagick, can disclose information from the local filesystem of the server running the vulnerable version of the software.
+CVE-2022-44268은 ImageMagick에서 발견된 정보 노출 취약점입니다. 취약한 버전의 ImageMagick이 악의적으로 조작된 이미지 파일을 처리할 때 해당 서버의 로컬 파일 시스템에 있는 정보가 노출될 수 있습니다.
 
 * Generate the payload
 

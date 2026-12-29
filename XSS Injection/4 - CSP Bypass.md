@@ -143,7 +143,7 @@ Source: [@404death](https://twitter.com/404death/status/1191222237782659072)
 
 **Payload**:
 
-In default `php:apache` image configuration, PHP cannot modify headers when the response's data has already been written. This event occurs when a warning is raised by PHP engine.
+`php:apache` 이미지의 기본 설정에서는 응답 데이터가 이미 출력된 뒤에는 PHP가 헤더를 변경할 수 없습니다. PHP 엔진에서 경고가 발생하면 이런 상황이 생길 수 있습니다.
 
 Here are several ways to generate a warning:
 

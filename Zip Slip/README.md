@@ -15,7 +15,7 @@
 
 ## Methodology
 
-The Zip Slip vulnerability is a critical security flaw that affects the handling of archive files, such as ZIP, TAR, or other compressed file formats. This vulnerability allows an attacker to write arbitrary files outside of the intended extraction directory, potentially overwriting critical system files, executing malicious code, or gaining unauthorized access to sensitive information.
+Zip Slip은 ZIP, TAR 등 압축 파일을 처리할 때 발생하는 심각한 보안 취약점입니다. 공격자가 지정된 압축 해제 디렉터리 밖에 임의의 파일을 쓸 수 있어 중요한 시스템 파일이 덮어쓰이거나 악성 코드가 실행될 수 있으며, 민감한 정보에 대한 무단 접근으로도 이어질 수 있습니다.
 
 **Example**: Suppose an attacker creates a ZIP file with the following structure:
 

@@ -23,7 +23,7 @@
 
 ## Methodology
 
-IDOR stands for Insecure Direct Object Reference. It's a type of security vulnerability that arises when an application provides direct access to objects based on user-supplied input. As a result, attackers can bypass authorization and access resources in the system directly, potentially leading to unauthorized information disclosure, modification, or deletion.
+IDOR는 Insecure Direct Object Reference의 약자입니다. 애플리케이션이 사용자가 입력한 값을 바탕으로 객체에 직접 접근하도록 허용할 때 발생할 수 있는 보안 취약점입니다. 권한 검사를 거치지 않고 시스템 리소스에 직접 접근할 수 있게 되면 정보가 무단으로 공개되거나 변경 또는 삭제될 수 있습니다.
 
 **Example of IDOR**:
 

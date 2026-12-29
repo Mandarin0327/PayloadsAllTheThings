@@ -22,9 +22,9 @@
 
 ## Bruteforce
 
-In a web context, brute-forcing refers to the method of attempting to gain unauthorized access to web applications, particularly through login forms or other user input fields. Attackers systematically input numerous combinations of credentials or other values (e.g., iterating through numeric ranges) to exploit weak passwords or inadequate security measures.
+웹 환경에서 brute-forcing은 주로 로그인 양식이나 그 밖의 사용자 입력란을 통해 웹 애플리케이션에 무단으로 접근하려는 공격 기법입니다. 인증 정보의 다양한 조합이나 일정 범위의 숫자 등 여러 값을 체계적으로 반복해서 시도하는 것이 특징입니다. 비밀번호가 약하거나 보안 조치가 미흡한 경우 특히 위험합니다.
 
-For instance, they might submit thousands of username and password combinations or guess security tokens by iterating through a range, such as 0 to 10,000. This method can lead to unauthorized access and data breaches if not mitigated effectively.
+For instance, they might submit thousands of username and password combinations or guess security tokens by iterating through a range, such as 0 to 10,000. 이러한 공격에 적절히 대응하지 않으면 무단 접근과 데이터 유출로 이어질 수 있습니다.
 
 웹 애플리케이션을 이러한 brute-force 공격으로부터 보호하려면 rate limiting, 계정 잠금 정책, CAPTCHA, 강력한 비밀번호 사용 요건 등의 대책이 필수적입니다.
 

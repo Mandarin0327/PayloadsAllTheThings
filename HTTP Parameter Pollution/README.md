@@ -17,7 +17,7 @@
 
 ## Methodology
 
-HTTP Parameter Pollution (HPP) is a web security vulnerability where an attacker injects multiple instances of the same HTTP parameter into a request. The server's behavior when processing duplicate parameters can vary, potentially leading to unexpected or exploitable behavior.
+HTTP Parameter Pollution (HPP)은 하나의 요청에 이름이 같은 HTTP 매개변수가 여러 번 들어갈 때 발생할 수 있는 웹 보안 취약점입니다. 중복된 매개변수를 처리하는 방식이 서버마다 달라 예기치 않은 동작이 발생하거나 공격에 악용될 수 있습니다.
 
 HPP can target two levels:
 

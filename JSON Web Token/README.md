@@ -189,8 +189,8 @@ If a server’s code is expecting a token with "alg" set to RSA, but receives a 
 
 Because the public key can sometimes be obtained by the attacker, the attacker can modify the algorithm in the header to HS256 and then use the RSA public key to sign the data. When the applications use the same RSA key pair as their TLS web server: `openssl s_client -connect example.com:443 | openssl x509 -pubkey -noout`
 
-> The algorithm **HS256** uses the secret key to sign and verify each message.
-> The algorithm **RS256** uses the private key to sign the message and uses the public key for authentication.
+> **HS256** 알고리즘은 각 메시지의 서명과 검증에 같은 비밀 키를 사용합니다.
+> **RS256** 알고리즘은 개인 키로 메시지에 서명하고 공개 키로 서명을 검증합니다.
 
 ```python
 import jwt

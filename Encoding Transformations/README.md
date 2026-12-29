@@ -87,7 +87,7 @@ SELECT 'a' = 'ᵃ' COLLATE utf8mb4_0900_as_cs;
 
 ## Base64
 
-Base64 encoding is a method for converting binary data (like images or files) or text with special characters into a readable string that uses only ASCII characters (A-Z, a-z, 0-9, +, and /). Every 3 bytes of input are divided into 4 groups of 6 bits and mapped to 4 Base64 characters. If the input isn't a multiple of 3 bytes, the output is padded with `=` characters.
+Base64 encoding은 이미지나 파일 같은 바이너리 데이터 또는 특수 문자가 포함된 텍스트를 ASCII 문자(A-Z, a-z, 0-9, +, /)로만 이루어진 읽을 수 있는 문자열로 변환하는 방식입니다. 입력 데이터 3바이트를 6비트씩 네 그룹으로 나누고 각 그룹을 Base64 문자 하나에 대응시킵니다. 입력 바이트 수가 3의 배수가 아니면 출력 끝에 `=` 문자를 채워 넣습니다.
 
 ```ps1
 echo -n admin | base64                            

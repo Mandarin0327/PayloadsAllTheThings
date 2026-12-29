@@ -279,15 +279,15 @@ Found 27 ways to reach the "Skill" node from the "Query" node:
 
 ## Methodology
 
-GraphQL supports three main operation types: **queries**, **mutations**, and **subscriptions**.
+GraphQL은 크게 **queries**, **mutations**, **subscriptions** 세 가지 연산 유형을 지원합니다.
 
 ### Queries
 
-GraphQL queries are used to request specific fields from a schema, and the structure of your query directly mirrors the JSON response you will receive. At its simplest, querying data means selecting a root field (like `user`, `posts`, or `teams`) and then specifying which subfields you want returned. Unlike REST, you never get extra data, everything must be explicitly requested.
+GraphQL에서는 쿼리로 스키마의 특정 필드를 요청합니다. 반환되는 JSON 응답은 쿼리와 같은 구조를 따릅니다. 가장 기본적인 조회는 `user`, `posts`, `teams` 같은 루트 필드를 선택하고 반환받을 하위 필드를 지정하는 방식입니다. REST와 달리 명시적으로 요청한 데이터만 반환됩니다.
 
 #### Basic Query
 
-The simplest query uses the shorthand syntax, where the `query` keyword is omitted. You just define the fields you want starting from the root object.
+가장 간단한 쿼리는 `query` 키워드를 생략하는 축약 문법을 사용합니다. 루트 객체에서 시작해 필요한 필드만 지정하면 됩니다.
 
 ```js
 {
@@ -298,7 +298,7 @@ The simplest query uses the shorthand syntax, where the `query` keyword is omitt
 }
 ```
 
-This tells the server to return the `id` and `name` fields from the user object. The response will follow the exact same structure. If needed, the full syntax can be used with the query keyword, but in most cases the shorthand is enough and commonly seen in real-world traffic.
+이 쿼리는 서버에 사용자 객체의 `id` 필드와 `name` 필드를 요청합니다. 응답도 같은 구조로 반환됩니다. 필요하면 query 키워드를 포함한 전체 문법을 쓸 수 있지만, 대부분 축약 문법으로 충분하며 실제 트래픽에서도 이 형태가 흔히 보입니다.
 
 ```js
 query {
@@ -313,7 +313,7 @@ query {
 
 #### Query with Arguments
 
-To retrieve specific data, arguments can be passed to fields. These behave like function parameters and are often used for IDs, filters, or search queries.
+특정 데이터를 조회하려면 필드에 인수를 전달할 수 있습니다. 인수는 함수의 매개변수처럼 동작하며 주로 ID, 필터, 검색어 등을 지정하는 데 쓰입니다.
 
 ```js
 {
@@ -328,7 +328,7 @@ This allows precise targeting of objects and is a common entry point for testing
 
 #### Nested Queries
 
-GraphQL allows deep traversal of relationships in a single request. Instead of chaining multiple API calls, you can explore linked objects directly.
+GraphQL은 요청 한 번으로 여러 단계에 걸친 객체 간 관계를 탐색할 수 있습니다. API를 여러 번 연이어 호출할 필요 없이 서로 연결된 객체를 직접 조회할 수 있습니다.
 
 ```js
 {
@@ -379,7 +379,7 @@ Common scenario:
 
 > Query batching은 HTTP 요청 한 번으로 여러 쿼리를 서버에 보내는 GraphQL 기능입니다. 클라이언트는 쿼리별로 요청을 보내는 대신 쿼리 배열을 하나의 POST 요청에 담아 GraphQL 서버에 전달할 수 있습니다. HTTP 요청 수가 줄어 애플리케이션 성능이 향상될 수 있습니다.
 
-Query batching works by defining an array of operations in the request body. Each operation can have its own query, variables, and operation name. The server processes each operation in the array and returns an array of responses, one for each query in the batch.
+Query batching에서는 요청 본문에 여러 연산을 배열로 정의합니다. 각 연산은 고유한 쿼리와 변수, 연산 이름을 가질 수 있습니다. 서버는 배열의 각 연산을 처리한 뒤 쿼리별 응답을 하나의 배열로 묶어 반환합니다.
 
 ```json
 [
@@ -419,7 +419,7 @@ mutation {
 
 ## Injections
 
-> SQL and NoSQL Injections are still possible since GraphQL is just a layer between the client and the database.
+> GraphQL은 클라이언트와 데이터베이스 사이의 중간 계층이므로 GraphQL을 사용하더라도 SQL Injection과 NoSQL Injection이 발생할 수 있습니다.
 
 ### NOSQL Injection
 

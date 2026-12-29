@@ -14,7 +14,7 @@
 
 ## Methodology
 
-HTTP Response Splitting is a security vulnerability where an attacker manipulates an HTTP response by injecting Carriage Return (CR) and Line Feed (LF) characters (collectively called CRLF) into a response header. These characters mark the end of a header and the start of a new line in HTTP responses.
+HTTP Response Splitting은 공격자가 HTTP 응답 헤더에 Carriage Return (CR)과 Line Feed (LF) 문자(통칭 CRLF)를 삽입해 응답을 조작할 수 있는 보안 취약점입니다. HTTP 응답에서 이 두 문자는 헤더 한 줄의 끝과 다음 줄의 시작을 나타냅니다.
 
 **CRLF Characters**:
 

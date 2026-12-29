@@ -12,7 +12,7 @@
 
 ## Methodology
 
-Here are some examples of Denial of Service (DoS) attacks. These examples should serve as a reference for understanding the concept, but any DoS testing should be conducted cautiously, as it can disrupt the target environment and potentially result in loss of access or exposure of sensitive data.
+다음은 Denial of Service (DoS)의 개념을 이해하는 데 참고할 수 있는 공격 사례입니다. DoS 테스트는 대상 환경의 운영을 방해할 수 있고, 서비스에 접근할 수 없게 되거나 민감한 데이터가 노출될 수도 있으므로 각별한 주의가 필요합니다.
 
 ### Locking Customer Accounts
 
@@ -40,9 +40,9 @@ When a process is writing a file on the server, try to reach the maximum number 
 
 An alternative of this technique would be to fill a file used by the application until it reaches the maximum size allowed by the filesystem, for example it can occur on a SQLite database or a log file.
 
-FAT32 has a significant limitation of **4 GB**, which is why it's often replaced with exFAT or NTFS for larger files.
+FAT32는 파일 하나의 크기가 **4 GB**로 제한되므로 이보다 큰 파일을 다룰 때는 exFAT이나 NTFS를 사용하는 경우가 많습니다.
 
-Modern filesystems like BTRFS, ZFS, and XFS support exabyte-scale files, well beyond current storage capacities, making them future-proof for large datasets.
+BTRFS, ZFS, XFS와 같은 최신 파일 시스템은 현재의 저장 용량을 훨씬 뛰어넘는 엑사바이트 규모의 파일을 지원하므로 앞으로 데이터 규모가 커져도 대응할 수 있습니다.
 
 ### Memory Exhaustion - Technology Related
 

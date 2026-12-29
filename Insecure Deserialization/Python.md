@@ -43,7 +43,7 @@ auth_token = b64encode(cPickle.dumps(h))
 print("Your Auth Token : {}").format(auth_token)
 ```
 
-The vulnerability is introduced when a token is loaded from an user input.
+사용자 입력에서 token을 불러오는 과정에서 취약점이 발생합니다.
 
 ```python
 new_token = raw_input("New Auth Token : ")
@@ -92,7 +92,7 @@ __import__("os").popen("id && sleep 5").read() # Time-Based RCE
 
 ### PyYAML
 
-YAML deserialization is the process of converting YAML-formatted data back into objects in programming languages like Python, Ruby, or Java. YAML (YAML Ain't Markup Language) is popular for configuration files and data serialization because it is human-readable and supports complex data structures.
+YAML deserialization은 YAML 형식의 데이터를 Python, Ruby, Java 등의 프로그래밍 언어에서 사용하는 객체로 복원하는 과정입니다. YAML (YAML Ain't Markup Language)은 사람이 읽기 쉽고 복잡한 데이터 구조를 지원하므로 설정 파일과 데이터 직렬화에 널리 쓰입니다.
 
 ```yaml
 !!python/object/apply:time.sleep [10]

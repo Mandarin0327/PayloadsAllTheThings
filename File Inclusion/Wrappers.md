@@ -142,7 +142,7 @@ PHAR files work like ZIP files, when you can use the `phar://` to access files s
 
 ### PHAR deserialization
 
-:warning: This technique doesn't work on PHP 8+, the deserialization has been removed.
+:warning: PHP 8 이상에서는 해당 deserialization 과정이 제거되어 이 기법이 더 이상 동작하지 않습니다.
 
 If a file operation is now performed on our existing phar file via the `phar://` wrapper, then its serialized meta data is unserialized. This vulnerability occurs in the following functions, including file_exists: `include`, `file_get_contents`, `file_put_contents`, `copy`, `file_exists`, `is_executable`, `is_file`, `is_dir`, `is_link`, `is_writable`, `fileperms`, `fileinode`, `filesize`, `fileowner`, `filegroup`, `fileatime`, `filemtime`, `filectime`, `filetype`, `getimagesize`, `exif_read_data`, `stat`, `lstat`, `touch`, `md5_file`, etc.
 

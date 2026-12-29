@@ -78,7 +78,7 @@ email=victim@mail.com|hacker@mail.com
 
 ### Weak Password Reset Token
 
-The password reset token should be randomly generated and unique every time.
+비밀번호 재설정 token은 매번 무작위로 생성해야 하며, 이전에 발급한 값과 중복되지 않아야 합니다.
 Try to determine if the token expire or if it's always the same, in some cases the generation algorithm is weak and can be guessed. The following variables might be used by the algorithm.
 
 * Timestamp
@@ -110,7 +110,7 @@ See: [CVE-2020-7245](https://nvd.nist.gov/vuln/detail/CVE-2020-7245)
 
 ### Account Takeover Due To Unicode Normalization Issue
 
-When processing user input involving unicode for case mapping or normalisation, unexpected behavior can occur.  
+사용자 입력에 포함된 Unicode 문자의 대소문자를 변환하거나 문자열을 정규화할 때 예상치 못한 동작이 발생할 수 있습니다.  
 
 * Victim account: `demo@gmail.com`
 * Attacker account: `demⓞ@gmail.com`
@@ -173,7 +173,7 @@ Hackerone reports exploiting this bug
 
 ### Account Takeover via JWT
 
-JSON Web Token might be used to authenticate a user.
+사용자 인증에 JSON Web Token을 사용하기도 합니다.
 
 * Edit the JWT with another User ID / Email
 * Check for weak JWT signature

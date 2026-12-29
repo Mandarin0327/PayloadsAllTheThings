@@ -32,7 +32,7 @@
 
 ### UI Redressing
 
-UI Redressing is a Clickjacking technique where an attacker overlays a transparent UI element on top of a legitimate website or application.
+UI Redressing은 정상적인 웹사이트나 애플리케이션 화면 위에 투명한 UI 요소가 겹쳐 표시되는 Clickjacking 기법입니다.
 The transparent UI element contains malicious content or actions that are visually hidden from the user. By manipulating the transparency and positioning of elements,
 the attacker can trick the user into interacting with the hidden content, believing they are interacting with the visible interface.
 
@@ -52,7 +52,7 @@ the attacker can trick the user into interacting with the hidden content, believ
 
 Invisible Frames is a Clickjacking technique where attackers use hidden iframes to trick users into interacting with content from another website unknowingly.
 These iframes are made invisible by setting their dimensions to zero (height: 0; width: 0;) and removing their borders (border: none;).
-The content inside these invisible frames can be malicious, such as phishing forms, malware downloads, or any other harmful actions.
+눈에 보이지 않는 프레임 안에는 phishing 양식이나 악성 소프트웨어 다운로드 등 사용자에게 피해를 줄 수 있는 콘텐츠가 포함될 수 있습니다.
 
 * **How Invisible Frames Work:**
     * Hidden IFrame Creation: The attacker includes an `<iframe>` element in a webpage, setting its dimensions to zero and removing its border, making it invisible to the user.
@@ -67,7 +67,7 @@ The content inside these invisible frames can be malicious, such as phishing for
 
 ### Button/Form Hijacking
 
-Button/Form Hijacking is a Clickjacking technique where attackers trick users into interacting with invisible or hidden buttons/forms, leading to unintended actions on a legitimate website. By overlaying deceptive elements on top of visible buttons or forms, attackers can manipulate user interactions to perform malicious actions without the user's knowledge.
+Button/Form Hijacking은 사용자가 보이지 않거나 숨겨진 버튼 또는 양식을 조작하도록 속여 정상적인 웹사이트에서 의도하지 않은 작업을 수행하게 만드는 Clickjacking 기법입니다. 화면에 보이는 버튼이나 양식 위에 다른 요소가 겹쳐 있으면 사용자가 알아차리지 못하는 사이에 입력이 조작되어 악의적인 동작이 실행될 수 있습니다.
 
 * **How Button/Form Hijacking Works:**
     * Visible Interface: The attacker presents a visible button or form to the user, encouraging them to click or interact with it.

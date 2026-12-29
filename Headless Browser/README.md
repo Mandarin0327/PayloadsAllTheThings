@@ -146,7 +146,7 @@ Port Scanning: Timing attack
 
 **Consideration**:
 
-* Chrome blocks by default a list of "known ports"
+* Chrome은 기본적으로 "known ports" 목록에 있는 포트로의 연결을 차단합니다.
 * Chrome blocks access to local network addresses except localhost through 0.0.0.0
 
 ### DNS Rebinding

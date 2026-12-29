@@ -10,9 +10,9 @@
 
 ## Methodology
 
-Mass assignment vulnerabilities are most common in web applications that use Object-Relational Mapping (ORM) techniques or functions to map user input to object properties, where properties can be updated all at once instead of individually. Many popular web development frameworks such as Ruby on Rails, Django, and Laravel (PHP) offer this functionality.
+Mass assignment 취약점은 Object-Relational Mapping (ORM) 기법이나 함수를 사용해 사용자 입력을 객체 속성에 연결하는 웹 애플리케이션에서 가장 흔히 발생합니다. 이런 방식에서는 속성을 하나씩 갱신할 필요 없이 여러 속성을 한꺼번에 갱신할 수 있습니다. Ruby on Rails, Django, Laravel (PHP) 등 널리 쓰이는 웹 개발 프레임워크에서 이 기능을 제공합니다.
 
-For instance, consider a web application that uses an ORM and has a user object with the attributes `username`, `email`, `password`, and `isAdmin`. In a normal scenario, a user might be able to update their own username, email, and password through a form, which the server then assigns to the user object.
+예를 들어 ORM을 사용하는 웹 애플리케이션의 사용자 객체에 `username`, `email`, `password`, `isAdmin` 속성이 있다고 가정해 보겠습니다. 일반적으로 사용자는 입력 양식에서 자신의 사용자 이름, 이메일, 비밀번호를 변경할 수 있고, 서버는 이 값을 사용자 객체에 할당합니다.
 
 However, an attacker may attempt to add an `isAdmin` parameter to the incoming data like so:
 
