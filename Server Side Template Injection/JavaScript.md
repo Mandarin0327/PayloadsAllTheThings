@@ -1,6 +1,6 @@
 # Server Side Template Injection - JavaScript
 
-> Server-Side Template Injection (SSTI)  occurs when an attacker can inject malicious code into a server-side template, causing the server to execute arbitrary commands. In the context of JavaScript, SSTI vulnerabilities can arise when using server-side templating engines like Handlebars, EJS, or Pug, where user input is integrated into templates without adequate sanitization.
+> Server-Side Template Injection (SSTI)은 공격자가 서버 측 템플릿에 악성 코드를 삽입해 서버에서 임의의 명령을 실행할 수 있을 때 발생합니다. JavaScript에서는 Handlebars, EJS, Pug 등의 서버 측 템플릿 엔진을 사용하면서 사용자 입력을 충분히 정제하지 않고 템플릿에 포함할 때 SSTI 취약점이 생길 수 있습니다.
 
 ## Summary
 
@@ -59,7 +59,7 @@ NunjucksJS is also capable of executing these payloads using `{{range.constructo
 ## Handlebars
 
 [Official website](https://handlebarsjs.com/)
-> Handlebars compiles templates into JavaScript functions.
+> Handlebars는 템플릿을 JavaScript 함수로 컴파일합니다.
 
 ### Handlebars - Basic Injection
 
@@ -103,7 +103,7 @@ This payload only work in handlebars versions, fixed in [GHSA-q42p-pg8m-cqh6](ht
 ## Lodash
 
 [Official website](https://lodash.com/docs/4.17.15)
-> A modern JavaScript utility library delivering modularity, performance & extras.
+> 모듈화, 성능, 다양한 부가 기능을 제공하는 최신 JavaScript 유틸리티 라이브러리입니다.
 
 ### Lodash - Basic Injection
 

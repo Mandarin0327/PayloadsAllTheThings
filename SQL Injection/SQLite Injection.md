@@ -1,6 +1,6 @@
 # SQLite Injection
 
-> SQLite Injection  is a type of security vulnerability that occurs when an attacker can insert or "inject" malicious SQL code into SQL queries executed by an SQLite database. This vulnerability arises when user inputs are integrated into SQL statements without proper sanitization or parameterization, allowing attackers to manipulate the query logic. Such injections can lead to unauthorized data access, data manipulation, and other severe security issues.
+> SQLite Injection은 SQLite 데이터베이스가 실행하는 SQL 쿼리에 공격자가 악성 SQL 코드를 삽입할 수 있을 때 발생하는 보안 취약점입니다. 입력값 정제나 매개변수화 없이 사용자 입력을 SQL 구문에 포함하면 공격자가 쿼리의 로직을 조작할 수 있습니다. 이로 인해 무단 데이터 접근, 데이터 조작 등 심각한 보안 문제가 발생할 수 있습니다.
 
 ## Summary
 

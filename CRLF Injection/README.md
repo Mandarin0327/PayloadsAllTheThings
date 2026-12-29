@@ -1,6 +1,6 @@
 # Carriage Return Line Feed
 
-> CRLF Injection is a web security vulnerability that arises when an attacker injects unexpected Carriage Return (CR) (\r) and Line Feed (LF) (\n) characters into an application. These characters are used to signify the end of a line and the start of a new one in network protocols like HTTP, SMTP, and others. In the HTTP protocol, the CR-LF sequence is always used to terminate a line.
+> CRLF Injection은 공격자가 애플리케이션에 예기치 않은 Carriage Return (CR) (\r) 문자와 Line Feed (LF) (\n) 문자를 삽입할 때 발생하는 웹 보안 취약점입니다. HTTP, SMTP 등의 네트워크 프로토콜은 이 문자를 사용해 한 줄의 끝과 다음 줄의 시작을 나타냅니다. HTTP에서는 항상 CR-LF 순서로 두 문자를 사용해 줄을 끝냅니다.
 
 ## Summary
 
@@ -115,7 +115,7 @@ Inject a `Location` header to force a redirect for the user.
 
 [RFC 7230](https://datatracker.ietf.org/doc/html/rfc7230#section-3.2.4) states that most HTTP header field values use only a subset of the US-ASCII charset.
 
-> Newly defined header fields SHOULD limit their field values to US-ASCII octets.
+> 새로 정의하는 헤더 필드의 값은 US-ASCII 옥텟으로 제한하는 것이 좋습니다(SHOULD).
 
 Firefox followed the spec by stripping off any out-of-range characters when setting cookies instead of encoding them.
 

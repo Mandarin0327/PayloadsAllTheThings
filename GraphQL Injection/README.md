@@ -1,6 +1,6 @@
 # GraphQL Injection
 
-> GraphQL is a query language for APIs and a runtime for fulfilling those queries with existing data. A GraphQL service is created by defining types and fields on those types, then providing functions for each field on each type
+> GraphQL은 API를 위한 쿼리 언어이자 기존 데이터를 바탕으로 쿼리를 처리하는 런타임입니다. GraphQL 서비스를 만들려면 타입과 각 타입의 필드를 정의한 다음 필드별로 함수를 구현합니다.
 
 ## Summary
 
@@ -346,8 +346,8 @@ GraphQL allows deep traversal of relationships in a single request. Instead of c
 
 ### Mutations
 
-A mutation is an operation used to change data on the server (create, update, or delete something).
-Mutations work like function, you can use them to interact with the GraphQL endpoint.
+mutation은 서버에 저장된 데이터를 생성, 수정, 삭제하는 작업입니다.
+mutation은 함수처럼 동작하며 GraphQL endpoint와 상호작용할 때 사용합니다.
 
 ```javascript
 mutation{
@@ -377,7 +377,7 @@ Common scenario:
 
 #### JSON List Based Batching
 
-> Query batching is a feature of GraphQL that allows multiple queries to be sent to the server in a single HTTP request. Instead of sending each query in a separate request, the client can send an array of queries in a single POST request to the GraphQL server. This reduces the number of HTTP requests and can improve the performance of the application.
+> Query batching은 HTTP 요청 한 번으로 여러 쿼리를 서버에 보내는 GraphQL 기능입니다. 클라이언트는 쿼리별로 요청을 보내는 대신 쿼리 배열을 하나의 POST 요청에 담아 GraphQL 서버에 전달할 수 있습니다. HTTP 요청 수가 줄어 애플리케이션 성능이 향상될 수 있습니다.
 
 Query batching works by defining an array of operations in the request body. Each operation can have its own query, variables, and operation name. The server processes each operation in the array and returns an array of responses, one for each query in the batch.
 

@@ -1,6 +1,6 @@
 # Twitter
 
-> Twitter is very common in the InfoSec area. Many advice and tips on bug hunting or CTF games are posted every day. It is worth following the feeds of some successful security researchers and hackers.
+> InfoSec 분야에서는 Twitter를 널리 사용합니다. bug hunting과 CTF에 관한 조언과 팁이 매일 올라옵니다. 활발히 활동하는 보안 연구자와 해커의 계정을 팔로우해 보세요.
 
 ## Accounts
 

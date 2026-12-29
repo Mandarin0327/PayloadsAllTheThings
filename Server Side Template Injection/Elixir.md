@@ -1,6 +1,6 @@
 # Server Side Template Injection - Elixir
 
-> Server-Side Template Injection (SSTI)  is a vulnerability that arises when an attacker can inject malicious code into a server-side template, causing the server to execute arbitrary commands. In Elixir, SSTI can occur when using templating engines like EEx (Embedded Elixir), especially when user input is incorporated into templates without proper sanitization or validation.
+> Server-Side Template Injection (SSTI)은 공격자가 서버 측 템플릿에 악성 코드를 삽입해 서버에서 임의의 명령을 실행할 수 있는 취약점입니다. Elixir에서는 EEx (Embedded Elixir) 같은 템플릿 엔진을 사용할 때, 특히 사용자 입력을 제대로 정제하거나 검증하지 않고 템플릿에 포함할 때 발생할 수 있습니다.
 
 ## Summary
 
@@ -24,7 +24,7 @@
 
 Generic code injection payloads work for many Elixir-based template engines, such as EEx, LEEx and HEEx.
 
-By default, only EEx can render templates from string, but it is possible to use LEEx and HEEx as replacement engines for EEx.
+기본 설정에서 문자열로부터 템플릿을 렌더링할 수 있는 엔진은 EEx뿐이지만, LEEx나 HEEx를 EEx의 대체 엔진으로 사용할 수도 있습니다.
 
 To use these payloads, wrap them in the appropriate tag.
 
@@ -38,7 +38,7 @@ elem(System.shell("id && sleep 5"), 0) # Time-Based RCE
 ## EEx
 
 [Official website](https://hexdocs.pm/eex/1.19.5/EEx.html)
-> EEx stands for Embedded Elixir.
+> EEx는 Embedded Elixir의 약자입니다.
 
 ### EEx - Basic injections
 

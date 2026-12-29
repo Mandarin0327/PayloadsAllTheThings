@@ -1,6 +1,6 @@
 # IIS Machine Keys
 
-> That machine key is used for encryption and decryption of forms authentication cookie data and view-state data, and for verification of out-of-process session state identification.
+> 이 machine key는 Forms Authentication의 cookie 데이터와 ViewState 데이터를 암호화하고 복호화하는 데 사용합니다. 별도 프로세스에서 관리하는 Session 상태의 식별자를 검증할 때도 사용합니다.
 
 ## Summary
 
@@ -17,7 +17,7 @@
 
 ## Viewstate Format
 
-ViewState in IIS is a technique used to retain the state of web controls between postbacks in ASP.NET applications. It stores data in a hidden field on the page, allowing the page to maintain user input and other state information.
+IIS의 ViewState는 ASP.NET 애플리케이션에서 postback이 일어나도 웹 컨트롤의 상태를 유지하는 기법입니다. 페이지의 숨겨진 필드에 데이터를 저장해 사용자가 입력한 값과 기타 상태 정보를 유지합니다.
 
 | Format             | Properties                                                   |
 | ------------------ | ------------------------------------------------------------ |
@@ -25,26 +25,26 @@ ViewState in IIS is a technique used to retain the state of web controls between
 | Base64 + MAC       | `EnableViewStateMac=True`                                    |
 | Base64 + Encrypted | `ViewStateEncryptionMode=True`                               |
 
-By default until Sept 2014, the `enableViewStateMac` property was to set to `False`.
+2014년 9월까지는 `enableViewStateMac` 속성의 기본값이 `False`였습니다.
 Usually unencrypted viewstate are starting with the string `/wEP`.
 
 ## Machine Key Format And Locations
 
-A machineKey in IIS is a configuration element in ASP.NET that specifies cryptographic keys and algorithms used for encrypting and validating data, such as view state and forms authentication tokens. It ensures consistency and security across web applications, especially in web farm environments.
+IIS의 machineKey는 ViewState와 Forms Authentication token 같은 데이터를 암호화하고 검증할 때 사용할 키와 알고리즘을 지정하는 ASP.NET 설정 요소입니다. 여러 웹 애플리케이션에서 일관성과 보안을 유지하는 데 쓰이며, 특히 웹 팜 환경에서 중요합니다.
 
-The format of a machineKey is the following.
+machineKey의 형식은 다음과 같습니다.
 
 ```xml
 <machineKey validationKey="[String]"  decryptionKey="[String]" validation="[SHA1 (default) | MD5 | 3DES | AES | HMACSHA256 | HMACSHA384 | HMACSHA512 | alg:algorithm_name]"  decryption="[Auto (default) | DES | 3DES | AES | alg:algorithm_name]" />
 ```
 
-The `validationKey` attribute specifies a hexadecimal string used to validate data, ensuring it hasn't been tampered with.
+`validationKey` 속성에는 데이터가 변조되지 않았는지 검증하는 데 쓰는 16진수 문자열을 지정합니다.
 
-The `decryptionKey` attribute provides a hexadecimal string used to encrypt and decrypt sensitive data.
+`decryptionKey` 속성에는 민감한 데이터를 암호화하고 복호화하는 데 쓰는 16진수 문자열을 지정합니다.
 
-The `validation` attribute defines the algorithm used for data validation, with options like SHA1, MD5, 3DES, AES, and HMACSHA256, among others.
+`validation` 속성에는 데이터를 검증할 알고리즘을 지정합니다. SHA1, MD5, 3DES, AES, HMACSHA256 등을 선택할 수 있습니다.
 
-The `decryption` attribute specifies the encryption algorithm, with options like Auto, DES, 3DES, and AES, or you can specify a custom algorithm using alg:algorithm_name.
+`decryption` 속성에는 암호화 알고리즘을 지정합니다. Auto, DES, 3DES, AES 등을 선택하거나 alg:algorithm_name 형식으로 사용자 정의 알고리즘을 지정할 수 있습니다.
 
 The following example of a machineKey is from [Microsoft documentation](https://docs.microsoft.com/en-us/iis/troubleshoot/security-issues/troubleshooting-forms-authentication).
 

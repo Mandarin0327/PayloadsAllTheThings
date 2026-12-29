@@ -1,6 +1,6 @@
 # Command Injection
 
-> Command injection is a security vulnerability that allows an attacker to execute arbitrary commands inside a vulnerable application.
+> Command injection은 공격자가 취약한 애플리케이션 안에서 임의의 명령을 실행할 수 있는 보안 취약점입니다.
 
 ## Summary
 

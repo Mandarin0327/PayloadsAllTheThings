@@ -1,6 +1,6 @@
 # Web Sockets
 
-> WebSocket is a communication protocol that provides full-duplex communication channels over a single, long-lived connection. This enables real-time, bi-directional communication between clients (typically web browsers) and servers through a persistent connection. WebSockets are commonly used for web applications that require frequent, low-latency updates, such as live chat applications, online gaming, real-time notifications, and financial trading platforms.
+> WebSocket은 단일 연결을 장시간 유지하면서 전이중 통신 채널을 제공하는 프로토콜입니다. 클라이언트(주로 웹 브라우저)와 서버는 연결을 유지한 상태에서 실시간으로 양방향 통신을 할 수 있습니다. WebSocket은 실시간 채팅, 온라인 게임, 실시간 알림, 금융 거래 플랫폼 등 갱신이 잦고 지연 시간이 짧아야 하는 웹 애플리케이션에서 널리 쓰입니다.
 
 ## Summary
 
@@ -25,9 +25,9 @@
 
 ### Web Socket Protocol
 
-WebSockets start as a normal `HTTP/1.1` request and then upgrade the connection to use the WebSocket protocol.
+WebSocket 통신은 일반적인 `HTTP/1.1` 요청으로 시작한 뒤 WebSocket 프로토콜을 사용하도록 연결을 업그레이드합니다.
 
-The client sends a specially crafted HTTP request with headers indicating it wants to switch to the WebSocket protocol:
+클라이언트는 WebSocket 프로토콜로 전환하려는 의사를 헤더에 명시한 HTTP 요청을 보냅니다.
 
 ```http
 GET /chat HTTP/1.1
@@ -38,7 +38,7 @@ Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==
 Sec-WebSocket-Version: 13
 ```
 
-Server responds with an `HTTP 101 Switching Protocols` response. If the server accepts the request, it replies like this.
+서버가 요청을 수락하면 다음과 같이 `HTTP 101 Switching Protocols` 응답을 보냅니다.
 
 ```http
 HTTP/1.1 101 Switching Protocols
@@ -49,7 +49,7 @@ Sec-WebSocket-Accept: s3pPLMBiTxaQ9kYGzzhZRbK+xOo=
 
 ### SocketIO
 
-Socket.IO is a JavaScript library (for both client and server) that provides a higher-level abstraction over WebSockets, designed to make real-time communication easier and more reliable across browsers and environments.
+Socket.IO는 WebSocket을 한 단계 더 추상화한 클라이언트 및 서버용 JavaScript 라이브러리입니다. 다양한 브라우저와 환경에서 쉽고 안정적으로 실시간 통신을 구현할 수 있도록 설계되었습니다.
 
 ### Using wsrepl
 

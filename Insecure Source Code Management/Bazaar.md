@@ -1,6 +1,6 @@
 # Bazaar
 
-> Bazaar  (also known as bzr ) is a free, distributed version control system (DVCS) that helps you track project history over time and collaborate seamlessly with others. Developed by Canonical, Bazaar emphasizes ease of use, a flexible workflow, and rich features to cater to both individual developers and large teams.
+> Bazaar(bzr)는 프로젝트의 변경 이력을 추적하고 다른 사람과 원활하게 협업할 수 있도록 지원하는 무료 분산 버전 관리 시스템(DVCS)입니다. Canonical이 개발한 Bazaar는 개인 개발자부터 대규모 팀까지 폭넓게 사용할 수 있도록 편의성, 유연한 작업 흐름, 다양한 기능에 중점을 두었습니다.
 
 ## Summary
 

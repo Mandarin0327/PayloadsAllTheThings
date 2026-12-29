@@ -1,6 +1,6 @@
 # Java Deserialization
 
-> Java serialization is the process of converting a Java object’s state into a byte stream, which can be stored or transmitted and later reconstructed (deserialized) back into the original object. Serialization in Java is primarily done using the `Serializable` interface, which marks a class as serializable, allowing it to be saved to files, sent over a network, or transferred between JVMs.
+> Java serialization은 Java 객체의 상태를 바이트 스트림으로 변환하는 과정입니다. 이 스트림을 저장하거나 전송한 뒤 나중에 deserialization을 거쳐 원래 객체로 복원할 수 있습니다. Java에서는 주로 `Serializable` 인터페이스로 해당 클래스의 객체가 serialization을 지원함을 표시합니다. 이렇게 하면 객체를 파일에 저장하거나 네트워크로 전송하거나 JVM 간에 전달할 수 있습니다.
 
 ## Summary
 
@@ -143,8 +143,8 @@ Multiple libraries can be used to handle JSON in Java.
 
 **Jackson**:
 
-Jackson is a popular Java library used for working with JSON (JavaScript Object Notation) data.
-Jackson-databind supports Polymorphic Type Handling (PTH), formerly known as "Polymorphic Deserialization", which is disabled by default.
+Jackson은 JSON (JavaScript Object Notation) 데이터를 처리하는 데 널리 쓰이는 Java 라이브러리입니다.
+Jackson-databind는 이전에 "Polymorphic Deserialization"이라고 불리던 Polymorphic Type Handling (PTH)을 지원합니다. 기본 설정에서는 비활성화되어 있습니다.
 
 To determine if the backend is using Jackson, the most common technique is to send an invalid JSON and inspect the error message. Look for references to either of those:
 
@@ -238,9 +238,9 @@ SnakeYAML is a popular Java-based library used for parsing and emitting YAML (YA
 
 ## ViewState
 
-In Java, ViewState refers to the mechanism used by frameworks like JavaServer Faces (JSF) to maintain the state of UI components between HTTP requests in web applications. There are 2 major implementations:
+Java에서 ViewState는 JavaServer Faces (JSF) 같은 프레임워크가 웹 애플리케이션의 HTTP 요청 간에 UI 컴포넌트의 상태를 유지하는 방식입니다. 대표적인 구현은 다음 두 가지입니다.
 
-* Oracle Mojarra (JSF reference implementation)
+* Oracle Mojarra (JSF 참조 구현)
 * Apache MyFaces
 
 **Tools**:
@@ -266,7 +266,7 @@ The storage method can also be inferred from the viewstate representation in the
 
 ### Encryption
 
-By default MyFaces uses DES as encryption algorithm and HMAC-SHA1 to authenticate the ViewState. It is possible and recommended to configure more recent algorithms like AES and HMAC-SHA256.
+MyFaces는 기본적으로 ViewState를 암호화하는 데 DES를, 인증하는 데 HMAC-SHA1을 사용합니다. AES와 HMAC-SHA256 등 더 최근에 도입된 알고리즘을 사용하도록 설정을 변경할 수 있으며, 변경을 권장합니다.
 
 | Encryption Algorithm | HMAC      |
 | -------------------- | --------- |

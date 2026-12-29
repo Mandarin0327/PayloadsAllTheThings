@@ -1,6 +1,6 @@
 # File Inclusion
 
-> A File Inclusion Vulnerability refers to a type of security vulnerability in web applications, particularly prevalent in applications developed in PHP, where an attacker can include a file, usually exploiting a lack of proper input/output sanitization. This vulnerability can lead to a range of malicious activities, including code execution, data theft, and website defacement.
+> File Inclusion Vulnerability는 공격자가 웹 애플리케이션에 파일을 포함시킬 수 있는 보안 취약점으로, 특히 PHP로 개발한 애플리케이션에서 자주 발생합니다. 대개 입출력 데이터를 제대로 정제하지 않는 것이 원인이며, 코드 실행, 데이터 탈취, 웹사이트 변조 등으로 이어질 수 있습니다.
 
 ## Summary
 
@@ -94,7 +94,7 @@ http://example.com/index.php?page=/%5C../%5C../%5C../%5C../%5C../%5C../%5C../%5C
 
 ## Remote File Inclusion
 
-> Remote File Inclusion (RFI) is a type of vulnerability that occurs when an application includes a remote file, usually through user input, without properly validating or sanitizing the input.
+> Remote File Inclusion (RFI)은 일반적으로 애플리케이션이 사용자 입력을 충분히 검증하거나 정제하지 않은 채 해당 입력에 따라 원격 파일을 포함할 때 발생하는 취약점입니다.
 
 Remote File Inclusion doesn't work anymore on a default configuration since `allow_url_include` is now disabled since PHP 5.
 

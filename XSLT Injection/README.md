@@ -1,6 +1,6 @@
 # XSLT Injection
 
-> Processing an un-validated XSL stylesheet can allow an attacker to change the structure and contents of the resultant XML, include arbitrary files from the file system, or execute arbitrary code
+> 검증되지 않은 XSL 스타일시트를 처리하면 공격자가 결과 XML의 구조와 내용을 변경하거나 파일 시스템의 임의 파일을 포함하거나 임의의 코드를 실행할 수 있습니다.
 
 ## Summary
 
@@ -84,7 +84,7 @@ Don't forget to test for XXE when you encounter XSLT files.
 
 ### Write Files with EXSLT Extension
 
-EXSLT, or Extensible Stylesheet Language Transformations, is a set of extensions to the XSLT (Extensible Stylesheet Language Transformations) language. EXSLT, or Extensible Stylesheet Language Transformations, is a set of extensions to the XSLT (Extensible Stylesheet Language Transformations) language.
+EXSLT(Extensible Stylesheet Language Transformations)는 XSLT (Extensible Stylesheet Language Transformations) 언어의 확장 기능 모음입니다. EXSLT(Extensible Stylesheet Language Transformations)는 XSLT (Extensible Stylesheet Language Transformations) 언어의 확장 기능 모음입니다.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

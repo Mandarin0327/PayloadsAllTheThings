@@ -1,6 +1,6 @@
 # Active Directory Attacks
 
-:warning: Content of this page has been moved to [InternalAllTheThings/active-directory](https://github.com/swisskyrepo/InternalAllTheThings/)
+:warning: 이 페이지의 내용은 [InternalAllTheThings/active-directory](https://github.com/swisskyrepo/InternalAllTheThings/) 문서로 이동했습니다.
 
 - [Active Directory - Certificate Services](https://swisskyrepo.github.io/InternalAllTheThings/active-directory/ad-adcs-certificate-services/)
 - [Active Directory - Access Controls ACL/ACE](https://swisskyrepo.github.io/InternalAllTheThings/active-directory/ad-adds-acl-ace/)

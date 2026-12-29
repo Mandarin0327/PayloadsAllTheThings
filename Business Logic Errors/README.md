@@ -1,6 +1,6 @@
 # Business Logic Errors
 
-> Business logic errors, also known as business logic flaws, are a type of application vulnerability that stems from the application's business logic, which is the part of the program that deals with real-world business rules and processes. These rules could include things like pricing models, transaction limits, or the sequences of operations that need to be followed in a multi-step process.
+> Business logic errors는 business logic flaws라고도 하며, 애플리케이션이 실제 업무 규칙과 절차를 처리하는 부분인 business logic에서 발생하는 취약점입니다. 가격 책정 방식, 거래 한도, 여러 단계로 이루어진 절차에서 지켜야 하는 작업 순서 등이 이러한 규칙에 해당합니다.
 
 ## Summary
 
@@ -18,9 +18,9 @@
 
 ## Methodology
 
-Unlike other types of security vulnerabilities like SQL injection or cross-site scripting (XSS), business logic errors do not rely on problems in the code itself (like unfiltered user input). Instead, they take advantage of the normal, intended functionality of the application, but use it in ways that the developer did not anticipate and that have undesired consequences.
+SQL injection이나 cross-site scripting (XSS)과 달리 business logic errors는 사용자 입력을 필터링하지 않는 것과 같은 코드 자체의 결함이 없어도 발생합니다. 설계대로 동작하는 기능이라도 개발자가 예상하지 못한 방식으로 사용하면 의도치 않은 결과가 생길 수 있습니다.
 
-Common examples of Business Logic Errors.
+다음은 Business Logic Errors의 대표적인 사례입니다.
 
 ### Review Feature Testing
 

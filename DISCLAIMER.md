@@ -1,11 +1,11 @@
 # DISCLAIMER
 
-The authors and contributors of this repository disclaim any and all responsibility for the misuse of the information, tools, or techniques described herein. The content is provided solely for educational and research purposes. Users are strictly advised to utilize this information in accordance with applicable laws and regulations and only on systems for which they have explicit authorization..
+이 저장소의 저자와 기여자는 여기에 설명된 정보, 도구 또는 기법의 오용에 대해 어떠한 책임도 지지 않습니다. 모든 자료는 교육 및 연구 목적으로만 제공합니다. 반드시 관련 법률과 규정을 준수하고 명시적으로 허가받은 시스템에서만 이 정보를 활용하시기 바랍니다.
 
-By accessing and using this repository, you agree to:
+이 저장소에 접근하고 이용하면 다음 사항에 동의하는 것으로 간주합니다.
 
-* Refrain from using the provided information for any unethical or illegal activities.
-* Ensure that all testing and experimentation are conducted responsibly and with proper authorization.
-* Acknowledge that any actions you take based on the contents of this repository are solely your responsibility.
+* 제공된 정보를 비윤리적이거나 불법적인 활동에 사용하지 않습니다.
+* 모든 테스트와 실험은 적절한 허가를 받은 후 책임 있게 수행합니다.
+* 이 저장소의 내용을 바탕으로 한 모든 행동에 대한 책임이 전적으로 본인에게 있음을 인정합니다.
 
-Neither the authors nor contributors shall be held liable for any damages, direct or indirect, resulting from the misuse or unauthorized application of the knowledge contained herein. Always act mindfully, ethically, and within the boundaries of the law.
+저자와 기여자는 이 저장소의 지식을 오용하거나 허가 없이 활용하여 발생하는 직간접적인 손해에 대해 어떠한 책임도 지지 않습니다. 항상 신중하고 윤리적으로 행동하며 법을 준수하세요.

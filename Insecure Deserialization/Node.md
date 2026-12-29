@@ -1,6 +1,6 @@
 # Node Deserialization
 
-> Node.js deserialization refers to the process of reconstructing JavaScript objects from a serialized format, such as JSON, BSON, or other formats that represent structured data. In Node.js applications, serialization and deserialization are commonly used for data storage, caching, and inter-process communication.
+> Node.js deserialization은 JSON, BSON 등 구조화된 데이터를 나타내는 형식으로 직렬화한 값을 JavaScript 객체로 복원하는 과정입니다. Node.js 애플리케이션에서는 데이터 저장, 캐싱, 프로세스 간 통신에 serialization과 deserialization을 자주 사용합니다.
 
 ## Summary
 

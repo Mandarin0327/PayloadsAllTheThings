@@ -1,6 +1,6 @@
 # LDAP Injection
 
-> LDAP Injection is an attack used to exploit web based applications that construct LDAP statements based on user input. When an application fails to properly sanitize user input, it's possible to modify LDAP statements using a local proxy.
+> LDAP Injection은 사용자의 입력을 바탕으로 LDAP 구문을 만드는 웹 애플리케이션을 대상으로 하는 공격입니다. 애플리케이션이 입력을 제대로 정제하지 않으면 local proxy를 통해 LDAP 구문이 변경될 수 있습니다.
 
 ## Summary
 
@@ -17,7 +17,7 @@
 
 ## Methodology
 
-LDAP Injection is a vulnerability that occurs when user-supplied input is used to construct LDAP queries without proper sanitization or escaping
+LDAP Injection은 사용자 입력을 적절히 정제하거나 이스케이프하지 않고 LDAP 쿼리를 구성할 때 발생하는 취약점입니다.
 
 ### Authentication Bypass
 

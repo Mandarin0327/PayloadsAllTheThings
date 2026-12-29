@@ -1,6 +1,6 @@
 # Insecure Direct Object References
 
-> Insecure Direct Object References (IDOR) is a security vulnerability that occurs when an application allows users to directly access or modify objects (such as files, database records, or URLs) based on user-supplied input, without sufficient access controls. This means that if a user changes a parameter value (like an ID) in a URL or API request, they might be able to access or manipulate data that they aren’t authorized to see or modify.
+> Insecure Direct Object References (IDOR)는 애플리케이션이 접근 권한을 충분히 확인하지 않은 채 사용자가 입력한 값에 따라 파일, 데이터베이스 레코드, URL 등의 객체에 직접 접근하거나 이를 수정하도록 허용할 때 발생하는 보안 취약점입니다. 이 경우 URL이나 API 요청의 매개변수 값(예를 들어 ID)이 바뀌면 사용자에게 조회 또는 수정 권한이 없는 데이터까지 노출되거나 변경될 수 있습니다.
 
 ## Summary
 

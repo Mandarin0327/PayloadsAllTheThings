@@ -1,6 +1,6 @@
 # Request Smuggling
 
-> HTTP Request smuggling occurs when multiple "things" process a request, but differ on how they determine where the request starts/ends. This disagreement can be used to interfere with another user's request/response or to bypass security controls. It normally occurs due to prioritising different HTTP headers (Content-Length vs Transfer-Encoding), differences in handling malformed headers (eg whether to ignore headers with unexpected whitespace), due to downgrading requests from a newer protocol, or due to differences in when a partial request has timed out and should be discarded.
+> HTTP Request smuggling은 여러 구성 요소가 동일한 요청을 처리하면서 요청의 시작과 끝을 서로 다르게 판단할 때 발생합니다. 이러한 불일치는 다른 사용자의 요청이나 응답에 영향을 미치거나 보안 제어를 우회하는 데 악용될 수 있습니다. 일반적인 원인으로는 HTTP 헤더 간 우선순위 차이(Content-Length와 Transfer-Encoding), 형식이 잘못된 헤더의 처리 방식 차이(예상하지 못한 공백이 있는 헤더를 무시하는지 여부 등), 최신 프로토콜에서 이전 버전으로의 요청 변환, 일부만 수신한 요청의 제한 시간과 폐기 시점에 대한 판단 차이 등이 있습니다.
 
 ## Summary
 

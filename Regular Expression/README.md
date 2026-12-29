@@ -1,6 +1,6 @@
 # Regular Expression
 
-> Regular Expression Denial of Service (ReDoS) is a type of attack that exploits the fact that certain regular expressions can take an extremely long time to process, causing applications or services to become unresponsive or crash.
+> Regular Expression Denial of Service (ReDoS)는 일부 정규 표현식의 처리 시간이 매우 길어질 수 있다는 점을 악용해 애플리케이션이나 서비스가 응답하지 않거나 중단되게 하는 공격입니다.
 
 ## Summary
 
@@ -45,7 +45,7 @@ For this input, the regex engine will try all possible ways to group the `a` cha
 
 ### Backtrack Limit
 
-Backtracking in regular expressions occurs when the regex engine tries to match a pattern and encounters a mismatch. The engine then backtracks to the previous matching position and tries an alternative path to find a match. This process can be repeated many times, especially with complex patterns and large input strings.  
+정규 표현식 엔진이 패턴을 대조하다가 일치하지 않는 부분을 만나면 Backtracking이 발생합니다. 엔진은 이전에 일치했던 위치로 돌아가 다른 경로로 일치하는 부분을 찾습니다. 패턴이 복잡하고 입력 문자열이 길수록 이 과정이 여러 번 반복될 수 있습니다.  
 
 **PHP PCRE configuration options**:
 

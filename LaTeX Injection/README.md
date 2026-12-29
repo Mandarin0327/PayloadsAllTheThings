@@ -1,6 +1,6 @@
 # LaTeX Injection
 
-> LaTeX Injection is a type of injection attack where malicious content is injected into LaTeX documents. LaTeX is widely used for document preparation and typesetting, particularly in academia, for producing high-quality scientific and mathematical documents. Due to its powerful scripting capabilities, LaTeX can be exploited by attackers to execute arbitrary commands if proper safeguards are not in place.
+> LaTeX Injection은 LaTeX 문서에 악성 콘텐츠가 삽입되는 injection 공격의 일종입니다. LaTeX는 고품질의 과학 및 수학 문서를 작성하고 조판하는 데 쓰이며 특히 학계에서 널리 사용합니다. 강력한 스크립팅 기능을 제공하는 만큼 적절한 보호 조치가 없으면 공격자가 임의의 명령을 실행할 수 있습니다.
 
 ## Summary
 

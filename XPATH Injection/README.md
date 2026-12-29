@@ -1,6 +1,6 @@
 # XPATH Injection
 
-> XPath Injection is an attack technique used to exploit applications that construct XPath (XML Path Language) queries from user-supplied input to query or navigate XML documents.
+> XPath Injection은 사용자가 제공한 입력으로 XPath (XML Path Language) 쿼리를 구성해 XML 문서를 조회하거나 탐색하는 애플리케이션을 대상으로 하는 공격 기법입니다.
 
 ## Summary
 

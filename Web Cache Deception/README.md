@@ -1,6 +1,6 @@
 # Web Cache Deception
 
-> Web Cache Deception (WCD) is a security vulnerability that occurs when a web server or caching proxy misinterprets a client's request for a web resource and subsequently serves a different resource, which may often be more sensitive or private, after caching it.
+> Web Cache Deception (WCD)은 웹 서버나 캐싱 프록시가 클라이언트의 웹 리소스 요청을 잘못 해석해 다른 리소스를 캐시에 저장한 뒤 제공할 때 발생하는 보안 취약점입니다. 이 과정에서 더 민감하거나 비공개인 리소스가 노출될 수 있습니다.
 
 ## Summary
 
@@ -105,15 +105,15 @@ The following URL format are a good starting point to check for "cache" feature.
 
 ## CloudFlare Caching
 
-CloudFlare caches the resource when the `Cache-Control` header is set to `public` and `max-age` is greater than 0.
+CloudFlare는 `Cache-Control` 헤더가 `public`으로 설정되어 있고 `max-age` 값이 0보다 크면 리소스를 캐시에 저장합니다.
 
-* The Cloudflare CDN does not cache HTML by default
+* Cloudflare CDN은 기본적으로 HTML을 캐시에 저장하지 않습니다.
 * Cloudflare only caches based on file extension and not by MIME type: [cloudflare/default-cache-behavior](https://developers.cloudflare.com/cache/about/default-cache-behavior/)
 
-In Cloudflare CDN, one can implement a `Cache Deception Armor`, it is not enabled by default.
-When the `Cache Deception Armor` is enabled, the rule will verify a URL's extension matches the returned `Content-Type`.
+Cloudflare CDN에서는 `Cache Deception Armor` 기능을 사용할 수 있습니다. 기본 설정에서는 비활성화되어 있습니다.
+`Cache Deception Armor`를 활성화하면 URL의 확장자가 응답의 `Content-Type`과 일치하는지 확인합니다.
 
-CloudFlare has a list of default extensions that gets cached behind their Load Balancers.
+CloudFlare는 Load Balancer 뒤에서 기본적으로 캐시에 저장할 파일 확장자 목록을 관리합니다.
 
 |       |      |      |      |      |       |      |
 |-------|------|------|------|------|-------|------|

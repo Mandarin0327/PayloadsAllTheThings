@@ -26,7 +26,7 @@ In a web context, brute-forcing refers to the method of attempting to gain unaut
 
 For instance, they might submit thousands of username and password combinations or guess security tokens by iterating through a range, such as 0 to 10,000. This method can lead to unauthorized access and data breaches if not mitigated effectively.
 
-Countermeasures like rate limiting, account lockout policies, CAPTCHA, and strong password requirements are essential to protect web applications from such brute-force attacks.
+웹 애플리케이션을 이러한 brute-force 공격으로부터 보호하려면 rate limiting, 계정 잠금 정책, CAPTCHA, 강력한 비밀번호 사용 요건 등의 대책이 필수적입니다.
 
 ### Burp Suite Intruder
 
@@ -88,7 +88,7 @@ ffuf -w usernames.txt:USER -w passwords.txt:PASS \
 
 ### HTTP Pipelining
 
-HTTP pipelining is a feature of HTTP/1.1 that lets a client send multiple HTTP requests on a single persistent TCP connection without waiting for the corresponding responses first. The client "pipes" requests one after another over the same connection.
+HTTP pipelining은 HTTP/1.1의 기능으로, 클라이언트가 하나의 지속적인 TCP 연결에서 앞선 응답을 기다리지 않고 여러 HTTP 요청을 보낼 수 있습니다. 클라이언트는 같은 연결을 통해 요청을 연이어 전송합니다.
 
 ### TLS Stack - JA3
 

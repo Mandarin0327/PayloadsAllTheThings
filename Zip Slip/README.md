@@ -1,6 +1,6 @@
 # Zip Slip
 
-> The vulnerability is exploited using a specially crafted archive that holds directory traversal filenames (e.g. ../../shell.php). The Zip Slip vulnerability can affect numerous archive formats, including tar, jar, war, cpio, apk, rar and 7z. The attacker can then overwrite executable files and either invoke them remotely or wait for the system or user to call them, thus achieving remote command execution on the victim’s machine.
+> Zip Slip은 directory traversal 경로가 포함된 파일 이름(예를 들어 ../../shell.php)이 들어 있는 특수한 압축 파일을 처리할 때 발생합니다. tar, jar, war, cpio, apk, rar, 7z 등 다양한 압축 파일 형식이 영향을 받을 수 있습니다. 실행 파일이 덮어쓰인 뒤 원격으로 호출되거나 시스템 또는 사용자가 해당 파일을 실행하면 피해자의 컴퓨터에서 remote command execution으로 이어질 수 있습니다.
 
 ## Summary
 

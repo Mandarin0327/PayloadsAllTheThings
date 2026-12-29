@@ -1,6 +1,6 @@
 # CSS Injection
 
-> CSS Injection is a vulnerability that occurs when an application allows untrusted CSS to be injected into a web page. This can be exploited to exfiltrate sensitive data, such as CSRF tokens or other secrets, by manipulating the page layout or triggering network requests based on element attributes.
+> CSS Injection은 애플리케이션이 신뢰할 수 없는 CSS를 웹 페이지에 삽입할 수 있도록 허용할 때 발생하는 취약점입니다. 페이지 레이아웃이 조작되거나 요소의 속성에 따라 네트워크 요청이 발생하면 CSRF token을 비롯한 민감 정보가 유출될 수 있습니다.
 
 ## Summary
 
@@ -105,7 +105,7 @@ Example: Stealing a `data-uid` attribute if it matches a value between 1 and 10.
 
 ### CSS Font-face at-rule
 
-> The @font-face CSS at-rule specifies a custom font with which to display text; the font can be loaded from either a remote server or a locally-installed font on the user's own computer. - Mozilla
+> CSS의 @font-face at-rule은 텍스트를 표시할 사용자 정의 글꼴을 지정합니다. 글꼴은 원격 서버에서 불러오거나 사용자의 컴퓨터에 설치된 글꼴을 사용할 수 있습니다. - Mozilla
 
 The `unicode-range` property allows specific fonts to be used for specific characters. We can abuse this to detect if a specific character is present on the page.
 

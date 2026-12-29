@@ -1,6 +1,6 @@
 # Server Side Template Injection - Java
 
-> Server-Side Template Injection (SSTI)  is a security vulnerability that occurs when user input is embedded into server-side templates in an unsafe manner, allowing attackers to inject and execute arbitrary code. In Java, SSTI can be particularly dangerous due to the power and flexibility of Java-based templating engines such as JSP (JavaServer Pages), Thymeleaf, and FreeMarker.
+> Server-Side Template Injection (SSTI)은 사용자 입력을 안전하지 않은 방식으로 서버 측 템플릿에 포함해 공격자가 임의의 코드를 삽입하고 실행할 수 있게 되는 보안 취약점입니다. Java에서는 JSP (JavaServer Pages), Thymeleaf, FreeMarker 등 Java 기반 템플릿 엔진이 강력하고 유연한 기능을 제공하므로 SSTI가 특히 위험할 수 있습니다.
 
 ## Summary
 
@@ -57,7 +57,7 @@
 
 ### Java EL - Basic Injection
 
-Java has multiple Expression Languages using similar syntax.
+Java에는 비슷한 구문을 사용하는 여러 Expression Language가 있습니다.
 
 > Multiple variable expressions can be used, if `${...}` doesn't work try `#{...}`, `*{...}`, `@{...}` or `~{...}`.
 
@@ -84,7 +84,7 @@ ${(''.getClass().forName('java.lang.Runtime').getRuntime().exec('id').waitFor().
 ## Freemarker
 
 [Official website](https://freemarker.apache.org/)
-> Apache FreeMarker™ is a template engine: a Java library to generate text output (HTML web pages, e-mails, configuration files, source code, etc.) based on templates and changing data.
+> Apache FreeMarker™는 템플릿과 가변 데이터를 바탕으로 HTML 웹 페이지, 이메일, 설정 파일, 소스 코드 등 텍스트 출력을 생성하는 Java 라이브러리이자 템플릿 엔진입니다.
 
 You can try your payloads at [https://try.freemarker.apache.org](https://try.freemarker.apache.org)
 
@@ -148,7 +148,7 @@ ${dwf.newInstance(ec,null)("id")}
 ## Jinjava
 
 [Official website](https://github.com/HubSpot/jinjava)
-> Java-based template engine based on django template syntax, adapted to render jinja templates (at least the subset of jinja in use in HubSpot content).
+> django 템플릿 구문을 바탕으로 jinja 템플릿을 렌더링할 수 있게 만든 Java 기반 템플릿 엔진입니다. 적어도 HubSpot 콘텐츠에서 사용하는 jinja 구문은 지원합니다.
 
 ### Jinjava - Basic Injection
 
@@ -179,7 +179,7 @@ Fixed by [HubSpot/jinjava PR #230](https://github.com/HubSpot/jinjava/pull/230)
 
 [Official website](https://pebbletemplates.io/)
 
-> Pebble is a Java templating engine inspired by [Twig](./PHP.md#twig) and similar to the Python [Jinja](./Python.md#jinja2) Template Engine syntax. It features templates inheritance and easy-to-read syntax, ships with built-in autoescaping for security, and includes integrated support for internationalization.
+> Pebble은 [Twig](./PHP.md#twig)에서 영감을 받은 Java 템플릿 엔진으로, Python의 [Jinja](./Python.md#jinja2) 템플릿 엔진과 구문이 유사합니다. 구문을 읽기 쉽고 템플릿 상속을 지원하며, 보안을 위한 자동 이스케이프 기능과 국제화 지원을 내장하고 있습니다.
 
 ### Pebble - Basic Injection
 
@@ -214,7 +214,7 @@ New version of Pebble :
 
 [Official website](https://velocity.apache.org/engine/1.7/user-guide.html)
 
-> Apache Velocity is a Java-based template engine that allows web designers to embed Java code references directly within templates.
+> Apache Velocity는 웹 디자이너가 템플릿 안에서 Java 코드를 직접 참조할 수 있게 해 주는 Java 기반 템플릿 엔진입니다.
 
 In a vulnerable environment, Velocity's expression language can be abused to achieve remote code execution (RCE). For example, this payload executes the whoami command and prints the result:
 
@@ -366,11 +366,11 @@ ${ new groovy.lang.GroovyClassLoader().parseClass("@groovy.transform.ASTTest(val
 
 [Official website](https://docs.spring.io/spring-framework/docs/3.0.x/reference/expressions.html)
 
-> The Spring Expression Language (SpEL for short) is a powerful expression language that supports querying and manipulating an object graph at runtime. The language syntax is similar to Unified EL but offers additional features, most notably method invocation and basic string templating functionality.
+> Spring Expression Language(약칭 SpEL)는 런타임에 객체 그래프를 조회하고 조작할 수 있는 강력한 표현식 언어입니다. Unified EL과 구문이 비슷하며 메서드 호출과 기본적인 문자열 템플릿 처리 등 추가 기능을 제공합니다.
 
 ### SpEL - Basic Injection
 
-> SpEL has built-in templating system using `#{ }`, but SpEL is also commonly used for interpolation using `${ }`.
+> SpEL에는 `#{ }` 구문을 쓰는 템플릿 시스템이 내장되어 있습니다. `${ }` 구문으로 문자열에 값을 삽입할 때도 SpEL을 흔히 사용합니다.
 
 ```java
 ${7*7}
@@ -469,7 +469,7 @@ ${pageContext.request.getSession().setAttribute("admin",true)}
 
 [Official website](https://commons.apache.org/dormant/commons-ognl/)
 
-> OGNL stands for Object-Graph Navigation Language; it is an expression language for getting and setting properties of Java objects, plus other extras such as list projection and selection and lambda expressions. You use the same expression for both getting and setting the value of a property.
+> OGNL은 Object-Graph Navigation Language의 약자입니다. Java 객체의 속성을 읽고 설정하는 표현식 언어로, 리스트의 투영과 선택, 람다 표현식 등의 기능도 제공합니다. 속성값을 읽을 때와 설정할 때 같은 표현식을 사용합니다.
 
 ### OGNL - Basic Injection
 

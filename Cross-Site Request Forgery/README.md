@@ -1,6 +1,6 @@
 # Cross-Site Request Forgery
 
-> Cross-Site Request Forgery (CSRF/XSRF) is an attack that forces an end user to execute unwanted actions on a web application in which they're currently authenticated. CSRF attacks specifically target state-changing requests, not theft of data, since the attacker has no way to see the response to the forged request. - OWASP
+> Cross-Site Request Forgery (CSRF/XSRF)는 사용자가 이미 인증을 마친 웹 애플리케이션에서 본인의 의사와 무관하게 특정 작업을 수행하도록 만드는 공격입니다. 공격자는 위조된 요청에 대한 응답을 볼 수 없으므로 CSRF의 주된 목적은 데이터를 훔치는 것이 아니라 상태를 변경하는 요청을 일으키는 것입니다. - OWASP
 
 ## Summary
 

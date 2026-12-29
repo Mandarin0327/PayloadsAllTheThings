@@ -132,7 +132,7 @@ Then we use the credentials with `aws s3 ls s3://elasticbeanstalk-us-east-2-[ACC
 
 ## SSRF URL for AWS Lambda
 
-AWS Lambda provides an HTTP API for custom runtimes to receive invocation events from Lambda and send response data back within the Lambda execution environment.
+AWS Lambda는 사용자 정의 런타임이 Lambda 실행 환경 안에서 호출 이벤트를 수신하고 응답 데이터를 돌려보낼 수 있도록 HTTP API를 제공합니다.
 
 ```powershell
 http://localhost:9001/2018-06-01/runtime/invocation/next
@@ -143,7 +143,7 @@ Docs: <https://docs.aws.amazon.com/lambda/latest/dg/runtimes-api.html#runtimes-a
 
 ## SSRF URL for Google Cloud
 
-:warning: Google is shutting down support for usage of the **v1 metadata service** on January 15.
+:warning: Google은 1월 15일에 **v1 metadata service** 지원을 종료합니다.
 
 Requires the header "Metadata-Flavor: Google" or "X-Google-Metadata-Request: True"
 

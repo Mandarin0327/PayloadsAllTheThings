@@ -1,6 +1,6 @@
 # Server Side Template Injection - Python
 
-> Server-Side Template Injection (SSTI)  is a vulnerability that arises when an attacker can inject malicious input into a server-side template, causing arbitrary code execution on the server. In Python, SSTI can occur when using templating engines such as Jinja2, Mako, or Django templates, where user input is included in templates without proper sanitization.
+> Server-Side Template Injection (SSTI)은 공격자가 서버 측 템플릿에 악성 입력을 삽입해 서버에서 임의의 코드를 실행할 수 있는 취약점입니다. Python에서는 Jinja2, Mako, Django 템플릿 등을 사용하면서 사용자 입력을 제대로 정제하지 않고 템플릿에 포함할 때 발생할 수 있습니다.
 
 ## Summary
 
@@ -65,7 +65,7 @@ __import__("os").popen("id && sleep 5").read() # Time-Based RCE
 
 ## Django
 
-Django template language supports 2 rendering engines by default: Django Templates (DT) and Jinja2. Django Templates is much simpler engine. It does not allow calling of passed object functions and impact of SSTI in DT is often less severe than in Jinja2.
+Django 템플릿 언어는 기본적으로 Django Templates (DT)와 Jinja2라는 두 가지 렌더링 엔진을 지원합니다. Django Templates는 훨씬 단순하며, 전달받은 객체의 함수를 호출할 수 없습니다. 따라서 DT에서 발생하는 SSTI는 Jinja2에서보다 영향이 작은 경우가 많습니다.
 
 ### Django - Basic Injection
 
@@ -114,7 +114,7 @@ ih0vr{{364|add:733}}d121r # Burp Payload -> ih0vr1097d121r
 ## Jinja2
 
 [Official website](https://jinja.palletsprojects.com/)
-> Jinja2 is a full featured template engine for Python. It has full unicode support, an optional integrated sandboxed execution environment, widely used and BSD licensed.  
+> Jinja2는 다양한 기능을 갖춘 Python용 템플릿 엔진입니다. Unicode를 완벽하게 지원하며, 내장된 sandbox 실행 환경을 선택적으로 사용할 수 있습니다. BSD 라이선스로 배포되며 널리 쓰입니다.  
 
 ### Jinja2 - Basic Injection
 
@@ -361,7 +361,7 @@ Bypassing most common filters ('.','_','|join','[',']','mro' and 'base') by [@Se
 > Universal payloads also work for Mako.
 
 [Official website](https://www.makotemplates.org/)
-> Mako is a template library written in Python. Conceptually, Mako is an embedded Python (i.e. Python Server Page) language, which refines the familiar ideas of componentized layout and inheritance to produce one of the most straightforward and flexible models available, while also maintaining close ties to Python calling and scoping semantics.
+> Mako는 Python으로 작성한 템플릿 라이브러리입니다. 개념적으로는 Python을 내장한 언어(Python Server Page)에 해당합니다. 레이아웃을 컴포넌트로 구성하고 상속하는 익숙한 방식을 다듬어 직관적이고 유연한 모델을 제공하며, Python의 호출 방식과 유효 범위 규칙을 충실히 따릅니다.
 
 ```python
 <%

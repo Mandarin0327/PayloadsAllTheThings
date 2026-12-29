@@ -1,6 +1,6 @@
 # Client Side Path Traversal
 
-> Client-Side Path Traversal (CSPT), sometimes also referred to as "On-site Request Forgery," is a vulnerability that can be exploited as a tool for CSRF or XSS attacks.  
+> Client-Side Path Traversal (CSPT)은 "On-site Request Forgery"라고도 하며, CSRF 또는 XSS 공격에 악용될 수 있는 취약점입니다.  
 > It takes advantage of the client side's ability to make requests using fetch to a URL, where multiple "../" characters can be injected. After normalization, these characters redirect the request to a different URL, potentially leading to security breaches.  
 > Since every request is initiated from within the frontend of the application, the browser automatically includes cookies and other authentication mechanisms, making them available for exploitation in these attacks.
 

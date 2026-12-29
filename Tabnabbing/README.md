@@ -1,6 +1,6 @@
 # Tabnabbing
 
-> Reverse tabnabbing is an attack where a page linked from the target page is able to rewrite that page, for example to replace it with a phishing site. As the user was originally on the correct page they are less likely to notice that it has been changed to a phishing site, especially if the site looks the same as the target. If the user authenticates to this new page then their credentials (or other sensitive data) are sent to the phishing site rather than the legitimate one.
+> Reverse tabnabbing은 원래 페이지에서 링크를 따라 열린 페이지가 원래 페이지의 내용을 바꿀 수 있는 공격입니다. 예를 들어 원래 페이지가 phishing 사이트로 바뀔 수 있습니다. 사용자는 처음에 정상적인 페이지에 접속했기 때문에 변경 사실을 알아차리기 어렵습니다. 특히 두 사이트의 모습이 비슷하면 더욱 그렇습니다. 바뀐 페이지에서 인증을 진행하면 인증 정보나 그 밖의 민감 정보가 정상 사이트 대신 phishing 사이트로 전송됩니다.
 
 ## Summary
 

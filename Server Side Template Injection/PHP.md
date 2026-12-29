@@ -1,6 +1,6 @@
 # Server Side Template Injection - PHP
 
-> Server-Side Template Injection (SSTI)  is a vulnerability that occurs when an attacker can inject malicious input into a server-side template, causing the template engine to execute arbitrary commands on the server. In PHP, SSTI can arise when user input is embedded within templates rendered by templating engines like Smarty, Twig, or even within plain PHP templates, without proper sanitization or validation.
+> Server-Side Template Injection (SSTI)은 공격자가 서버 측 템플릿에 악성 입력을 삽입해 템플릿 엔진이 서버에서 임의의 명령을 실행하게 할 수 있는 취약점입니다. PHP에서는 Smarty나 Twig 같은 엔진이 렌더링하는 템플릿 또는 일반 PHP 템플릿에 사용자 입력을 제대로 정제하거나 검증하지 않고 포함할 때 발생할 수 있습니다.
 
 ## Summary
 
@@ -62,7 +62,7 @@ system('id && sleep 5')
 > Universal payloads also work for Blade.
 
 [Official website](https://laravel.com/docs/master/blade)
-> Blade is the simple, yet powerful templating engine that is included with Laravel.
+> Blade는 Laravel에 포함된 간결하면서도 강력한 템플릿 엔진입니다.
 
 The string `id` is generated with `{{implode(null,array_map(chr(99).chr(104).chr(114),[105,100]))}}`.
 
@@ -79,7 +79,7 @@ Reference and explanation of payload can be found [yeswehack/server-side-templat
 > Universal payloads also work for Smarty before v5.
 
 [Official website](https://www.smarty.net/docs/en/)
-> Smarty is a template engine for PHP.
+> Smarty는 PHP용 템플릿 엔진입니다.
 
 ```php
 {$smarty.version}
@@ -106,7 +106,7 @@ Reference and explanation of payload can be found [yeswehack/server-side-templat
 ## Twig
 
 [Official website](https://twig.symfony.com/)
-> Twig is a modern template engine for PHP.
+> Twig는 PHP용 최신 템플릿 엔진입니다.
 
 ### Twig - Basic Injection
 
@@ -305,7 +305,7 @@ echo $t->finish($t->parse('OUT', 'authors'));
 
 ## Plates
 
-Plates is inspired by Twig but a native PHP template engine instead of a compiled template engine.
+Plates는 Twig에서 영감을 받은 네이티브 PHP 템플릿 엔진으로, 별도의 템플릿 컴파일 과정을 거치지 않습니다.
 
 controller:
 

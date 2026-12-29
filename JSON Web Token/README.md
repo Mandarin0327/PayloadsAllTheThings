@@ -1,6 +1,6 @@
 # JWT - JSON Web Token
 
-> JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed.
+> JSON Web Token (JWT)은 당사자 간에 정보를 JSON 객체로 안전하게 전달하기 위해 필요한 내용을 하나의 간결한 형식에 담는 방법을 정의한 공개 표준(RFC 7519)입니다. 디지털 서명을 검증하면 정보의 신뢰성을 확인할 수 있습니다.
 
 ## Summary
 
@@ -37,7 +37,7 @@ JSON Web Token : `Base64(Header).Base64(Data).Base64(Signature)`
 
 Example : `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkFtYXppbmcgSGF4eDByIiwiZXhwIjoiMTQ2NjI3MDcyMiIsImFkbWluIjp0cnVlfQ.UL9Pz5HbaMdZCV9cS9OcpccjrlkcmLovL2A2aiKiAOY`
 
-Where we can split it into 3 components separated by a dot.
+JWT는 마침표로 구분된 세 부분으로 나눌 수 있습니다.
 
 ```powershell
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9        # header
@@ -48,7 +48,7 @@ UL9Pz5HbaMdZCV9cS9OcpccjrlkcmLovL2A2aiKiAOY # signature
 ### Header
 
 Registered header parameter names defined in [JSON Web Signature (JWS) RFC](https://www.rfc-editor.org/rfc/rfc7515).
-The most basic JWT header is the following JSON.
+가장 기본적인 JWT 헤더는 다음과 같은 JSON 형식입니다.
 
 ```json
 {
@@ -57,7 +57,7 @@ The most basic JWT header is the following JSON.
 }
 ```
 
-Other parameters are registered in the RFC.
+RFC에는 이 밖의 매개변수도 등록되어 있습니다.
 
 | Parameter | Definition                           | Description                                                                                     |
 | --------- | ------------------------------------ | ----------------------------------------------------------------------------------------------- |
@@ -397,7 +397,7 @@ Your new forged token:
 
 ### JWT kid Claim Misuse
 
-The "kid" (key ID) claim in a JSON Web Token (JWT) is an optional header parameter that is used to indicate the identifier of the cryptographic key that was used to sign or encrypt the JWT. It is important to note that the key identifier itself does not provide any security benefits, but rather it enables the recipient to locate the key that is needed to verify the integrity of the JWT.
+JSON Web Token (JWT)의 "kid" (key ID)는 JWT 서명이나 암호화에 사용한 키의 식별자를 나타내는 선택적 헤더 매개변수입니다. 키 식별자 자체에는 보안 기능이 없습니다. 수신자가 JWT의 무결성을 검증하는 데 필요한 키를 찾을 수 있도록 돕는 역할을 합니다.
 
 - Example #1 : Local file
 

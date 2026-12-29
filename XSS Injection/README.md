@@ -1,6 +1,6 @@
 # Cross Site Scripting
 
-> Cross-site scripting (XSS) is a type of computer security vulnerability typically found in web applications. XSS enables attackers to inject client-side scripts into web pages viewed by other users.
+> Cross-site scripting (XSS)은 주로 웹 애플리케이션에서 발생하는 보안 취약점입니다. XSS가 있으면 공격자가 다른 사용자가 보는 웹 페이지에 클라이언트 측 스크립트를 삽입할 수 있습니다.
 
 ## Summary
 
@@ -42,17 +42,17 @@
 
 ## Methodology
 
-Cross-Site Scripting (XSS) is a type of computer security vulnerability typically found in web applications. XSS allows attackers to inject malicious code into a website, which is then executed in the browser of anyone who visits the site. This can allow attackers to steal sensitive information, such as user login credentials, or to perform other malicious actions.
+Cross-Site Scripting (XSS)은 주로 웹 애플리케이션에서 발생하는 보안 취약점입니다. 공격자가 웹사이트에 삽입한 악성 코드가 사이트 방문자의 브라우저에서 실행됩니다. 그 결과 사용자의 로그인 정보 같은 민감 정보가 유출되거나 다른 악의적인 동작이 발생할 수 있습니다.
 
-There are 3 main types of XSS attacks:
+XSS 공격은 크게 세 가지 유형으로 나뉩니다.
 
-- **Reflected XSS**: In a reflected XSS attack, the malicious code is embedded in a link that is sent to the victim. When the victim clicks on the link, the code is executed in their browser. For example, an attacker could create a link that contains malicious JavaScript, and send it to the victim in an email. When the victim clicks on the link, the JavaScript code is executed in their browser, allowing the attacker to perform various actions, such as stealing their login credentials.
+- **Reflected XSS**: 사용자에게 전달되는 링크에 악성 코드가 포함되며, 사용자가 링크를 클릭하면 브라우저에서 해당 코드가 실행됩니다. 예를 들어 이메일로 받은 링크에 악성 JavaScript가 포함된 경우, 사용자가 링크를 클릭하면 브라우저에서 JavaScript가 실행되어 로그인 정보가 유출되는 등 여러 피해가 발생할 수 있습니다.
 
-- **Stored XSS**: In a stored XSS attack, the malicious code is stored on the server, and is executed every time the vulnerable page is accessed. For example, an attacker could inject malicious code into a comment on a blog post. When other users view the blog post, the malicious code is executed in their browsers, allowing the attacker to perform various actions.
+- **Stored XSS**: 악성 코드가 서버에 저장되고 취약한 페이지에 접속할 때마다 실행됩니다. 예를 들어 블로그 게시물의 댓글에 악성 코드가 포함되어 있다면 다른 사용자가 그 게시물을 열 때마다 브라우저에서 코드가 실행되어 공격자가 다양한 동작을 수행할 수 있습니다.
 
-- **DOM-based XSS**: is a type of XSS attack that occurs when a vulnerable web application modifies the DOM (Document Object Model) in the user's browser. This can happen, for example, when a user input is used to update the page's HTML or JavaScript code in some way. In a DOM-based XSS attack, the malicious code is not sent to the server, but is instead executed directly in the user's browser. This can make it difficult to detect and prevent these types of attacks, because the server does not have any record of the malicious code.
+- **DOM-based XSS**: 취약한 웹 애플리케이션이 사용자의 브라우저에서 DOM (Document Object Model)을 변경할 때 발생하는 XSS입니다. 예를 들어 사용자 입력을 바탕으로 페이지의 HTML이나 JavaScript 코드를 갱신할 때 발생할 수 있습니다. DOM-based XSS에서는 악성 코드가 서버로 전송되지 않고 사용자의 브라우저에서 직접 실행됩니다. 서버에 악성 코드의 기록이 남지 않아 탐지와 예방이 어려울 수 있습니다.
 
-To prevent XSS attacks, it is important to properly validate and sanitize user input. This means ensuring that all input meets the necessary criteria, and removing any potentially dangerous characters or code. It is also important to escape special characters in user input before rendering it in the browser, to prevent the browser from interpreting it as code.
+XSS를 예방하려면 사용자 입력을 제대로 검증하고 정제해야 합니다. 모든 입력이 필요한 조건을 충족하는지 확인하고 위험할 수 있는 문자나 코드를 제거하세요. 브라우저가 사용자 입력을 코드로 해석하지 않도록 렌더링 전에 특수 문자를 이스케이프하는 것도 중요합니다.
 
 ## Proof of Concept
 
@@ -130,9 +130,9 @@ This payload opens the debugger in the developer console rather than triggering 
 <script>debugger;</script>
 ```
 
-Modern applications with content hosting can use [sandbox domains][sandbox-domains]
+사용자 콘텐츠를 호스팅하는 최신 애플리케이션은 [sandbox domains][sandbox-domains]를 사용할 수 있습니다.
 
-> to safely host various types of user-generated content. Many of these sandboxes are specifically meant to isolate user-uploaded HTML, JavaScript, or Flash applets and make sure that they can't access any user data.
+> 사용자가 만든 다양한 콘텐츠를 안전하게 호스팅하기 위한 목적입니다. 이러한 sandbox는 사용자가 업로드한 HTML, JavaScript, Flash 애플릿 등을 격리해 사용자 데이터에 접근하지 못하도록 설계된 경우가 많습니다.
 
 [sandbox-domains]:https://security.googleblog.com/2012/08/content-hosting-for-modern-web.html
 
@@ -460,7 +460,7 @@ div  {
 
 ## XSS in PostMessage
 
-> If the target origin is asterisk * the message can be sent to any domain has reference to the child page.
+> 대상 origin에 별표 *를 지정하면 자식 페이지를 참조할 수 있는 모든 도메인으로 메시지가 전송될 수 있습니다.
 
 ```html
 <html>

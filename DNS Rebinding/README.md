@@ -1,6 +1,6 @@
 # DNS Rebinding
 
-> DNS rebinding changes the IP address of an attacker controlled machine name to the IP address of a target application, bypassing the [same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) and thus allowing the browser to make arbitrary requests to the target application and read their responses.
+> DNS rebinding은 공격자가 제어하는 호스트 이름에 연결된 IP 주소가 대상 애플리케이션의 IP 주소로 바뀌면서 [same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy)의 제약을 벗어나는 공격입니다. 이 경우 브라우저가 대상 애플리케이션에 임의의 요청을 보내고 응답을 읽을 수 있게 됩니다.
 
 ## Summary
 
@@ -58,7 +58,7 @@ Malicious JavaScript running in the victim's browser can now make requests to in
 
 ## Protection Bypasses
 
-> Most DNS protections are implemented in the form of blocking DNS responses containing unwanted IP addresses at the perimeter, when DNS responses enter the internal network. The most common form of protection is to block private IP addresses as defined in RFC 1918 (i.e. 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16). Some tools allow to additionally block localhost (127.0.0.0/8), local (internal) networks, or 0.0.0.0/0 network ranges.
+> 대부분의 DNS 보호 조치는 DNS 응답이 내부 네트워크로 들어올 때 허용하지 않는 IP 주소가 포함된 응답을 네트워크 경계에서 차단하는 방식입니다. 가장 일반적인 방식은 RFC 1918에서 정의한 사설 IP 주소 대역(10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16)을 차단하는 것입니다. 일부 도구에서는 localhost(127.0.0.0/8), 로컬(내부) 네트워크 또는 0.0.0.0/0 대역도 추가로 차단할 수 있습니다.
 
 In the case where DNS protection are enabled (generally disabled by default), NCC Group has documented multiple [DNS protection bypasses](https://github.com/nccgroup/singularity/wiki/Protection-Bypasses) that can be used.
 

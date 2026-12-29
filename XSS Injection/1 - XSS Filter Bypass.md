@@ -402,7 +402,7 @@ Use Unicode characters `U+FF1C` and `U+FF1E`, refer to [Bypass using Unicode](#b
 
 ### ISO-2022-JP
 
-ISO-2022-JP uses escape characters to switch between several character sets.
+ISO-2022-JP는 이스케이프 문자를 사용해 여러 문자 집합 사이를 전환합니다.
 
 | Escape    | Encoding        |
 | --------- | --------------- |

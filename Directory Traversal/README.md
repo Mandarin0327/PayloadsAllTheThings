@@ -1,6 +1,6 @@
 # Directory Traversal
 
-> Path Traversal, also known as Directory Traversal, is a type of security vulnerability that occurs when an attacker manipulates variables that reference files with “dot-dot-slash (../)” sequences or similar constructs. This can allow the attacker to access arbitrary files and directories stored on the file system.
+> Path Traversal은 Directory Traversal이라고도 합니다. 공격자가 “dot-dot-slash (../)” 또는 이와 유사한 표현으로 파일을 참조하는 변수를 조작할 때 발생하는 보안 취약점입니다. 이로 인해 파일 시스템에 저장된 임의의 파일과 디렉터리에 접근할 수 있습니다.
 
 ## Summary
 
@@ -94,7 +94,7 @@ Double URL encoding is the process of applying URL encoding twice to a string. I
 
 ### Overlong UTF-8 Unicode Encoding
 
-The UTF-8 standard mandates that each codepoint is encoded using the minimum number of bytes necessary to represent its significant bits. Any encoding that uses more bytes than required is referred to as "overlong" and is considered invalid under the UTF-8 specification. This rule ensures a one-to-one mapping between codepoints and their valid encodings, guaranteeing that each codepoint has a single, unique representation.
+UTF-8 표준에 따르면 각 코드 포인트는 유효 비트를 표현하는 데 필요한 최소한의 바이트만 사용해 인코딩해야 합니다. 필요한 것보다 많은 바이트를 사용하는 인코딩을 "overlong"이라고 하며, UTF-8 규격에서는 이를 유효하지 않은 것으로 봅니다. 이 규칙 덕분에 코드 포인트와 유효한 인코딩이 일대일로 대응해 각 코드 포인트의 표현이 하나로 정해집니다.
 
 | Character | Encoded                         |
 | --------- | ------------------------------- |

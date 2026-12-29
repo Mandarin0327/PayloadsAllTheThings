@@ -1,6 +1,6 @@
 # HTTP Parameter Pollution
 
-> HTTP Parameter Pollution (HPP) is a Web attack evasion technique that allows an attacker to craft a HTTP request in order to manipulate web logics or retrieve hidden information. This evasion technique is based on splitting an attack vector between multiple instances of a parameter with the same name (?param1=value&param1=value). As there is no formal way of parsing HTTP parameters, individual web technologies have their own unique way of parsing and reading URL parameters with the same name. Some taking the first occurrence, some taking the last occurrence, and some reading it as an array. This behavior is abused by the attacker in order to bypass pattern-based security mechanisms.
+> HTTP Parameter Pollution (HPP)은 HTTP 요청의 해석 차이를 이용해 웹 애플리케이션의 로직을 조작하거나 숨겨진 정보를 얻는 웹 공격 회피 기법입니다. 같은 이름의 매개변수가 여러 번 등장할 때(?param1=value&param1=value) 공격 벡터가 그 사이에 분산됩니다. HTTP 매개변수를 해석하는 방법이 하나로 정해져 있지 않아 같은 이름의 URL 매개변수를 읽는 방식은 웹 기술마다 다릅니다. 첫 번째 값이나 마지막 값만 쓰는 경우도 있고, 여러 값을 배열로 읽는 경우도 있습니다. 이러한 차이로 인해 패턴 기반 보안 장치가 제 기능을 하지 못할 수 있습니다.
 
 ## Summary
 

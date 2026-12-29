@@ -1,6 +1,6 @@
 # HTTP Hidden Parameters
 
-> Web applications often have hidden or undocumented parameters that are not exposed in the user interface. Fuzzing can help discover these parameters, which might be vulnerable to various attacks.
+> 웹 애플리케이션에는 사용자 인터페이스에 표시되지 않는 숨겨진 매개변수나 문서화되지 않은 매개변수가 있는 경우가 많습니다. Fuzzing can help discover these parameters, which might be vulnerable to various attacks.
 
 ## Summary
 

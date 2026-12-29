@@ -1,6 +1,6 @@
 # Denial of Service
 
-> A Denial of Service (DoS) attack aims to make a service unavailable by overwhelming it with a flood of illegitimate requests or exploiting vulnerabilities in the target's software to crash or degrade performance. In a Distributed Denial of Service (DDoS), attackers use multiple sources (often compromised machines) to perform the attack simultaneously.
+> Denial of Service (DoS)는 대량의 비정상 요청으로 서비스에 과부하를 일으키거나 대상 소프트웨어의 취약점으로 장애 또는 성능 저하를 유발해 서비스를 이용할 수 없게 만드는 공격입니다. Distributed Denial of Service (DDoS)에서는 여러 출처에서 동시에 공격이 발생하며, 침해된 컴퓨터가 동원되는 경우가 많습니다.
 
 ## Summary
 
@@ -16,8 +16,8 @@ Here are some examples of Denial of Service (DoS) attacks. These examples should
 
 ### Locking Customer Accounts
 
-Example of Denial of Service that can occur when testing customer accounts.
-Be very careful as this is most likely **out-of-scope** and can have a high impact on the business.
+다음은 고객 계정 테스트 중 발생할 수 있는 Denial of Service의 사례입니다.
+대부분 **out-of-scope**에 해당하며 업무에 큰 영향을 미칠 수 있으므로 각별히 주의하세요.
 
 * Multiple attempts on the login page when the account is temporary/indefinitely banned after X bad attempts.
 

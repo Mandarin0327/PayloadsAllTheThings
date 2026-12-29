@@ -1,6 +1,6 @@
 # Upload Insecure Files
 
-> Uploaded files may pose a significant risk if not handled correctly. A remote attacker could send a multipart/form-data POST request with a specially-crafted filename or mime type and execute arbitrary code.
+> 업로드한 파일을 올바르게 처리하지 않으면 심각한 보안 위험이 발생할 수 있습니다. 원격 공격자가 조작한 파일 이름이나 MIME 유형이 포함된 multipart/form-data POST 요청을 보내면 임의의 코드가 실행될 수 있습니다.
 
 ## Summary
 

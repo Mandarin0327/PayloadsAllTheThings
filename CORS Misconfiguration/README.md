@@ -1,6 +1,6 @@
 # CORS Misconfiguration
 
-> A site-wide CORS misconfiguration was in place for an API domain. This allowed an attacker to make cross origin requests on behalf of the user as the application did not whitelist the Origin header and had Access-Control-Allow-Credentials: true meaning we could make requests from our attacker's site using the victim's credentials.
+> API 도메인 전체에 CORS 설정 오류가 있었습니다. 애플리케이션에서 Origin 헤더를 허용 목록과 대조하지 않았고 Access-Control-Allow-Credentials: true로 설정해 두었습니다. 그 결과 공격자 사이트에서 사용자의 인증 정보로 사용자를 대신해 cross-origin 요청을 보낼 수 있었습니다.
 
 ## Summary
 

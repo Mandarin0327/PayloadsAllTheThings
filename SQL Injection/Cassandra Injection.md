@@ -1,6 +1,6 @@
 # Cassandra Injection
 
-> Apache Cassandra is a free and open-source distributed wide column store NoSQL database management system.
+> Apache Cassandra는 무료 오픈 소스 분산형 wide column store 방식의 NoSQL 데이터베이스 관리 시스템입니다.
 
 ## Summary
 

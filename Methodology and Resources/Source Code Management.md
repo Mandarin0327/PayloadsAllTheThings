@@ -1,6 +1,6 @@
 # Source Code Management & CI/CD Compromise
 
-:warning: Content of this page has been moved to [InternalAllTheThings/cheatsheets/source-code-management-ci](https://swisskyrepo.github.io/InternalAllTheThings/cheatsheets/source-code-management-ci/)
+:warning: 이 페이지의 내용은 [InternalAllTheThings/cheatsheets/source-code-management-ci](https://swisskyrepo.github.io/InternalAllTheThings/cheatsheets/source-code-management-ci/) 문서로 이동했습니다.
 
 - [CI/CD Attacks](https://swisskyrepo.github.io/InternalAllTheThings/devops/)
     - [Azure DevOps](https://swisskyrepo.github.io/InternalAllTheThings/devops/cicd-azure-devops/)

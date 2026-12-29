@@ -1,6 +1,6 @@
 # Mass Assignment
 
-> A mass assignment attack is a security vulnerability that occurs when a web application automatically assigns user-supplied input values to properties or variables of a program object. This can become an issue if a user is able to modify attributes they should not have access to, like a user's permissions or an admin flag.
+> mass assignment 공격은 웹 애플리케이션이 사용자가 입력한 값을 프로그램 객체의 속성이나 변수에 자동으로 할당할 때 발생할 수 있는 보안 취약점입니다. 사용자 권한이나 관리자 여부를 나타내는 플래그처럼 사용자가 접근할 수 없어야 하는 속성까지 변경할 수 있다면 문제가 됩니다.
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # NoSQL Injection
 
-> NoSQL databases provide looser consistency restrictions than traditional SQL databases. By requiring fewer relational constraints and consistency checks, NoSQL databases often offer performance and scaling benefits. Yet these databases are still potentially vulnerable to injection attacks, even if they aren't using the traditional SQL syntax.
+> NoSQL 데이터베이스는 전통적인 SQL 데이터베이스보다 일관성 제약이 느슨합니다. 관계형 제약 조건과 일관성 검사가 적어 성능과 확장성 면에서 이점이 있는 경우가 많습니다. 전통적인 SQL 문법을 사용하지 않더라도 injection 공격에 취약할 수 있습니다.
 
 ## Summary
 

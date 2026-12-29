@@ -1,6 +1,6 @@
 # Race Condition
 
-> Race conditions may occur when a process is critically or unexpectedly dependent on the sequence or timings of other events. In a web application environment, where multiple requests can be processed at a given time, developers may leave concurrency to be handled by the framework, server, or programming language.
+> Race conditions는 프로세스의 동작이 다른 이벤트의 발생 순서나 시점에 크게 좌우되거나 예상치 못한 방식으로 영향을 받을 때 발생할 수 있습니다. 여러 요청을 동시에 처리하는 웹 애플리케이션 환경에서는 개발자가 동시성 처리를 프레임워크, 서버 또는 프로그래밍 언어에 맡기는 경우가 있습니다.
 
 ## Summary
 

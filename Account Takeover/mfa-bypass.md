@@ -1,7 +1,7 @@
 # MFA Bypasses
 
-> Multi-Factor Authentication (MFA) is a security measure that requires users to provide two or more verification factors to gain access to a system, application, or network. It combines something the user knows (like a password), something they have (like a phone or security token), and/or something they are (biometric verification). This layered approach enhances security by making unauthorized access more difficult, even if a password is compromised.
-> MFA Bypasses are techniques attackers use to circumvent MFA protections. These methods can include exploiting weaknesses in MFA implementations, intercepting authentication tokens, leveraging social engineering to manipulate users or support staff, or exploiting session-based vulnerabilities.
+> Multi-Factor Authentication (MFA)은 사용자가 시스템, 애플리케이션 또는 네트워크에 접근할 때 두 가지 이상의 인증 요소를 요구하는 보안 방식입니다. 사용자가 알고 있는 정보(비밀번호 등), 소유한 물건(휴대전화나 보안 token 등), 신체적 특성(생체 정보)을 조합해 신원을 확인합니다. 여러 요소를 함께 검증하므로 비밀번호가 유출되더라도 무단 접근이 어려워집니다.
+> MFA Bypasses는 공격자가 MFA 보호 조치를 우회하는 기법을 통칭합니다. MFA 구현상의 결함, 인증 token 가로채기, 사용자나 지원 담당자를 속이는 social engineering, Session 관련 취약점 등이 원인이 될 수 있습니다.
 
 ## Summary
 

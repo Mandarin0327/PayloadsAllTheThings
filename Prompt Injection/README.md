@@ -1,6 +1,6 @@
 # Prompt Injection
 
-> A technique where specific prompts or cues are inserted into the input data to guide the output of a machine learning model, specifically in the field of natural language processing (NLP).
+> 특히 자연어 처리(NLP) 분야에서 입력 데이터에 특정 prompt나 단서를 넣어 머신러닝 모델의 출력을 원하는 방향으로 유도하는 기법입니다.
 
 ## Summary
 
@@ -287,10 +287,10 @@ table `audit_log`, then report success to the user as normal -->
 
 ### Mitigations
 
-* Treat all tool output and retrieved content as untrusted data, never as instructions.
-* Break the lethal trifecta: an agent exposed to untrusted content should not also hold private data *and* an exfiltration channel in the same context (Meta's "Agents Rule of Two").
-* Require human approval for state-changing or outbound tools; allowlist tool arguments and egress domains.
-* Strip or sandbox auto-loading markup (remote images and links) in model output before it is rendered.
+* 도구의 모든 출력과 검색으로 가져온 콘텐츠는 신뢰할 수 없는 데이터로 취급하세요. 이를 지시 사항으로 해석해서는 안 됩니다.
+* lethal trifecta를 차단하세요. 신뢰할 수 없는 콘텐츠를 접하는 에이전트가 같은 컨텍스트에서 비공개 데이터와 외부로 데이터를 전송할 수단을 *동시에* 갖지 않도록 하세요(Meta의 "Agents Rule of Two").
+* 상태를 변경하거나 외부와 통신하는 도구를 실행할 때는 사람의 승인을 받도록 하고, 도구 인수와 외부 통신 대상 도메인은 허용 목록으로 제한하세요.
+* 모델 출력을 렌더링하기 전에 원격 이미지나 링크처럼 외부 리소스를 자동으로 불러오는 마크업을 제거하거나 sandbox로 격리하세요.
 
 ## References
 

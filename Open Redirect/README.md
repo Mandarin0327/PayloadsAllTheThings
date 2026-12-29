@@ -1,6 +1,6 @@
 # Open URL Redirect
 
-> Un-validated redirects and forwards are possible when a web application accepts untrusted input that could cause the web application to redirect the request to a URL contained within untrusted input. By modifying untrusted URL input to a malicious site, an attacker may successfully launch a phishing scam and steal user credentials. Because the server name in the modified link is identical to the original site, phishing attempts may have a more trustworthy appearance. Un-validated redirect and forward attacks can also be used to maliciously craft a URL that would pass the application’s access control check and then forward the attacker to privileged functions that they would normally not be able to access.
+> Un-validated redirects and forwards는 웹 애플리케이션이 신뢰할 수 없는 입력에 포함된 URL로 요청을 전달할 때 발생합니다. 해당 URL이 악성 사이트를 가리키도록 변경되면 phishing으로 사용자의 인증 정보가 유출될 수 있습니다. 변경된 링크에도 원래 사이트와 같은 서버 이름이 표시되므로 사용자는 링크를 더 쉽게 신뢰할 수 있습니다. 또한 애플리케이션의 접근 제어 검사를 통과한 요청이 원래 접근 권한이 없는 기능으로 전달되는 문제도 발생할 수 있습니다.
 
 ## Summary
 

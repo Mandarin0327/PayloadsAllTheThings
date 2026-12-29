@@ -1,6 +1,6 @@
 # XS-Leak
 
-> Cross-Site Leaks (XS-Leaks) are side-channel vulnerabilities allowing attackers to infer sensitive information from a target origin without reading the response body. They exploit browser behaviors, timing differences, and observable side effects rather than traditional XSS data exfiltration.
+> Cross-Site Leaks (XS-Leaks)는 공격자가 응답 본문을 읽지 않고도 대상 origin의 민감 정보를 추론할 수 있는 side-channel 취약점입니다. 전통적인 XSS 데이터 유출 방식과 달리 브라우저의 동작, 시간 차이, 외부에서 관찰할 수 있는 부수 효과를 이용합니다.
 
 ## Summary
 

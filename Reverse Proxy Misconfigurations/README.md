@@ -1,6 +1,6 @@
 # Reverse Proxy Misconfigurations
 
-> A reverse proxy is a server that sits between clients and backend servers, forwarding client requests to the appropriate server while hiding the backend infrastructure and often providing load balancing or caching. Misconfigurations in a reverse proxy, such as improper access controls, lack of input sanitization in proxy_pass directives, or trusting client-provided headers like X-Forwarded-For, can lead to vulnerabilities like unauthorized access, directory traversal, or exposure of internal resources.
+> reverse proxy는 클라이언트와 백엔드 서버 사이에서 요청을 적절한 서버에 전달하고 백엔드 인프라를 외부에 드러내지 않는 서버입니다. load balancing이나 caching을 제공하기도 합니다. 접근 제어가 부적절하거나 proxy_pass 지시어에서 입력값을 정제하지 않거나 X-Forwarded-For처럼 클라이언트가 제공한 헤더를 신뢰하는 등 reverse proxy 설정이 잘못되면 무단 접근, directory traversal, 내부 리소스 노출 등의 문제가 발생할 수 있습니다.
 
 ## Summary
 
@@ -72,7 +72,7 @@ Nginx matches incoming request URIs against the location blocks defined in your 
 * `location /app/` matches requests to `/app/`, `/app/foo`, `/app/bar/123`, etc.
 * `location /app` (no trailing slash) matches `/app*` (i.e., `/application`, `/appfile`, etc.),
 
-This means in Nginx, the presence or absence of a slash in a location block changes the matching logic.
+즉, Nginx에서는 location 블록에 슬래시가 있는지에 따라 일치 여부를 판단하는 방식이 달라집니다.
 
 ```ps1
 server {
@@ -114,7 +114,7 @@ server {
 
 #### Template Injection
 
-The provided Caddy web server config uses the `templates` directive, which allows dynamic content rendering with Go templates.
+제시된 Caddy 웹 서버 설정은 Go 템플릿으로 동적 콘텐츠를 렌더링할 수 있도록 `templates` 지시어를 사용합니다.
 
 ```ps1
 :80 {
