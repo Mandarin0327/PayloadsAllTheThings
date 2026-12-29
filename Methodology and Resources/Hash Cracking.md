@@ -1,6 +1,6 @@
 # Hash Cracking
 
-:warning: Content of this page has been moved to [InternalAllTheThings/cheatsheets/hash-cracking](https://swisskyrepo.github.io/InternalAllTheThings/cheatsheets/hash-cracking/)
+:warning: 이 페이지의 내용은 [InternalAllTheThings/cheatsheets/hash-cracking](https://swisskyrepo.github.io/InternalAllTheThings/cheatsheets/hash-cracking/) 문서로 이동했습니다.
 
 - [Hashcat](https://swisskyrepo.github.io/InternalAllTheThings/cheatsheets/hash-cracking/#hashcat)
     - [Hashcat Example Hashes](https://hashcat.net/wiki/doku.php?id=example_hashes)

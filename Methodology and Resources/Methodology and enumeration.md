@@ -1,6 +1,6 @@
 # Bug Hunting Methodology and Enumeration
 
-:warning: Content of this page has been moved to [InternalAllTheThings/methodology/bug-hunting-methodology](https://swisskyrepo.github.io/InternalAllTheThings/methodology/bug-hunting-methodology/)
+:warning: 이 페이지의 내용은 [InternalAllTheThings/methodology/bug-hunting-methodology](https://swisskyrepo.github.io/InternalAllTheThings/methodology/bug-hunting-methodology/) 문서로 이동했습니다.
 
 ## Summary
 

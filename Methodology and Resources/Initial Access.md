@@ -1,6 +1,6 @@
 # Initial Access
 
-:warning: Content of this page has been moved to [InternalAllTheThings/redteam/access/initial-access](https://swisskyrepo.github.io/InternalAllTheThings/redteam/access/initial-access/)
+:warning: 이 페이지의 내용은 [InternalAllTheThings/redteam/access/initial-access](https://swisskyrepo.github.io/InternalAllTheThings/redteam/access/initial-access/) 문서로 이동했습니다.
 
 - [Complex Chains](https://swisskyrepo.github.io/InternalAllTheThings/redteam/access/initial-access/#complex-chains)
 - [Container](https://swisskyrepo.github.io/InternalAllTheThings/redteam/access/initial-access/#container)
