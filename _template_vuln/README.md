@@ -1,6 +1,6 @@
 # Vulnerability Title
 
-> Vulnerability description - reference
+> 취약점 설명 - 출처
 
 ## Summary
 
@@ -13,12 +13,12 @@
 
 ## Tools
 
-* [username/tool1](https://github.com/username/tool1) - Description of the tool
-* [username/tool2](https://github.com/username/tool2) - Description of the tool
+* [username/tool1](https://github.com/username/tool1) - 도구 설명
+* [username/tool2](https://github.com/username/tool2) - 도구 설명
 
 ## Methodology
 
-Quick explanation
+간단한 설명
 
 ```powershell
 Exploit

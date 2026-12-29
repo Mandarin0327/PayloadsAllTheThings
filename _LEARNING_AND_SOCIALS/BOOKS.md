@@ -1,6 +1,6 @@
 # Books
 
-> Grab a book and relax. Some of the best books in the industry.
+> 편안하게 책 한 권을 펼쳐 보세요. 이 분야의 우수한 도서를 모았습니다.
 
 **Wiley**:
 

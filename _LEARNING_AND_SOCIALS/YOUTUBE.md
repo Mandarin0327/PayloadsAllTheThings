@@ -1,6 +1,6 @@
 # Youtube
 
-> Discover the best YouTube channels, must-watch conference talks, and handpicked videos on information security.
+> 정보 보안 분야의 추천 YouTube 채널과 꼭 볼 만한 컨퍼런스 발표, 엄선한 영상을 소개합니다.
 
 ## Channels
 
