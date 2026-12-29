@@ -96,7 +96,7 @@ http://example.com/index.php?page=/%5C../%5C../%5C../%5C../%5C../%5C../%5C../%5C
 
 > Remote File Inclusion (RFI)은 일반적으로 애플리케이션이 사용자 입력을 충분히 검증하거나 정제하지 않은 채 해당 입력에 따라 원격 파일을 포함할 때 발생하는 취약점입니다.
 
-Remote File Inclusion doesn't work anymore on a default configuration since `allow_url_include` is now disabled since PHP 5.
+PHP 5부터는 `allow_url_include` 설정이 기본적으로 비활성화되어 있어 별도로 설정을 변경하지 않으면 Remote File Inclusion이 동작하지 않습니다.
 
 ```ini
 allow_url_include = On

@@ -13,8 +13,8 @@
 Insecure Management Interface 취약점은 시스템이나 애플리케이션의 관리 인터페이스를 충분히 보호하지 않을 때 발생합니다. 권한이 없거나 악의적인 의도를 가진 사용자가 관리 인터페이스에 접근해 설정을 변경하거나 민감한 기능을 악용할 수 있습니다. 이러한 인터페이스는 시스템의 유지보수와 모니터링, 제어에 중요한 역할을 하므로 철저히 보호해야 합니다.
 
 * Lack of Authentication or Weak Authentication:
-    * Interfaces accessible without requiring credentials.
-    * Use of default or weak credentials (e.g., admin/admin).
+    * 인증 정보를 입력하지 않고도 접근할 수 있는 인터페이스가 있습니다.
+    * 기본 인증 정보나 취약한 인증 정보(예: admin/admin)를 사용합니다.
 
     ```ps1
     nuclei -t http/default-logins -u https://example.com
@@ -27,7 +27,7 @@ Insecure Management Interface 취약점은 시스템이나 애플리케이션의
     nuclei -t http/exposures -u https://example.com
     ```
 
-* Sensitive data transmitted over plain HTTP or other unencrypted protocols
+* 민감한 데이터가 평문 HTTP 등 암호화되지 않은 프로토콜로 전송됩니다.
 
 **Examples**:
 

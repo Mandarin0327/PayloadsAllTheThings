@@ -128,7 +128,7 @@ CloudFlare는 Load Balancer 뒤에서 기본적으로 캐시에 저장할 파일
 
 Exceptions and bypasses:
 
-* If the returned Content-Type is application/octet-stream, the extension does not matter because that is typically a signal to instruct the browser to save the asset instead of to display it.
+* 응답의 Content-Type이 application/octet-stream이면 확장자는 중요하지 않습니다. 일반적으로 이 값은 브라우저가 리소스를 화면에 표시하는 대신 파일로 저장하도록 지시하기 때문입니다.
 * Cloudflare는 .jpg 파일을 image/webp로 제공하거나 .gif 파일을 video/webm으로 제공하는 경우 등 공격일 가능성이 낮다고 판단하는 사례를 허용합니다.
 * [Bypassing Cache Deception Armor using .avif extension file - fixed](https://hackerone.com/reports/1391635)
 

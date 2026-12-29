@@ -55,7 +55,7 @@ Code for any user account can be used to bypass the 2FA
 
 ### CSRF on 2FA Disabling
 
-No CSRF Protection on disabling 2FA, also there is no auth confirmation
+2FA를 비활성화할 때 CSRF 방어 조치가 없고 사용자 본인 여부도 다시 확인하지 않습니다.
 
 ### Password Reset Disable 2FA
 

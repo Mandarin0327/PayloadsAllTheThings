@@ -40,7 +40,7 @@ SSI format: `<!--#directive param="value" -->`
 
 HTTP surrogates cannot differentiate between genuine ESI tags from the upstream server and malicious ones embedded in the HTTP response. This means that if an attacker manages to inject ESI tags into the HTTP response, the surrogate will process and evaluate them without question, assuming they are legitimate tags originating from the upstream server.
 
-Some surrogates will require ESI handling to be signaled in the Surrogate-Control HTTP header.
+일부 중계 서버는 Surrogate-Control HTTP 헤더에 ESI 처리 여부가 명시되어 있어야 합니다.
 
 ```ps1
 Surrogate-Control: content="ESI/1.0"

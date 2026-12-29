@@ -127,10 +127,10 @@ sqlmap -u http://127.0.0.1:8000/?fuzz=test --tables --tamper=base64encode --dump
 
 ## Cross-Site WebSocket Hijacking (CSWSH)
 
-If the WebSocket handshake is not correctly protected using a CSRF token or a
-nonce, it's possible to use the authenticated WebSocket of a user on an
-attacker's controlled site because the cookies are automatically sent by the
-browser. This attack is called Cross-Site WebSocket Hijacking (CSWSH).
+WebSocket handshake를 CSRF token이나 nonce로 적절히 보호하지 않으면
+사용자가 이미 인증을 마친 WebSocket 연결이 공격자가 제어하는 사이트에서
+악용될 수 있습니다. 브라우저가 cookie를 자동으로 전송하기 때문입니다.
+이러한 공격을 Cross-Site WebSocket Hijacking (CSWSH)이라고 합니다.
 
 Example exploit, hosted on an attacker's server, that exfiltrates the received
 data from the WebSocket to the attacker:

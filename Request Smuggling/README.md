@@ -26,7 +26,7 @@ If you want to exploit HTTP Requests Smuggling manually you will face some probl
 
 ### CL.TE Vulnerabilities
 
-> The front-end server uses the Content-Length header and the back-end server uses the Transfer-Encoding header.
+> 프런트엔드 서버는 Content-Length 헤더를 기준으로, 백엔드 서버는 Transfer-Encoding 헤더를 기준으로 요청을 해석합니다.
 
 ```powershell
 POST / HTTP/1.1
@@ -56,7 +56,7 @@ G
 
 ### TE.CL Vulnerabilities
 
-> The front-end server uses the Transfer-Encoding header and the back-end server uses the Content-Length header.
+> 프런트엔드 서버는 Transfer-Encoding 헤더를 기준으로, 백엔드 서버는 Content-Length 헤더를 기준으로 요청을 해석합니다.
 
 ```powershell
 POST / HTTP/1.1

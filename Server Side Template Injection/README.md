@@ -173,7 +173,7 @@ The attacker first locates an input field, URL parameter, or any user-controllab
 
 For example, the attacker might identify a web form, search bar, or template preview functionality that seems to return results based on dynamic user input.
 
-**TIP**: Generated PDF files, invoices and emails usually use a template.
+**TIP**: PDF 파일, 청구서, 이메일을 생성할 때는 일반적으로 템플릿을 사용합니다.
 
 #### Inject Template Syntax
 

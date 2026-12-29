@@ -419,7 +419,7 @@ mutation {
 
 ## Injections
 
-> SQL and NoSQL Injections are still possible since GraphQL is just a layer between the client and the database.
+> GraphQL은 클라이언트와 데이터베이스 사이의 중간 계층이므로 GraphQL을 사용하더라도 SQL Injection과 NoSQL Injection이 발생할 수 있습니다.
 
 ### NOSQL Injection
 

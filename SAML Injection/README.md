@@ -26,7 +26,7 @@ SAML Response에는 `<samlp:Response xmlns:samlp="urn:oasis:names:tc:SAML:2.0:pr
 
 ### Invalid Signature
 
-Signatures which are not signed by a real CA are prone to cloning. Ensure the signature is signed by a real CA. If the certificate is self-signed, you may be able to clone the certificate or create your own self-signed certificate to replace it.
+신뢰할 수 있는 인증 기관(CA)이 서명하지 않으면 서명이 복제될 위험이 있습니다. 신뢰할 수 있는 CA가 서명했는지 확인하세요. If the certificate is self-signed, you may be able to clone the certificate or create your own self-signed certificate to replace it.
 
 ### Signature Stripping
 

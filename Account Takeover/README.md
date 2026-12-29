@@ -78,7 +78,7 @@ email=victim@mail.com|hacker@mail.com
 
 ### Weak Password Reset Token
 
-The password reset token should be randomly generated and unique every time.
+비밀번호 재설정 token은 매번 무작위로 생성해야 하며, 이전에 발급한 값과 중복되지 않아야 합니다.
 Try to determine if the token expire or if it's always the same, in some cases the generation algorithm is weak and can be guessed. The following variables might be used by the algorithm.
 
 * Timestamp
@@ -173,7 +173,7 @@ Hackerone reports exploiting this bug
 
 ### Account Takeover via JWT
 
-JSON Web Token might be used to authenticate a user.
+사용자 인증에 JSON Web Token을 사용하기도 합니다.
 
 * Edit the JWT with another User ID / Email
 * Check for weak JWT signature

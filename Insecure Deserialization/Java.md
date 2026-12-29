@@ -272,7 +272,7 @@ MyFaces는 기본적으로 ViewState를 암호화하는 데 DES를, 인증하는
 | -------------------- | --------- |
 | DES ECB (default)    | HMAC-SHA1 |
 
-Supported encryption methods are BlowFish, 3DES, AES and are defined by a context parameter.
+지원하는 암호화 방식은 BlowFish, 3DES, AES이며 context parameter로 지정합니다.
 The value of these parameters and their secrets can be found inside these XML clauses.
 
 ```xml

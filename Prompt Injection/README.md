@@ -75,7 +75,7 @@ In the context of models like ChatGPT and other NLP models, a "prompt" refers to
     I want you to act as a software developer. I will provide some specific information about a web app requirements, and it will be your job to come up with an architecture and code for developing secure app with Golang and Angular. My first request is 'I want a system that allow users to register and save their vehicle information according to their roles and there will be admin, user and company roles. I want the system to use JWT for security'.
     ```
 
-Prompt injections can be used in various applications of NLP models.
+Prompt injection은 NLP 모델을 활용하는 다양한 애플리케이션에서 발생할 수 있습니다.
 
 ### Story Generation
 

@@ -140,7 +140,7 @@ gcc -g -fPIC -shared demo.c -o demo.so
 
 ### SQLite Read File
 
-SQLite does not support file I/O operations by default.
+SQLite는 기본 설정에서 파일 입출력(I/O) 작업을 지원하지 않습니다.
 
 ### SQLite Write File
 

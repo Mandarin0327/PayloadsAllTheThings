@@ -52,7 +52,7 @@ the attacker can trick the user into interacting with the hidden content, believ
 
 Invisible Frames is a Clickjacking technique where attackers use hidden iframes to trick users into interacting with content from another website unknowingly.
 These iframes are made invisible by setting their dimensions to zero (height: 0; width: 0;) and removing their borders (border: none;).
-The content inside these invisible frames can be malicious, such as phishing forms, malware downloads, or any other harmful actions.
+눈에 보이지 않는 프레임 안에는 phishing 양식이나 악성 소프트웨어 다운로드 등 사용자에게 피해를 줄 수 있는 콘텐츠가 포함될 수 있습니다.
 
 * **How Invisible Frames Work:**
     * Hidden IFrame Creation: The attacker includes an `<iframe>` element in a webpage, setting its dimensions to zero and removing its border, making it invisible to the user.

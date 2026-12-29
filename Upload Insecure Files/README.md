@@ -117,7 +117,7 @@ Other extensions that can be abused to trigger other vulnerabilities.
 
 **File Identification**:
 
-MIME type, a MIME type (Multipurpose Internet Mail Extensions type) is a standardized identifier that tells browsers, servers, and applications what kind of file or data is being handled. It consists of a type and a subtype, separated by a slash. Change `Content-Type : application/x-php` or `Content-Type : application/octet-stream` to `Content-Type : image/gif` to disguise the content as an image.
+MIME type (Multipurpose Internet Mail Extensions type)은 브라우저, 서버, 애플리케이션이 처리하는 파일이나 데이터의 종류를 알려 주는 표준 식별자입니다. 유형과 하위 유형을 슬래시로 구분해 표기합니다. Change `Content-Type : application/x-php` or `Content-Type : application/octet-stream` to `Content-Type : image/gif` to disguise the content as an image.
 
 * Common images content-types:
 

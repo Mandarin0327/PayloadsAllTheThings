@@ -86,9 +86,9 @@ commonName
 ## Exploiting userPassword Attribute
 
 `userPassword` attribute is not a string like the `cn` attribute for example but it’s an OCTET STRING
-In LDAP, every object, type, operator etc. is referenced by an OID : octetStringOrderingMatch (OID 2.5.13.18).
+LDAP에서는 객체, 타입, 연산자 등을 OID로 참조합니다. 예를 들어 octetStringOrderingMatch의 OID는 2.5.13.18입니다.
 
-> octetStringOrderingMatch (OID 2.5.13.18): An ordering matching rule that will perform a bit-by-bit comparison (in big endian ordering) of two octet string values until a difference is found. The first case in which a zero bit is found in one value but a one bit is found in another will cause the value with the zero bit to be considered less than the value with the one bit.
+> octetStringOrderingMatch (OID 2.5.13.18)는 두 옥텟 문자열의 순서를 결정하는 비교 규칙입니다. 두 값이 서로 다른 비트가 나올 때까지 빅 엔디언 순서로 한 비트씩 비교합니다. 처음으로 차이가 난 비트가 한쪽은 0이고 다른 쪽은 1이면, 해당 비트가 0인 값을 더 작은 값으로 판단합니다.
 
 ```bash
 userPassword:2.5.13.18:=\xx (\xx is a byte)

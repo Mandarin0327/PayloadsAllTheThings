@@ -66,7 +66,7 @@ http://example.com/vuln.php?page=../../etc/passwd
 
 ### Global Variable Injection
 
-:warning: As of PHP 8.1.0, write access to the entire `$GLOBALS` array is no longer supported.
+:warning: PHP 8.1.0부터는 `$GLOBALS` 배열 전체에 한 번에 값을 쓰는 작업을 지원하지 않습니다.
 
 Overwriting `$GLOBALS` when an application calls `extract` function on untrusted value:
 

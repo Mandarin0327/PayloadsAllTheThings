@@ -169,7 +169,7 @@ XXE can be combined with the [SSRF vulnerability](https://github.com/swisskyrepo
 
 ## Exploiting XXE to Perform a Denial of Service
 
-:warning: : These attacks might kill the service or the server, do not use them on the production.
+:warning: 이러한 공격은 서비스나 서버를 중단시킬 수 있으므로 운영 환경에서는 절대 실행하지 마세요.
 
 ### Billion Laugh Attack
 
@@ -459,7 +459,7 @@ In the HTTP request try to switch the `Content-Type` from **JSON** to **XML**,
 | `application/json` | `{"search":"name","value":"test"}`                                                             |
 | `application/xml`  | `<?xml version="1.0" encoding="UTF-8" ?><root><search>name</search><value>data</value></root>` |
 
-- XML documents must contain one root (`<root>`) element that is the parent of all other elements.
+- XML 문서에는 다른 모든 요소의 상위 요소가 되는 루트 요소(`<root>`)가 하나 있어야 합니다.
 - The data must be converted to XML too, otherwise the server will respond with an error.
 
 ```json
