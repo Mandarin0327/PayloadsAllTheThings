@@ -1,6 +1,6 @@
 # LFI to RCE
 
-> LFI (Local File Inclusion) is a vulnerability that occurs when a web application includes files from the local file system, often due to insecure handling of user input. If an attacker can control the file path, they can potentially include sensitive or dangerous files such as system files (/etc/passwd), configuration files, or even malicious files that could lead to Remote Code Execution (RCE).
+> LFI (Local File Inclusion)는 웹 애플리케이션에서 로컬 파일 시스템의 파일을 포함할 때 발생하는 취약점으로, 사용자 입력을 안전하게 처리하지 않은 경우에 흔히 나타납니다. 공격자가 파일 경로를 제어할 수 있으면 시스템 파일(/etc/passwd)이나 설정 파일처럼 민감한 파일, 나아가 Remote Code Execution (RCE)으로 이어질 수 있는 악성 파일까지 포함될 수 있습니다.
 
 ## Summary
 

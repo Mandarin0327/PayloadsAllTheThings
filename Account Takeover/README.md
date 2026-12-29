@@ -1,6 +1,6 @@
 # Account Takeover
 
-> Account Takeover (ATO) is a significant threat in the cybersecurity landscape, involving unauthorized access to users' accounts through various attack vectors.
+> Account Takeover (ATO)는 다양한 공격 경로를 통해 사용자 계정에 무단으로 접근하는 행위로, 사이버 보안 분야의 주요 위협 중 하나입니다.
 
 ## Summary
 

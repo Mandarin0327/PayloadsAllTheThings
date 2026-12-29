@@ -1,6 +1,6 @@
 # DNS Rebinding
 
-> DNS rebinding changes the IP address of an attacker controlled machine name to the IP address of a target application, bypassing the [same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) and thus allowing the browser to make arbitrary requests to the target application and read their responses.
+> DNS rebinding은 공격자가 제어하는 호스트 이름에 연결된 IP 주소가 대상 애플리케이션의 IP 주소로 바뀌면서 [same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy)의 제약을 벗어나는 공격입니다. 이 경우 브라우저가 대상 애플리케이션에 임의의 요청을 보내고 응답을 읽을 수 있게 됩니다.
 
 ## Summary
 

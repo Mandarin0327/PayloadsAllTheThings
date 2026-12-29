@@ -1,6 +1,6 @@
 # CSS Injection
 
-> CSS Injection is a vulnerability that occurs when an application allows untrusted CSS to be injected into a web page. This can be exploited to exfiltrate sensitive data, such as CSRF tokens or other secrets, by manipulating the page layout or triggering network requests based on element attributes.
+> CSS Injection은 애플리케이션이 신뢰할 수 없는 CSS를 웹 페이지에 삽입할 수 있도록 허용할 때 발생하는 취약점입니다. 페이지 레이아웃이 조작되거나 요소의 속성에 따라 네트워크 요청이 발생하면 CSRF token을 비롯한 민감 정보가 유출될 수 있습니다.
 
 ## Summary
 

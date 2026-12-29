@@ -1,6 +1,6 @@
 # Clickjacking
 
-> Clickjacking is a type of web security vulnerability where a malicious website tricks a user into clicking on something different from what the user perceives, potentially causing the user to perform unintended actions without their knowledge or consent. Users are tricked into performing all sorts of unintended actions as such as typing in the password, clicking on ‘Delete my account' button, liking a post, deleting a post, commenting on a blog. In other words all the actions that a normal user can do on a legitimate website can be done using clickjacking.
+> Clickjacking은 악성 웹사이트가 사용자를 속여 화면에서 보고 있다고 생각하는 대상과 다른 요소를 클릭하게 만드는 웹 보안 취약점입니다. 사용자는 자신도 모르는 사이에 동의하지 않은 작업을 수행하게 될 수 있습니다. 예를 들어 비밀번호를 입력하거나 ‘Delete my account’ 버튼을 누르거나, 게시물에 좋아요를 표시하거나 게시물을 삭제하거나, 블로그에 댓글을 남길 수 있습니다. 정상적인 웹사이트에서 일반 사용자가 할 수 있는 작업이라면 모두 Clickjacking의 대상이 될 수 있습니다.
 
 ## Summary
 
@@ -121,7 +121,7 @@ Button/Form Hijacking is a Clickjacking technique where attackers trick users in
 
 ### Implement X-Frame-Options Header
 
-Implement the X-Frame-Options header with the DENY or SAMEORIGIN directive to prevent your website from being embedded within an iframe without your consent.
+동의 없이 웹사이트가 iframe에 삽입되지 않도록 X-Frame-Options 헤더에 DENY 또는 SAMEORIGIN 지시어를 설정하세요.
 
 ```apache
 Header always append X-Frame-Options SAMEORIGIN
@@ -129,9 +129,9 @@ Header always append X-Frame-Options SAMEORIGIN
 
 ### Content Security Policy (CSP)
 
-Use CSP to control the sources from which content can be loaded on your website, including scripts, styles, and frames.
-Define a strong CSP policy to prevent unauthorized framing and loading of external resources.
-Example in HTML meta tag:
+CSP를 사용해 웹사이트에서 스크립트, 스타일, 프레임 등의 콘텐츠를 불러올 수 있는 출처를 제한하세요.
+허용하지 않은 사이트가 페이지를 프레임에 삽입하거나 페이지가 외부 리소스를 무단으로 불러오지 못하도록 CSP를 엄격하게 설정하세요.
+다음은 HTML meta 태그를 사용한 예시입니다.
 
 ```html
 <meta http-equiv="Content-Security-Policy" content="frame-ancestors 'self';">
@@ -139,7 +139,7 @@ Example in HTML meta tag:
 
 ### Disabling JavaScript
 
-* Since these type of client side protections relies on JavaScript frame busting code, if the victim has JavaScript disabled or it is possible for an attacker to disable JavaScript code, the web page will not have any protection mechanism against clickjacking.
+* 이러한 클라이언트 측 보호 수단은 JavaScript의 frame busting 코드에 의존합니다. 따라서 사용자가 JavaScript를 꺼 두었거나 공격자가 JavaScript 실행을 차단할 수 있다면 해당 웹 페이지는 Clickjacking을 방어할 수 없습니다.
 * There are three deactivation techniques that can be used with frames:
     * Restricted frames with Internet Explorer: Starting from IE6, a frame can have the "security" attribute that, if it is set to the value "restricted", ensures that JavaScript code, ActiveX controls, and re-directs to other sites do not work in the frame.
 

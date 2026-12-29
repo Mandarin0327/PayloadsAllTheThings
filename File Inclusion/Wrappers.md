@@ -1,6 +1,6 @@
 # Inclusion Using Wrappers
 
-A wrapper in the context of file inclusion vulnerabilities refers to the protocol or method used to access or include a file. Wrappers are often used in PHP or other server-side languages to extend how file inclusion functions, enabling the use of protocols like HTTP, FTP, and others in addition to the local filesystem.
+File Inclusion 취약점에서 wrapper란 파일에 접근하거나 파일을 포함할 때 사용하는 프로토콜 또는 방식을 의미합니다. PHP와 같은 서버 측 언어에서는 wrapper로 파일을 포함하는 기능을 확장해 로컬 파일 시스템 외에도 HTTP, FTP 등의 프로토콜을 사용할 수 있습니다.
 
 ## Summary
 

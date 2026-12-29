@@ -1,6 +1,6 @@
 # Encoding and Transformations
 
-> Encoding and Transformations are techniques that change how data is represented or transferred without altering its core meaning. Common examples include URL encoding, Base64, HTML entity encoding, and Unicode transformations. Attackers use these methods as gadgets to bypass input filters, evade web application firewalls, or break out of sanitization routines.
+> Encoding and Transformations는 데이터의 본래 의미를 유지하면서 표현 방식이나 전송 방식을 바꾸는 기법입니다. 대표적인 예로 URL encoding, Base64, HTML entity encoding, Unicode 변환이 있습니다. 공격자는 이러한 기법을 입력 필터 우회, Web Application Firewall 탐지 회피, 입력값 정제 절차 무력화 등에 악용합니다.
 
 ## Summary
 
@@ -13,18 +13,18 @@
 
 ## Unicode
 
-Unicode is a universal character encoding standard used to represent text from virtually every writing system in the world. Each character (letters, numbers, symbols, emojis) is assigned a unique code point (for example, U+0041 for "A"). Unicode encoding formats like UTF-8 and UTF-16 specify how these code points are stored as bytes.
+Unicode는 전 세계 거의 모든 문자 체계의 텍스트를 표현하는 범용 문자 인코딩 표준입니다. 글자, 숫자, 기호, 이모지 등 각 문자에는 고유한 코드 포인트가 부여됩니다. 예를 들어 "A"의 코드 포인트는 U+0041입니다. UTF-8과 UTF-16 같은 Unicode 인코딩 형식은 이 코드 포인트를 바이트로 저장하는 방식을 정의합니다.
 
 ### Unicode Normalization
 
-Unicode normalization is the process of converting Unicode text into a standardized, consistent form so that equivalent characters are represented the same way in memory.
+Unicode normalization은 서로 동등한 문자가 메모리에서 동일하게 표현되도록 Unicode 텍스트를 표준 형식으로 변환하는 과정입니다.
 
 [Unicode Normalization reference table](https://appcheck-ng.com/wp-content/uploads/unicode_normalization.html)
 
-* **NFC** (Normalization Form Canonical Composition): Combines decomposed sequences into precomposed characters where possible.
-* **NFD** (Normalization Form Canonical Decomposition): Breaks characters into their decomposed forms (base + combining marks).
-* **NFKC** (Normalization Form Compatibility Composition): Like NFC, but also replaces characters with compatibility equivalents (may change appearance/format).
-* **NFKD** (Normalization Form Compatibility Decomposition): Like NFD, but also decomposes compatibility characters.
+* **NFC** (Normalization Form Canonical Composition) - 분해된 문자 시퀀스를 가능한 경우 미리 조합된 문자로 합칩니다.
+* **NFD** (Normalization Form Canonical Decomposition) - 문자를 기본 문자와 결합 부호로 분해합니다.
+* **NFKC** (Normalization Form Compatibility Composition) - NFC와 비슷하지만 호환 관계에 있는 문자도 동등한 형태로 변환하므로 모양이나 서식이 바뀔 수 있습니다.
+* **NFKD** (Normalization Form Compatibility Decomposition) - NFD와 비슷하지만 호환 문자까지 분해합니다.
 
 | Character     | Payload               | After Normalization   |
 | ------------- | --------------------- | --------------------- |
@@ -54,7 +54,7 @@ print ('NFKD: ' + unicodedata.normalize('NFKD', string))
 
 ### Punycode
 
-Punycode is a way to represent Unicode characters (including non-ASCII letters, symbols, and scripts) using only the limited set of ASCII characters (letters, digits, and hyphens).
+Punycode는 영문자, 숫자, 하이픈 등 제한된 ASCII 문자만으로 비ASCII 문자와 기호, 다양한 문자 체계의 글자를 포함한 Unicode 문자를 표현하는 방식입니다.
 
 It's mainly used in the Domain Name System (DNS), which traditionally supports only ASCII. Punycode allows internationalized domain names (IDNs), so that domain names can include characters from many languages by converting them into a safe ASCII form.
 

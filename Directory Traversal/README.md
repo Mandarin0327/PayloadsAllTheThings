@@ -1,6 +1,6 @@
 # Directory Traversal
 
-> Path Traversal, also known as Directory Traversal, is a type of security vulnerability that occurs when an attacker manipulates variables that reference files with “dot-dot-slash (../)” sequences or similar constructs. This can allow the attacker to access arbitrary files and directories stored on the file system.
+> Path Traversal은 Directory Traversal이라고도 합니다. 공격자가 “dot-dot-slash (../)” 또는 이와 유사한 표현으로 파일을 참조하는 변수를 조작할 때 발생하는 보안 취약점입니다. 이로 인해 파일 시스템에 저장된 임의의 파일과 디렉터리에 접근할 수 있습니다.
 
 ## Summary
 

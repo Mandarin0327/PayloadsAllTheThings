@@ -1,6 +1,6 @@
 # API Key and Token Leaks
 
-> API keys and tokens are forms of authentication commonly used to manage permissions and access to both public and private services. Leaking these sensitive pieces of data can lead to unauthorized access, compromised security, and potential data breaches.
+> API key와 token은 공개 서비스와 비공개 서비스의 접근 권한을 관리할 때 널리 쓰이는 인증 수단입니다. 이러한 민감 정보가 유출되면 무단 접근이나 보안 침해, 데이터 유출로 이어질 수 있습니다.
 
 ## Summary
 
@@ -30,19 +30,19 @@
 
 ## Methodology
 
-- **API Keys**: Unique identifiers used to authenticate requests associated with your project or application.
-- **Tokens**: Security tokens (like OAuth tokens) that grant access to protected resources.
+- **API Keys**: 프로젝트나 애플리케이션에서 보내는 요청을 인증하는 고유 식별자입니다.
+- **Tokens**: 보호된 리소스에 대한 접근 권한을 부여하는 보안 token입니다. OAuth token이 대표적인 예입니다.
 
 ### Common Causes of Leaks
 
-- **Hardcoding in Source Code**: Developers may unintentionally leave API keys or tokens directly in the source code.
+- **Hardcoding in Source Code**: 개발자가 소스 코드에 직접 기입한 API key나 token을 실수로 지우지 않고 남겨 두는 경우입니다.
 
     ```py
     # Example of hardcoded API key
     api_key = "1234567890abcdef"
     ```
 
-- **Public Repositories**: Accidentally committing sensitive keys and tokens to publicly accessible version control systems like GitHub.
+- **Public Repositories**: GitHub와 같은 버전 관리 시스템의 공개 저장소에 민감한 key나 token을 실수로 커밋하는 경우입니다.
 
     ```ps1
     ## Scan a Github Organization
@@ -52,16 +52,16 @@
     docker run --rm -it -v "$PWD:/pwd" trufflesecurity/trufflehog:latest github --repo https://github.com/trufflesecurity/test_keys --issue-comments --pr-comments
     ```
 
-- **Hardcoding in Docker Images**: API keys and credentials might be hardcoded in Docker images hosted on DockerHub or private registries.
+- **Hardcoding in Docker Images**: DockerHub나 비공개 레지스트리에 저장된 Docker 이미지에 API key와 credentials가 하드코딩되어 있을 수 있습니다.
 
     ```ps1
     # Scan a Docker image for verified secrets
     docker run --rm -it -v "$PWD:/pwd" trufflesecurity/trufflehog:latest docker --image trufflesecurity/secrets
     ```
 
-- **Logs and Debug Information**: Keys and tokens might be inadvertently logged or printed during debugging processes.
+- **Logs and Debug Information**: 디버깅 과정에서 의도치 않게 key와 token이 로그에 기록되거나 화면에 출력될 수 있습니다.
 
-- **Configuration Files**: Including keys and tokens in publicly accessible configuration files (e.g., .env files, config.json, settings.py, or .aws/credentials.).
+- **Configuration Files**: 누구나 접근할 수 있는 설정 파일(.env, config.json, settings.py, .aws/credentials 등)에 key와 token을 포함하는 경우입니다.
 
 ### Validate The API Key
 

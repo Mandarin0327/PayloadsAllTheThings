@@ -1,6 +1,6 @@
 # External Variable Modification
 
-> External Variable Modification Vulnerability occurs when a web application improperly handles user input, allowing attackers to overwrite internal variables. In PHP, functions like extract($_GET), extract($_POST), or import_request_variables() can be abused if they import user-controlled data into the global scope without proper validation. This can lead to security issues such as unauthorized changes to application logic, privilege escalation, or bypassing security controls.
+> External Variable Modification Vulnerability는 웹 애플리케이션이 사용자 입력을 잘못 처리해 공격자가 내부 변수를 덮어쓸 수 있을 때 발생합니다. PHP에서 extract($_GET), extract($_POST), import_request_variables() 같은 함수가 사용자가 제어하는 데이터를 충분히 검증하지 않고 전역 범위로 가져오면 문제가 될 수 있습니다. 이로 인해 애플리케이션 로직이 무단으로 변경되거나 privilege escalation 또는 보안 제어 우회가 발생할 수 있습니다.
 
 ## Summary
 
@@ -82,7 +82,7 @@ http://example.com/vuln.php?GLOBALS[admin]=1
 
 ## Remediations
 
-Use `EXTR_SKIP` to prevent overwriting:
+기존 값을 덮어쓰지 않도록 `EXTR_SKIP`을 사용하세요.
 
 ```php
 extract($_GET, EXTR_SKIP);

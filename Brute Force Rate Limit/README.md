@@ -26,7 +26,7 @@ In a web context, brute-forcing refers to the method of attempting to gain unaut
 
 For instance, they might submit thousands of username and password combinations or guess security tokens by iterating through a range, such as 0 to 10,000. This method can lead to unauthorized access and data breaches if not mitigated effectively.
 
-Countermeasures like rate limiting, account lockout policies, CAPTCHA, and strong password requirements are essential to protect web applications from such brute-force attacks.
+웹 애플리케이션을 이러한 brute-force 공격으로부터 보호하려면 rate limiting, 계정 잠금 정책, CAPTCHA, 강력한 비밀번호 사용 요건 등의 대책이 필수적입니다.
 
 ### Burp Suite Intruder
 

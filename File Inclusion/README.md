@@ -1,6 +1,6 @@
 # File Inclusion
 
-> A File Inclusion Vulnerability refers to a type of security vulnerability in web applications, particularly prevalent in applications developed in PHP, where an attacker can include a file, usually exploiting a lack of proper input/output sanitization. This vulnerability can lead to a range of malicious activities, including code execution, data theft, and website defacement.
+> File Inclusion Vulnerability는 공격자가 웹 애플리케이션에 파일을 포함시킬 수 있는 보안 취약점으로, 특히 PHP로 개발한 애플리케이션에서 자주 발생합니다. 대개 입출력 데이터를 제대로 정제하지 않는 것이 원인이며, 코드 실행, 데이터 탈취, 웹사이트 변조 등으로 이어질 수 있습니다.
 
 ## Summary
 

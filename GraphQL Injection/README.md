@@ -1,6 +1,6 @@
 # GraphQL Injection
 
-> GraphQL is a query language for APIs and a runtime for fulfilling those queries with existing data. A GraphQL service is created by defining types and fields on those types, then providing functions for each field on each type
+> GraphQL은 API를 위한 쿼리 언어이자 기존 데이터를 바탕으로 쿼리를 처리하는 런타임입니다. GraphQL 서비스를 만들려면 타입과 각 타입의 필드를 정의한 다음 필드별로 함수를 구현합니다.
 
 ## Summary
 

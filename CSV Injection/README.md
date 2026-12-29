@@ -1,6 +1,6 @@
 # CSV Injection
 
-> Many web applications allow the user to download content such as templates for invoices or user settings to a CSV file. Many users choose to open the CSV file in either Excel, Libre Office or Open Office. When a web application does not properly validate the contents of the CSV file, it could lead to contents of a cell or many cells being executed.
+> 많은 웹 애플리케이션은 청구서 양식이나 사용자 설정 등을 CSV 파일로 다운로드하는 기능을 제공합니다. 사용자는 이 파일을 주로 Excel, Libre Office 또는 Open Office에서 엽니다. 웹 애플리케이션이 CSV 파일의 내용을 적절히 검증하지 않으면 하나 이상의 셀에 담긴 내용이 실행될 수 있습니다.
 
 ## Summary
 

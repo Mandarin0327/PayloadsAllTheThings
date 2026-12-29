@@ -1,6 +1,6 @@
 # DOM Clobbering
 
-> DOM Clobbering is a technique where global variables can be overwritten or "clobbered" by naming HTML elements with certain IDs or names. This can cause unexpected behavior in scripts and potentially lead to security vulnerabilities.
+> DOM Clobbering은 HTML 요소의 ID나 이름이 전역 변수와 충돌해 해당 변수를 덮어쓰는 기법입니다. 이로 인해 스크립트가 예상과 다르게 동작하고 보안 취약점이 발생할 수 있습니다.
 
 ## Summary
 

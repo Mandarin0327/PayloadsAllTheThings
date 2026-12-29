@@ -1,6 +1,6 @@
 # Google Web Toolkit
 
-> Google Web Toolkit (GWT), also known as GWT Web Toolkit, is an open-source set of tools that allows web developers to create and maintain JavaScript front-end applications using Java. It was originally developed by Google and had its initial release on May 16, 2006.
+> Google Web Toolkit (GWT)은 GWT Web Toolkit이라고도 합니다. 웹 개발자가 Java로 JavaScript 프런트엔드 애플리케이션을 개발하고 유지보수할 수 있도록 지원하는 오픈 소스 도구 모음입니다. Google이 처음 개발했으며 2006년 5월 16일에 첫 버전을 공개했습니다.
 
 ## Summary
 
