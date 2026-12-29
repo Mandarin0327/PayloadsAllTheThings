@@ -1,6 +1,6 @@
 # SQL Injection
 
-> SQL Injection (SQLi)  is a type of security vulnerability that allows an attacker to interfere with the queries that an application makes to its database. SQL Injection is one of the most common and severe types of web application vulnerabilities, enabling attackers to execute arbitrary SQL code on the database. This can lead to unauthorized data access, data manipulation, and, in some cases, full compromise of the database server.
+> SQL Injection (SQLi)은 애플리케이션이 데이터베이스에 보내는 쿼리를 공격자가 조작할 수 있는 보안 취약점입니다. 웹 애플리케이션에서 가장 흔하면서도 심각한 취약점 중 하나로, 공격자가 데이터베이스에서 임의의 SQL 코드를 실행할 수 있습니다. 무단 데이터 접근과 데이터 조작으로 이어질 수 있으며, 경우에 따라 데이터베이스 서버 전체가 침해될 수도 있습니다.
 
 ## Summary
 

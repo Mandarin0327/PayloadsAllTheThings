@@ -1,6 +1,6 @@
 # Prototype Pollution
 
-> Prototype pollution is a type of vulnerability that occurs in JavaScript when properties of Object.prototype are modified. This is particularly risky because JavaScript objects are dynamic and we can add properties to them at any time. Also, almost all objects in JavaScript inherit from Object.prototype, making it a potential attack vector.
+> Prototype pollution은 JavaScript에서 Object.prototype의 속성이 변경될 때 발생하는 취약점입니다. JavaScript 객체는 동적이어서 언제든지 속성을 추가할 수 있으므로 특히 주의해야 합니다. 또한 거의 모든 JavaScript 객체가 Object.prototype을 상속하기 때문에 잠재적인 공격 경로가 될 수 있습니다.
 
 ## Summary
 

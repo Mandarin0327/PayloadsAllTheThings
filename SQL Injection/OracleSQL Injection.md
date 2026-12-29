@@ -1,6 +1,6 @@
 # Oracle SQL Injection
 
-> Oracle SQL Injection  is a type of security vulnerability that arises when attackers can insert or "inject" malicious SQL code into SQL queries executed by Oracle Database. This can occur when user inputs are not properly sanitized or parameterized, allowing attackers to manipulate the query logic. This can lead to unauthorized access, data manipulation, and other severe security implications.
+> Oracle SQL Injection은 Oracle Database에서 실행하는 SQL 쿼리에 공격자가 악성 SQL 코드를 삽입할 수 있을 때 발생하는 보안 취약점입니다. 입력값 정제나 매개변수화가 미흡하면 공격자가 쿼리의 로직을 변경할 수 있습니다. 이로 인해 무단 접근, 데이터 조작 등 심각한 보안 문제가 발생할 수 있습니다.
 
 ## Summary
 

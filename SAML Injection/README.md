@@ -1,6 +1,6 @@
 # SAML Injection
 
-> SAML (Security Assertion Markup Language) is an open standard for exchanging authentication and authorization data between parties, in particular, between an identity provider and a service provider. While SAML is widely used to facilitate single sign-on (SSO) and other federated authentication scenarios, improper implementation or misconfiguration can expose systems to various vulnerabilities.
+> SAML (Security Assertion Markup Language)은 당사자 간에, 특히 identity provider와 service provider 간에 인증 및 권한 부여 정보를 교환하기 위한 공개 표준입니다. SAML은 single sign-on (SSO)과 그 밖의 연합 인증 환경에서 널리 사용됩니다. 잘못 구현하거나 설정하면 시스템이 여러 취약점에 노출될 수 있습니다.
 
 ## Summary
 
@@ -30,7 +30,7 @@ Signatures which are not signed by a real CA are prone to cloning. Ensure the si
 
 ### Signature Stripping
 
-> [...]accepting unsigned SAML assertions is accepting a username without checking the password - @ilektrojohn
+> [...]서명이 없는 SAML assertion을 받아들이는 것은 비밀번호를 확인하지 않고 사용자 이름만으로 인증하는 것과 같습니다. - @ilektrojohn
 
 The goal is to forge a well formed SAML Assertion without signing it. For some default configurations if the signature section is omitted from a SAML response, then no signature verification is performed.
 

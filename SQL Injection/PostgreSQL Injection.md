@@ -1,6 +1,6 @@
 # PostgreSQL Injection
 
-> PostgreSQL SQL injection refers to a type of security vulnerability where attackers exploit improperly sanitized user input to execute unauthorized SQL commands within a PostgreSQL database.
+> PostgreSQL SQL injection은 사용자 입력을 제대로 정제하지 않아 공격자가 PostgreSQL 데이터베이스에서 권한 없이 SQL 명령을 실행할 수 있게 되는 보안 취약점입니다.
 
 ## Summary
 
@@ -97,7 +97,7 @@ SELECT database_to_xml(true,true,''); -- dump the current database to XML
 SELECT database_to_xmlschema(true,true,''); -- dump the current db to an XML schema
 ```
 
-Note, with the above queries, the output needs to be assembled in memory. For larger databases, this might cause a slow down or denial of service condition.
+위 쿼리는 메모리에서 출력 결과를 조합해야 한다는 점에 유의하세요. 데이터베이스의 규모가 크면 성능이 저하되거나 서비스가 중단될 수 있습니다.
 
 ## PostgreSQL Blind
 

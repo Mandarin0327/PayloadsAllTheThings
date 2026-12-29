@@ -1,6 +1,6 @@
 # Google BigQuery SQL Injection
 
-> Google BigQuery SQL Injection  is a type of security vulnerability where an attacker can execute arbitrary SQL queries on a Google BigQuery database by manipulating user inputs that are incorporated into SQL queries without proper sanitization. This can lead to unauthorized data access, data manipulation, or other malicious activities.
+> Google BigQuery SQL Injection은 사용자 입력을 적절히 정제하지 않고 SQL 쿼리에 포함해 공격자가 Google BigQuery 데이터베이스에서 임의의 SQL 쿼리를 실행할 수 있게 되는 취약점입니다. 무단 데이터 접근, 데이터 조작 등 악의적인 행위로 이어질 수 있습니다.
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # OAuth Misconfiguration
 
-> OAuth is a widely-used authorization framework that allows third-party applications to access user data without exposing user credentials. However, improper configuration and implementation of OAuth can lead to severe security vulnerabilities. This document explores common OAuth misconfigurations, potential attack vectors, and best practices for mitigating these risks.
+> OAuth는 사용자의 인증 정보를 노출하지 않고도 서드파티 애플리케이션이 사용자 데이터에 접근할 수 있게 해 주는 권한 부여 프레임워크로, 널리 쓰이고 있습니다. OAuth를 잘못 설정하거나 구현하면 심각한 보안 취약점이 생길 수 있습니다. 이 문서에서는 흔히 발생하는 OAuth 설정 오류와 잠재적인 공격 경로, 위험을 줄이기 위한 권장 사항을 살펴봅니다.
 
 ## Summary
 
@@ -33,7 +33,7 @@ https://www.example.com/oauth20_authorize.srf?[...]&redirect_uri=https://account
 https://www.example.com/oauth2/authorize?[...]&redirect_uri=https%3A%2F%2Fapps.facebook.com%2Fattacker%2F
 ```
 
-OAuth implementations should never whitelist entire domains, only a few URLs so that “redirect_uri” can’t be pointed to an Open Redirect.
+OAuth를 구현할 때는 도메인 전체를 허용 목록에 등록하지 마세요. “redirect_uri”가 Open Redirect를 가리키지 않도록 필요한 URL만 개별적으로 허용해야 합니다.
 
 Sometimes you need to change the scope to an invalid one to bypass a filter on redirect_uri:
 
@@ -53,16 +53,16 @@ Some Android/iOS app can be decompiled and the OAuth Private key can be accessed
 
 ## Authorization Code Rule Violation
 
-> The client MUST NOT use the authorization code  more than once.  
+> 클라이언트는 동일한 authorization code를 두 번 이상 사용해서는 안 됩니다(MUST NOT).  
 
-If an authorization code is used more than once, the authorization server MUST deny the request
-and SHOULD revoke (when possible) all tokens previously issued based on that authorization code.
+authorization code가 재사용되면 authorization server는 해당 요청을 반드시 거부해야 합니다(MUST).
+또한 가능하면 해당 authorization code를 바탕으로 이전에 발급한 모든 token을 폐기하는 것이 좋습니다(SHOULD).
 
 ## Cross-Site Request Forgery
 
 Applications that do not check for a valid CSRF token in the OAuth callback are vulnerable. This can be exploited by initializing the OAuth flow and intercepting the callback (`https://example.com/callback?code=AUTHORIZATION_CODE`). This URL can be used in CSRF attacks.
 
-> The client MUST implement CSRF protection for its redirection URI. This is typically accomplished by requiring any request sent to the redirection URI endpoint to include a value that binds the request to the user-agent's authenticated state. The client SHOULD utilize the "state" request parameter to deliver this value to the authorization server when making an authorization request.
+> 클라이언트는 redirection URI에 CSRF 방어 조치를 반드시 구현해야 합니다(MUST). 일반적으로 redirection URI의 endpoint로 보내는 모든 요청에 해당 요청과 user-agent의 인증 상태를 연결하는 값을 포함하도록 요구합니다. 클라이언트가 권한을 요청할 때는 "state" 요청 매개변수로 이 값을 authorization server에 전달하는 것이 좋습니다(SHOULD).
 
 ## Labs
 

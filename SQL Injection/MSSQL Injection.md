@@ -1,6 +1,6 @@
 # MSSQL Injection
 
-> MSSQL Injection  is a type of security vulnerability that can occur when an attacker can insert or "inject" malicious SQL code into a query executed by a Microsoft SQL Server (MSSQL) database. This typically happens when user inputs are directly included in SQL queries without proper sanitization or parameterization. SQL Injection can lead to serious consequences such as unauthorized data access, data manipulation, and even gaining control over the database server.
+> MSSQL Injection은 Microsoft SQL Server (MSSQL) 데이터베이스가 실행하는 쿼리에 공격자가 악성 SQL 코드를 삽입할 수 있을 때 발생하는 보안 취약점입니다. 대개 입력값 정제나 매개변수화 없이 사용자 입력을 SQL 쿼리에 직접 포함하는 것이 원인입니다. SQL Injection은 무단 데이터 접근과 데이터 조작에서부터 데이터베이스 서버의 제어권 탈취에 이르기까지 심각한 결과를 초래할 수 있습니다.
 
 ## Summary
 

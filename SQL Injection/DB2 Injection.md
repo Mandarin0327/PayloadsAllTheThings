@@ -1,6 +1,6 @@
 # DB2 Injection
 
-> IBM DB2 is a family of relational database management systems (RDBMS) developed by IBM. Originally created in the 1980s for mainframes, DB2 has evolved to support various platforms and workloads, including distributed systems, cloud environments, and hybrid deployments.
+> IBM DB2는 IBM에서 개발한 관계형 데이터베이스 관리 시스템(RDBMS) 제품군입니다. 1980년대에 메인프레임용으로 처음 개발되었고 이후 분산 시스템, 클라우드 환경, 하이브리드 배포 등 다양한 플랫폼과 워크로드를 지원하도록 발전했습니다.
 
 ## Summary
 

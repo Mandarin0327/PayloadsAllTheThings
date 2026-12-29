@@ -1,6 +1,6 @@
 # Server Side Include Injection
 
-> Server Side Includes (SSI) are directives that are placed in HTML pages and evaluated on the server while the pages are being served. They let you add dynamically generated content to an existing HTML page, without having to serve the entire page via a CGI program, or other dynamic technology.
+> Server Side Includes (SSI)는 HTML 페이지에 작성해 두면 서버가 페이지를 제공할 때 해석하는 지시어입니다. 페이지 전체를 CGI 프로그램이나 다른 동적 웹 기술로 처리하지 않고도 기존 HTML 페이지에 동적으로 생성한 콘텐츠를 추가할 수 있습니다.
 
 ## Summary
 

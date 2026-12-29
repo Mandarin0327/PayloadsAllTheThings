@@ -1,6 +1,6 @@
 # MySQL Injection
 
-> MySQL Injection  is a type of security vulnerability that occurs when an attacker is able to manipulate the SQL queries made to a MySQL database by injecting malicious input. This vulnerability is often the result of improperly handling user input, allowing attackers to execute arbitrary SQL code that can compromise the database's integrity and security.
+> MySQL Injection은 공격자가 악성 입력을 통해 MySQL 데이터베이스에 전달되는 SQL 쿼리를 조작할 수 있을 때 발생하는 보안 취약점입니다. 대개 사용자 입력을 부적절하게 처리하는 것이 원인입니다. 공격자가 임의의 SQL 코드를 실행할 수 있어 데이터베이스의 무결성과 보안이 위협받을 수 있습니다.
 
 ## Summary
 
@@ -58,7 +58,7 @@
 
 ## MYSQL Comments
 
-MySQL comments are annotations in SQL code that are ignored by the MySQL server during execution.
+MySQL 주석은 SQL 코드에 덧붙이는 설명으로, MySQL 서버는 실행 시 주석을 무시합니다.
 
 | Type                       | Description                       |
 | -------------------------- | --------------------------------- |

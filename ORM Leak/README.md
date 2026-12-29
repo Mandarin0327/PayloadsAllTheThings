@@ -1,6 +1,6 @@
 # ORM Leak
 
-> An ORM leak vulnerability occurs when sensitive information, such as database structure or user data, is unintentionally exposed due to improper handling of ORM queries. This can happen if the application returns raw error messages, debug information, or allows attackers to manipulate queries in ways that reveal underlying data.
+> ORM leak은 ORM 쿼리를 잘못 처리해 데이터베이스 구조나 사용자 데이터 같은 민감 정보가 의도치 않게 노출되는 취약점입니다. 애플리케이션이 오류 메시지 원문이나 디버그 정보를 그대로 반환하거나 내부 데이터가 드러나도록 쿼리를 조작할 수 있을 때 발생합니다.
 
 ## Summary
 

@@ -1,6 +1,6 @@
 # Server-Side Request Forgery
 
-> Server Side Request Forgery or SSRF is a vulnerability in which an attacker forces a server to perform requests on their behalf.
+> Server Side Request Forgery 또는 SSRF는 공격자가 서버에 자신을 대신해 요청을 보내도록 강제할 수 있는 취약점입니다.
 
 ## Summary
 
