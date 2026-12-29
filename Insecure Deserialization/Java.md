@@ -16,8 +16,8 @@
 ## Detection
 
 * `"AC ED 00 05"` in Hex
-    * `AC ED`: STREAM_MAGIC. Specifies that this is a serialization protocol.
-    * `00 05`: STREAM_VERSION. The serialization version.
+    * `AC ED`: STREAM_MAGIC. 직렬화 프로토콜임을 나타냅니다.
+    * `00 05`: STREAM_VERSION. 직렬화 버전을 나타냅니다.
 * `"rO0"` in Base64
 * `Content-Type` = "application/x-java-serialized-object"
 * `"H4sIAAAAAAAAAJ"` in gzip(base64)

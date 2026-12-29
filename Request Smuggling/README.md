@@ -94,11 +94,11 @@ x=1
 
 > **Note on the length field:** the front-end parses the chunked body and forwards it verbatim, while the back-end only consumes `Content-Length` bytes. Declare the exact size of the chunk terminator (`0\r\n\r\n` is 5 bytes) so the smuggled request starts at the beginning of a line for the back-end; an off-by-one length leaves a partial line and the back-end answers `400 Bad Request`.
 
-**Detection:** reject requests carrying both `Content-Length` and `Transfer-Encoding`, or normalise to a single framing (RFC 9112 §6.1) before forwarding.
+**Detection:** `Content-Length` 헤더와 `Transfer-Encoding` 헤더가 모두 포함된 요청은 거부하거나, 전달하기 전에 메시지 경계를 결정하는 방식을 하나로 통일하세요(RFC 9112 §6.1).
 
 ### TE.TE Vulnerabilities
 
-> The front-end and back-end servers both support the Transfer-Encoding header, but one of the servers can be induced not to process it by obfuscating the header in some way.
+> 프런트엔드 서버와 백엔드 서버 모두 Transfer-Encoding 헤더를 지원하지만, 헤더가 난독화되면 한쪽 서버에서만 해당 헤더를 처리하지 않는 상황이 발생할 수 있습니다.
 
 ```powershell
 Transfer-Encoding: xchunked

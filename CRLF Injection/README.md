@@ -18,8 +18,8 @@ HTTP Response Splitting은 공격자가 HTTP 응답 헤더에 Carriage Return (C
 
 **CRLF Characters**:
 
-* `CR` (`\r`, ASCII 13): Moves the cursor to the beginning of the line.
-* `LF` (`\n`, ASCII 10): Moves the cursor to the next line.
+* `CR` (`\r`, ASCII 13): 커서를 현재 줄의 맨 앞으로 이동합니다.
+* `LF` (`\n`, ASCII 10): 커서를 다음 줄로 이동합니다.
 
 By injecting a CRLF sequence, the attacker can break the response into two parts, effectively controlling the structure of the HTTP response. This can result in various security issues, such as:
 
@@ -29,7 +29,7 @@ By injecting a CRLF sequence, the attacker can break the response into two parts
 
 ### Session Fixation
 
-A typical HTTP response header looks like this:
+일반적인 HTTP 응답 헤더는 다음과 같습니다.
 
 ```http
 HTTP/1.1 200 OK
@@ -117,7 +117,7 @@ Inject a `Location` header to force a redirect for the user.
 
 > 새로 정의하는 헤더 필드의 값은 US-ASCII 옥텟으로 제한하는 것이 좋습니다(SHOULD).
 
-Firefox followed the spec by stripping off any out-of-range characters when setting cookies instead of encoding them.
+Firefox는 cookie를 설정할 때 명세에 따라 허용 범위를 벗어난 문자를 인코딩하지 않고 모두 제거했습니다.
 
 | UTF-8 Character | Hex         | Unicode  | Stripped   |
 | --------------- | ----------- | -------- | ---------- |

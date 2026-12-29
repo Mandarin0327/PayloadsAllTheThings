@@ -32,7 +32,7 @@ The problem lies in how the Django ORM uses keyword parameter syntax to build Qu
 ### Query filter
 
 The attacker can control the column to filter results by.
-The ORM provides operators for matching parts of a value. These operators can utilize the SQL LIKE condition in generated queries, perform regex matching based on user-controlled patterns, or apply comparison operators such as < and >.
+ORM은 값의 일부가 일치하는지 확인하는 연산자를 제공합니다. 이 연산자들은 생성된 쿼리에서 SQL LIKE 조건을 사용하거나, 사용자가 지정한 패턴으로 정규 표현식 일치 여부를 확인하거나, < 또는 > 같은 비교 연산자를 적용할 수 있습니다.
 
 ```json
 {
@@ -53,7 +53,7 @@ Let's use this great example from [PLORMBING YOUR DJANGO ORM, by Alex Brown](htt
 
 ![UML-example-app-simplified-highlight](https://cdn.prod.website-files.com/6971f0e051b588235e8acf7b/69c28ab386b7948b108ecc8b_69b98986947782073459457e_UML-example-app-simplified-highlight1.avif)
 
-We can see 2 type of relationships:
+여기서는 두 가지 유형의 관계를 확인할 수 있습니다.
 
 * One-to-One relationships
 * Many-to-Many Relationships

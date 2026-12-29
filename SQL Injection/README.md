@@ -127,7 +127,7 @@ Different DBMSs return distinct error messages when they encounter issues. By tr
 
 ## Authentication Bypass
 
-In a standard authentication mechanism, users provide a username and password. The application typically checks these credentials against a database. For example, a SQL query might look something like this:
+일반적인 인증 방식에서는 사용자가 사용자 이름과 비밀번호를 입력합니다. 애플리케이션은 보통 이 인증 정보를 데이터베이스에 저장된 정보와 대조합니다. 이때 사용하는 SQL 쿼리의 예시는 다음과 같습니다.
 
 ```SQL
 SELECT * FROM users WHERE username = 'user' AND password = 'pass';

@@ -108,7 +108,7 @@ We try to display the content of the file `/etc/passwd`.
   <!ENTITY xxe SYSTEM "file:///c:/boot.ini" >]><foo>&xxe;</foo>
 ```
 
-:warning: `SYSTEM` and `PUBLIC` are almost synonym.
+:warning: `SYSTEM`과 `PUBLIC`는 의미가 거의 같습니다.
 
 ```ps1
 <!ENTITY % xxe PUBLIC "Random Text" "URL">
@@ -428,11 +428,11 @@ Ref. [brianwrf/CVE-2018-11788](https://github.com/brianwrf/CVE-2018-11788)
 
 ### Bypass via Character Encoding
 
-XML parsers uses 4 methods to detect encoding:
+XML 파서는 다음 네 가지 방법으로 인코딩을 판별합니다.
 
 - HTTP Content Type: `Content-Type: text/xml; charset=utf-8`
-- Reading Byte Order Mark (BOM)
-- Reading first symbols of document
+- Byte Order Mark (BOM)를 확인합니다.
+- 문서의 첫 문자를 나타내는 바이트를 확인합니다.
     - UTF-8 (3C 3F 78 6D)
     - UTF-16BE (00 3C 00 3F)
     - UTF-16LE (3C 00 3F 00)

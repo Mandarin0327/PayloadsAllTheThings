@@ -25,7 +25,7 @@
 
 ### Attack Primitives
 
-Unlike classic CORS or XSS attacks, XS-Leaks rely on observable browser behavior:
+일반적인 CORS나 XSS 공격과 달리 XS-Leaks는 외부에서 관찰할 수 있는 브라우저 동작을 이용합니다.
 
 | Primitive   | Leaks                      |
 | ----------- | -------------------------- |
