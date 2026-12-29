@@ -460,7 +460,7 @@ div  {
 
 ## XSS in PostMessage
 
-> If the target origin is asterisk * the message can be sent to any domain has reference to the child page.
+> 대상 origin에 별표 *를 지정하면 자식 페이지를 참조할 수 있는 모든 도메인으로 메시지가 전송될 수 있습니다.
 
 ```html
 <html>

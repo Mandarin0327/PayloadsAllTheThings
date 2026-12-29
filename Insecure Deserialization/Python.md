@@ -53,7 +53,7 @@ print "Welcome {}".format(token.username)
 
 Python 2.7 문서는 신뢰할 수 없는 출처의 데이터에 Pickle을 절대 사용하지 말라고 명시합니다. Let's create a malicious data that will execute arbitrary code on the server.
 
-> The pickle module is not secure against erroneous or maliciously constructed data. Never unpickle data received from an untrusted or unauthenticated source.
+> pickle 모듈은 잘못된 데이터나 악의적으로 구성된 데이터를 안전하게 처리할 수 없습니다. 신뢰할 수 없거나 인증되지 않은 출처에서 받은 데이터는 절대로 unpickle하지 마세요.
 
 ```python
 import cPickle, os

@@ -16,8 +16,8 @@ Here are some examples of Denial of Service (DoS) attacks. These examples should
 
 ### Locking Customer Accounts
 
-Example of Denial of Service that can occur when testing customer accounts.
-Be very careful as this is most likely **out-of-scope** and can have a high impact on the business.
+다음은 고객 계정 테스트 중 발생할 수 있는 Denial of Service의 사례입니다.
+대부분 **out-of-scope**에 해당하며 업무에 큰 영향을 미칠 수 있으므로 각별히 주의하세요.
 
 * Multiple attempts on the login page when the account is temporary/indefinitely banned after X bad attempts.
 

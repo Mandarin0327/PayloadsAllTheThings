@@ -94,7 +94,7 @@ Double URL encoding is the process of applying URL encoding twice to a string. I
 
 ### Overlong UTF-8 Unicode Encoding
 
-The UTF-8 standard mandates that each codepoint is encoded using the minimum number of bytes necessary to represent its significant bits. Any encoding that uses more bytes than required is referred to as "overlong" and is considered invalid under the UTF-8 specification. This rule ensures a one-to-one mapping between codepoints and their valid encodings, guaranteeing that each codepoint has a single, unique representation.
+UTF-8 표준에 따르면 각 코드 포인트는 유효 비트를 표현하는 데 필요한 최소한의 바이트만 사용해 인코딩해야 합니다. 필요한 것보다 많은 바이트를 사용하는 인코딩을 "overlong"이라고 하며, UTF-8 규격에서는 이를 유효하지 않은 것으로 봅니다. 이 규칙 덕분에 코드 포인트와 유효한 인코딩이 일대일로 대응해 각 코드 포인트의 표현이 하나로 정해집니다.
 
 | Character | Encoded                         |
 | --------- | ------------------------------- |

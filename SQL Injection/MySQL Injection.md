@@ -685,7 +685,7 @@ SELECT json_arrayagg(concat_ws(0x3a,table_schema,table_name)) from INFORMATION_S
 
 ### Scientific Notation
 
-In MySQL, the e notation is used to represent numbers in scientific notation. It's a way to express very large or very small numbers in a concise format. The e notation consists of a number followed by the letter e and an exponent.
+MySQL에서는 과학적 표기법으로 수를 표현할 때 e 표기법을 사용합니다. 매우 크거나 작은 수를 간결하게 표현하는 방식으로, 숫자 뒤에 문자 e와 지수를 차례로 씁니다.
 The format is: `base 'e' exponent`.
 
 For example:

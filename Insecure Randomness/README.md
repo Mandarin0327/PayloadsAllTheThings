@@ -16,11 +16,11 @@
 
 ## Methodology
 
-Insecure randomness arises when the source of randomness or the method of generating random values is not sufficiently unpredictable. This can lead to predictable outputs, which can be exploited by attackers. Below, we examine common methods that are prone to insecure randomness, including time-based seeds, GUIDs, UUIDs, MongoDB ObjectIds, and the `uniqid()` function.
+Insecure randomness는 난수의 출처나 생성 방식에 문제가 있어 난숫값을 예측할 수 있을 때 발생합니다. 이 경우 공격자가 예측한 출력값을 악용할 수 있습니다. 아래에서는 시간 기반 seed, GUID, UUID, MongoDB ObjectId, `uniqid()` 함수 등에서 난수의 예측 가능성이 문제가 되는 경우를 살펴봅니다.
 
 ## Time-Based Seeds
 
-Many random number generators (RNGs) use the current system time (e.g., milliseconds since epoch) as a seed. This approach can be insecure because the seed value can be easily predicted, especially in automated or scripted environments.
+많은 난수 생성기(RNG)가 현재 시스템 시각(예를 들어 epoch 이후 경과한 밀리초)을 seed로 사용합니다. 자동화된 환경이나 스크립트로 동작하는 환경에서는 특히 seed 값을 예측하기 쉬워 안전하지 않을 수 있습니다.
 
 ```py
 import random

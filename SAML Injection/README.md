@@ -22,7 +22,7 @@
 
 ## Methodology
 
-A SAML Response should contain the `<samlp:Response xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"`.
+SAML Response에는 `<samlp:Response xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"` 요소가 포함되어야 합니다.
 
 ### Invalid Signature
 

@@ -305,7 +305,7 @@ echo $t->finish($t->parse('OUT', 'authors'));
 
 ## Plates
 
-Plates is inspired by Twig but a native PHP template engine instead of a compiled template engine.
+Plates는 Twig에서 영감을 받은 네이티브 PHP 템플릿 엔진으로, 별도의 템플릿 컴파일 과정을 거치지 않습니다.
 
 controller:
 

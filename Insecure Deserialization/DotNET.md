@@ -86,7 +86,7 @@ Example: `AAEAAAD/////AQAAAAAAAAAMAgAAAF9TeXN0ZW0u[...]0KPC9PYmpzPgs=`
 
 ### NetDataContractSerializer
 
-> It extends the `System.Runtime.Serialization.XmlObjectSerializer` class and is capable of serializing any type annotated with serializable attribute as `BinaryFormatter`.
+> `System.Runtime.Serialization.XmlObjectSerializer` 클래스를 확장하며, `BinaryFormatter`와 마찬가지로 serializable 특성이 지정된 모든 타입을 직렬화할 수 있습니다.
 
 * In C# source code, look for `NetDataContractSerializer().ReadObject()`.
 * Payload output: **XML**

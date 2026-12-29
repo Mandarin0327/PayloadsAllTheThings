@@ -13,13 +13,13 @@
 
 ## Methodology
 
-The `extract()` function in PHP imports variables from an array into the current symbol table. While it may seem convenient, it can introduce serious security risks, especially when handling user-supplied data.
+PHP의 `extract()` 함수는 배열의 항목을 변수로 만들어 현재 심벌 테이블로 가져옵니다. 편리해 보이지만 특히 사용자가 제공한 데이터를 처리할 때 심각한 보안 위험을 초래할 수 있습니다.
 
 * It allows overwriting existing variables.
 * It can lead to **variable pollution**, impacting security mechanisms.
 * It can be used as a **gadget** to trigger other vulnerabilities like Remote Code Execution (RCE) and Local File Inclusion (LFI).
 
-By default, `extract()` uses `EXTR_OVERWRITE`, meaning it **replaces existing variables** if they share the same name as keys in the input array.
+`extract()` 함수의 기본 설정은 `EXTR_OVERWRITE`입니다. 입력 배열의 키와 같은 이름을 가진 변수가 있으면 **기존 변수를 덮어씁니다**.
 
 ### Overwriting Critical Variables
 

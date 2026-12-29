@@ -121,7 +121,7 @@ https://www.apple.com/shop/buy-watch/apple-watch?a[constructor][prototype]=image
 
 ### Prototype Pollution Exploitation
 
-Depending if the prototype pollution is executed client (CSPP) or server side (SSPP), the impact will vary.
+prototype pollution은 클라이언트 측(CSPP)에서 발생하는지 서버 측(SSPP)에서 발생하는지에 따라 영향이 달라집니다.
 
 * Remote Command Execution: [RCE in Kibana (CVE-2019-7609)](https://web.archive.org/web/20191031042307/https://research.securitum.com/prototype-pollution-rce-kibana-cve-2019-7609/)
 

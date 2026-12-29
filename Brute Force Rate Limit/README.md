@@ -88,7 +88,7 @@ ffuf -w usernames.txt:USER -w passwords.txt:PASS \
 
 ### HTTP Pipelining
 
-HTTP pipelining is a feature of HTTP/1.1 that lets a client send multiple HTTP requests on a single persistent TCP connection without waiting for the corresponding responses first. The client "pipes" requests one after another over the same connection.
+HTTP pipelining은 HTTP/1.1의 기능으로, 클라이언트가 하나의 지속적인 TCP 연결에서 앞선 응답을 기다리지 않고 여러 HTTP 요청을 보낼 수 있습니다. 클라이언트는 같은 연결을 통해 요청을 연이어 전송합니다.
 
 ### TLS Stack - JA3
 

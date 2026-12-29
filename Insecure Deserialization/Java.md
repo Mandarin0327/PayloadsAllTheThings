@@ -143,8 +143,8 @@ Multiple libraries can be used to handle JSON in Java.
 
 **Jackson**:
 
-Jackson is a popular Java library used for working with JSON (JavaScript Object Notation) data.
-Jackson-databind supports Polymorphic Type Handling (PTH), formerly known as "Polymorphic Deserialization", which is disabled by default.
+Jackson은 JSON (JavaScript Object Notation) 데이터를 처리하는 데 널리 쓰이는 Java 라이브러리입니다.
+Jackson-databind는 이전에 "Polymorphic Deserialization"이라고 불리던 Polymorphic Type Handling (PTH)을 지원합니다. 기본 설정에서는 비활성화되어 있습니다.
 
 To determine if the backend is using Jackson, the most common technique is to send an invalid JSON and inspect the error message. Look for references to either of those:
 
@@ -238,9 +238,9 @@ SnakeYAML is a popular Java-based library used for parsing and emitting YAML (YA
 
 ## ViewState
 
-In Java, ViewState refers to the mechanism used by frameworks like JavaServer Faces (JSF) to maintain the state of UI components between HTTP requests in web applications. There are 2 major implementations:
+Java에서 ViewState는 JavaServer Faces (JSF) 같은 프레임워크가 웹 애플리케이션의 HTTP 요청 간에 UI 컴포넌트의 상태를 유지하는 방식입니다. 대표적인 구현은 다음 두 가지입니다.
 
-* Oracle Mojarra (JSF reference implementation)
+* Oracle Mojarra (JSF 참조 구현)
 * Apache MyFaces
 
 **Tools**:

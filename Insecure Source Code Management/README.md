@@ -14,11 +14,11 @@
 
 ## Methodology
 
-Exposing the version control system folders on a web server can lead to severe security risks, including:
+웹 서버에서 버전 관리 시스템의 폴더가 노출되면 다음과 같은 심각한 보안 위험이 발생할 수 있습니다.
 
-* **Source Code Leaks** : Attackers can download the entire source code repository, gaining access to the application's logic.
-* **Sensitive Information Exposure** : Embedded secrets, configuration files, and credentials might be present within the codebase.
-* **Commit History Exposure** : Attackers can view past changes, revealing sensitive information that might have been previously exposed and later mitigated.
+* **Source Code Leaks** : 소스 코드 저장소 전체가 유출되어 애플리케이션의 내부 로직이 드러날 수 있습니다.
+* **Sensitive Information Exposure** : 코드베이스에 비밀 정보나 설정 파일, 인증 정보가 포함되어 있을 수 있습니다.
+* **Commit History Exposure** : 과거 변경 이력을 통해 한때 노출되었다가 나중에 조치한 민감 정보가 다시 드러날 수 있습니다.
 
 The first step is to gather information about the target application. This can be done using various web reconnaissance tools and techniques.
 

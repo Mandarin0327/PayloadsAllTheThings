@@ -412,7 +412,7 @@ Unlike first-order SQLi, the injection doesn't happen right away. It is **trigge
 
 PDO, or PHP Data Objects, is an extension for PHP that provides a consistent and secure way to access and interact with databases. It is designed to offer a standardized approach to database interaction, allowing developers to use a consistent API across multiple types of databases like MySQL, PostgreSQL, SQLite, and more.
 
-PDO allows for binding of input parameters, which ensures that user data is properly sanitized before being executed as part of a SQL query. However it might still be vulnerable to SQL injections if the developers allowed user input inside the SQL query.
+PDO는 입력 매개변수 바인딩을 지원하므로 사용자 데이터를 SQL 쿼리의 일부로 실행하기 전에 안전하게 처리할 수 있습니다. 다만 개발자가 사용자 입력을 SQL 쿼리 안에 직접 포함할 수 있도록 허용하면 여전히 SQL Injection에 취약할 수 있습니다.
 
 **Requirements**:
 

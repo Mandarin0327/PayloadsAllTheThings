@@ -115,7 +115,7 @@ Inject a `Location` header to force a redirect for the user.
 
 [RFC 7230](https://datatracker.ietf.org/doc/html/rfc7230#section-3.2.4) states that most HTTP header field values use only a subset of the US-ASCII charset.
 
-> Newly defined header fields SHOULD limit their field values to US-ASCII octets.
+> 새로 정의하는 헤더 필드의 값은 US-ASCII 옥텟으로 제한하는 것이 좋습니다(SHOULD).
 
 Firefox followed the spec by stripping off any out-of-range characters when setting cookies instead of encoding them.
 

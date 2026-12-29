@@ -84,7 +84,7 @@ Don't forget to test for XXE when you encounter XSLT files.
 
 ### Write Files with EXSLT Extension
 
-EXSLT, or Extensible Stylesheet Language Transformations, is a set of extensions to the XSLT (Extensible Stylesheet Language Transformations) language. EXSLT, or Extensible Stylesheet Language Transformations, is a set of extensions to the XSLT (Extensible Stylesheet Language Transformations) language.
+EXSLT(Extensible Stylesheet Language Transformations)는 XSLT (Extensible Stylesheet Language Transformations) 언어의 확장 기능 모음입니다. EXSLT(Extensible Stylesheet Language Transformations)는 XSLT (Extensible Stylesheet Language Transformations) 언어의 확장 기능 모음입니다.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

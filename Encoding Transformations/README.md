@@ -56,7 +56,7 @@ print ('NFKD: ' + unicodedata.normalize('NFKD', string))
 
 Punycode는 영문자, 숫자, 하이픈 등 제한된 ASCII 문자만으로 비ASCII 문자와 기호, 다양한 문자 체계의 글자를 포함한 Unicode 문자를 표현하는 방식입니다.
 
-It's mainly used in the Domain Name System (DNS), which traditionally supports only ASCII. Punycode allows internationalized domain names (IDNs), so that domain names can include characters from many languages by converting them into a safe ASCII form.
+Punycode는 주로 Domain Name System (DNS)에서 사용합니다. 전통적으로 DNS는 ASCII만 지원했지만 Punycode가 다양한 언어의 문자를 안전한 ASCII 형식으로 변환해 주므로 여러 언어의 문자가 들어간 국제화 도메인 이름(IDN)을 사용할 수 있습니다.
 
 | Visible in Browser (IDN support) | Actual ASCII (Punycode) |
 | -------------------------------- | ----------------------- |
